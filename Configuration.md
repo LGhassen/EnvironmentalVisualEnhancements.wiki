@@ -10,6 +10,8 @@ Temporal upscaling is the main optimization used for raymarched volumetrics, set
 
 ### Nontiling noise
 
+
+
 ## Configuration
 
 Add a layerRaymarchedVolume to an existing CloudsObject. It's a new node at the same level as layer2D or layerVolume.
