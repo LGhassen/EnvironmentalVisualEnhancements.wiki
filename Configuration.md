@@ -12,7 +12,8 @@ Temporal upscaling is the main optimization used for raymarched volumetrics, set
 
 ## Configuration
 
-Add a layerRaymarchedVolume to an existing CloudsObject
+Add a layerRaymarchedVolume to an existing CloudsObject. It's a new node at the same level as layer2D or layerVolume.
+LayerVolume (the old particle clouds) and the new layerRaymarchedVolume are not compatible, if you add both at the same time the results will be broken and unpredictable.
 
 ### CoverageMap
 
