@@ -16,4 +16,6 @@ Temporal upscaling will complain if the screen resolution is not divisible by th
 
 # Noise detiling
 
+Fixes tiling in the noise, performance intensive. Left: disabled. Right: enabled.
+
 ![image](https://user-images.githubusercontent.com/11978271/212186858-ebf1ce95-cf46-4c6c-bef8-53c9c870ef6a.png)
