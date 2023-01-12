@@ -58,9 +58,19 @@ https://i.imgur.com/W2L2e0c.png
 
 A color map the cloud at that location will use, if used this color will be multiplied by the configurable color variable of the cloud layer.
 
+## Inter-layer shadows
+
+A volumetric layer can receive shadows from one other layer (which can be configured). The shadows are generated only from the 2d coverage map of the other layer.
+
+![](https://i.imgur.com/LOWVxYv.png)
+
+On thin rain/fog these shadows form godrays.
+
+![](https://i.imgur.com/aY7obkR.png)
+
 ## Time settings
 
-This is a new concept to make the clouds appear or disappear at certain points in time. To create things like intermittent rain, fog, cloud layers etc...
+This is a new concept to make the clouds appear or disappear at certain points in time. To create things like intermittent rain, fog, cloud layers etc... This also affects the 2d layer so they are consistent  with the volumetrics.
 
 When a cloud fully disappears it is not loaded and will not use any performance.
 
