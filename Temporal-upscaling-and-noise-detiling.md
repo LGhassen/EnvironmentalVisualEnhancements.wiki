@@ -10,7 +10,7 @@ It speeds up the rendering of clouds by splitting up the rendering of a single f
 
 Higher values are faster but have a lower quality. 8x (build a frame over 8 frames) is the sweet spot and is good for 1440p and 1080p. Lower resolutions may need to use lower values. 1x is native and is the slowest. Where 1x runs at ~20 fps on a high end GPU 8x will run at 60-90 fps.
 
-At 16x quality loss starts to become really noticeable. 32x is not recommended for anyone.
+At 16x quality loss starts to become really noticeable. 32x is not recommended as the quality really suffers especially around the horizon.
 
 Temporal upscaling will complain if the screen resolution is not divisible by the chose number, this will be fixed in the future. 8x will divide the screen by 2 vertically and by 4 horizontally.
 
