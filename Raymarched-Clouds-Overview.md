@@ -32,7 +32,7 @@ This map is sort of like a "biome map" of the clouds, it controls where specific
 
 Once you've configured your cloud types (see related config section, [INSERT LINK]), you can paint on this map where they appear.
 
-If you have n cloud types, then each cloud type will be indexed on the map by the value (i-1)/(n-1) where i is the index of the cloud in the list. You can bave 16 cloud types max per layer, if you need to have more contact me and I can add them.
+If you have n cloud types, then each cloud type will be indexed on the map by the value (i-1)/(n-1) where i is the index of the cloud in the list. You can have 16 cloud types max per layer, if you need to have more contact me and I can add them.
 
 Values in between cloud types are an interpolation of both (note that all the properties are interpolated, vertical profile, noise size etc).
 
@@ -54,8 +54,7 @@ I typically also use noise as a base to create variation of small size clouds an
 
 This is how I made the volcanoes on Laythe also
 
-https://i.imgur.com/W2L2e0c.png
-
+![](https://i.imgur.com/W2L2e0c.png)
 ## Cloud color map
 
 A color map the cloud at that location will use, if used this color will be multiplied by the configurable color variable of the cloud layer.
