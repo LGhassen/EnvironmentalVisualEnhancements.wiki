@@ -6,6 +6,8 @@ This section describes how the Raymarched clouds work and some key Concepts
 
 The clouds are modeled using a combination of 2D textures (equirectangular or cubemaps) which define where and how clouds appear, and 3d noise to add detail to the shapes created from the 2D textures. This is done for every cloud layer.
 
+Volumetric cloud layers should not overlap (in altitudes) as then they will render incorrectly.
+
 ## Coverage map
 
 This map holds the "coverage" value which defines how much cloud over should appear at each point. A value of 0 is a clear sky, a value of 1 is fully overcast, note that values in-between don't make the cloud more or less transparent, instead they make the clouds inflate and deflate in a natural way.
@@ -59,3 +61,16 @@ https://i.imgur.com/W2L2e0c.png
 A color map the cloud at that location will use, if used this color will be multiplied by the configurable color variable of the cloud layer.
 
 ## Time settings
+
+This is a new concept to make the clouds appear or disappear at certain points in time. To create things like intermittent rain, fog, cloud layers etc...
+
+When a cloud fully disappears it is not loaded and will not use any performance.
+
+There are two transition modes:
+
+* Coverage: Changes the coverage value while doing a transition, clouds appear to shrink or inflate while transitioning. Example: ![](https://thumbs.gfycat.com/LeadingImmediateBobcat-size_restricted.gif)
+
+* Density: Clouds slowly become more or less transparent but don't change shape, I typically use this for rain/fog. Example:
+
+![](https://thumbs.gfycat.com/TinyGrayAvocet-size_restricted.gif)
+
