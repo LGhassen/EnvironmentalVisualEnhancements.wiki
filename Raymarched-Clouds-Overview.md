@@ -40,9 +40,13 @@ I have 5 cloud types defined, 3 for smaller ones, and 2 for towering clouds. The
 
 Therefore by painting this:
 
+![](https://i.imgur.com/P2u33PQ.png)
+
 We get this:
 
-This is easiest to understand and manipulate if you use the painter tool in-game.
+![](https://i.imgur.com/6xvUrKa.png)
+
+This is easiest to understand and manipulate if you use the painter tool in-game as then you don't have to mess with intermediate values, you just select the cloud type you want and paint directly.
 
 I typically also use noise as a base to create variation of small size clouds and then paint the big formations in-game.
 
