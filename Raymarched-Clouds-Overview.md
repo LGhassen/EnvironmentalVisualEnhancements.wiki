@@ -24,4 +24,26 @@ Detail of a satellite image layered with noise, this works well in-game and the 
 
 ![](https://i.imgur.com/5sfpXlr.png)
 
+## Cloud type map
+
+This map is sort of like a "biome map" of the clouds, it controls where specific types of clouds appear.
+
+Once you've configured your cloud types (see related config section, [INSERT LINK]), you can paint on this map where they appear.
+
+If you have n cloud types, then each cloud type will be indexed on the map by the value (i-1)/(n-1) where i is the index of the cloud in the list.
+
+Values in between cloud types are an interpolation of both (note that all the properties are interpolated, vertical profile, noise size etc).
+
+Example:
+
+I have 5 cloud types defined, 3 for smaller ones, and 2 for towering clouds. The brightest values on the map will cause the big clouds to appear there.
+
+Therefore by painting this:
+
+We get this:
+
+This is easiest to understand and manipulate if you use the painter tool in-game.
+
+I typically also use noise as a base to create variation of small size clouds and then paint the big formations in-game.
+
 ## Time settings
