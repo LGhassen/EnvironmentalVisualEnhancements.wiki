@@ -17,4 +17,4 @@
 
 ## In-game cloud painter
 
-* [Temporal upscaling and noise detiling](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/In-game-Cloud-Painter)
+* [In-game cloud painter](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/In-game-Cloud-Painter)
