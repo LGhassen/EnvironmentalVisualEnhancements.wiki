@@ -52,5 +52,10 @@ I typically also use noise as a base to create variation of small size clouds an
 
 This is how I made the volcanoes on Laythe also
 
+https://i.imgur.com/W2L2e0c.png
+
+## Cloud color map
+
+A color map the cloud at that location will use, if used this color will be multiplied by the configurable color variable of the cloud layer.
 
 ## Time settings
