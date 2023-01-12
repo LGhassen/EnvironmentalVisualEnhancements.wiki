@@ -12,7 +12,7 @@ Higher values are faster but have a lower quality. 8x (build a frame over 8 fram
 
 At 16x quality loss starts to become really noticeable. 32x is not recommended as the quality really suffers especially around the horizon.
 
-Temporal upscaling will complain if the screen resolution is not divisible by the chose number, this will be fixed in the future. 8x will divide the screen by 2 vertically and by 4 horizontally.
+Temporal upscaling will complain and the clouds won't work if the screen resolution is not divisible by the chosen number, this will be fixed in the future. 8x will divide the screen by 2 vertically and by 4 horizontally.
 
 Left: fps when disabled, right enabled
 
