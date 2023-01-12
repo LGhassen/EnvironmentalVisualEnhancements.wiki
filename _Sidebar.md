@@ -7,10 +7,14 @@
 
 ## Cloud Configuration
 
-* [Shapes configuration](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki)
+* [Cloud configuration](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration)
 
-* [Raymarching quality configuration](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki)
+* [Raymarching quality configuration](https://github.com/LGhassen/EnvironmentalVisualEnhancements/Raymarched-quality-configuration)
 
 ## Global quality settings
 
-* [Temporal upscaling and noise detiling](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki)
+* [Temporal upscaling and noise detiling](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Global-quality-settings)
+
+## In-game cloud painter
+
+* [Temporal upscaling and noise detiling](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/In-game-Cloud-Painter)
