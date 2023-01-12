@@ -14,6 +14,11 @@ At 16x quality loss starts to become really noticeable. 32x is not recommended f
 
 Temporal upscaling will complain if the screen resolution is not divisible by the chose number, this will be fixed in the future. 8x will divide the screen by 2 vertically and by 4 horizontally.
 
+Left: fps when disabled, right enabled
+
+![image](https://user-images.githubusercontent.com/11978271/212190889-b5d32552-1c3d-4922-b7b0-84d7b8db71a1.png)
+
+
 # Noise detiling
 
 Fixes tiling in the noise, performance intensive. Left: disabled. Right: enabled.
