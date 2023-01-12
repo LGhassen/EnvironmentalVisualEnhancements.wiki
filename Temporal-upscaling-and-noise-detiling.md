@@ -15,3 +15,5 @@ At 16x quality loss starts to become really noticeable. 32x is not recommended f
 Temporal upscaling will complain if the screen resolution is not divisible by the chose number, this will be fixed in the future. 8x will divide the screen by 2 vertically and by 4 horizontally.
 
 # Noise detiling
+
+![image](https://user-images.githubusercontent.com/11978271/212186858-ebf1ce95-cf46-4c6c-bef8-53c9c870ef6a.png)
