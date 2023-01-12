@@ -5,9 +5,6 @@ An in-game cloud painter can be accessed via the CloudPainterManager
 It can paint to cloud coverage, cloud type and cloud color and export textures.
 
 
-
-
-
 ## Usage
 
 Just select the cloud layer you want
@@ -16,6 +13,8 @@ Just select the cloud layer you want
 
 Select a mode (coverage, type, coverage+type, color), enter the brush values you want and start painting
 
+
+See youtube video:
 [![See youtube video](https://i.ytimg.com/vi/a96inAa04q4/maxresdefault.jpg)](https://www.youtube.com/watch?v=a96inAa04q4)
 
 When done you can save textures (they will be saved to GameData/EVETextureExports) or you can reset them to how they originally were.
