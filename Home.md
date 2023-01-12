@@ -2,4 +2,4 @@
 
 Welcome to the EnvironmentalVisualEnhancements wiki!
 
-This wiki mostly documents the new raymarched clouds and how to configure them.
+This wiki documents the new raymarched clouds and how to configure them.
