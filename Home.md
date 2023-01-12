@@ -1,4 +1,4 @@
-![](https://i.imgur.com/OL825qE.png)
+![](https://i.imgur.com/wsqUyoL.png)
 
 Welcome to the EnvironmentalVisualEnhancements wiki!
 
