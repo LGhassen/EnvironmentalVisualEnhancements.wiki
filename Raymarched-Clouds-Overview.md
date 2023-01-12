@@ -50,4 +50,7 @@ This is easiest to understand and manipulate if you use the painter tool in-game
 
 I typically also use noise as a base to create variation of small size clouds and then paint the big formations in-game.
 
+This is how I made the volcanoes on Laythe also
+
+
 ## Time settings
