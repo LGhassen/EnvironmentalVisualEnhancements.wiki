@@ -1,7 +1,5 @@
 This section describes how the Raymarched clouds work and some key Concepts
 
-- [Overview](#overview)
-
 ## Overview
 
 The clouds are modeled using a combination of 2D textures (equirectangular or cubemaps) which define where and how clouds appear, and 3d noise to add detail to the shapes created from the 2D textures. This is done for every cloud layer.
