@@ -24,6 +24,8 @@ Detail of a satellite image layered with noise, this works well in-game and the 
 
 ![](https://i.imgur.com/5sfpXlr.png)
 
+Feel free to experiment.
+
 ## Cloud type map
 
 This map is sort of like a "biome map" of the clouds, it controls where specific types of clouds appear.
