@@ -9,7 +9,7 @@
 
 * [Cloud configuration](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration)
 
-* [Raymarching quality configuration](https://github.com/LGhassen/EnvironmentalVisualEnhancements/Raymarched-quality-configuration)
+* [Time settings](https://github.com/LGhassen/EnvironmentalVisualEnhancements/Time-settings)
 
 ## Global quality settings
 
