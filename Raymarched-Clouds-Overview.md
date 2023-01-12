@@ -8,7 +8,7 @@ Volumetric cloud layers should not overlap (in altitudes) as then they will rend
 
 ## Coverage map
 
-This map holds the "coverage" value which defines how much cloud over should appear at each point. A value of 0 is a clear sky, a value of 1 is fully overcast, note that values in-between don't make the cloud more or less transparent, instead they make the clouds inflate and deflate in a natural way.
+This map holds the "coverage" value which defines how much cloud cover should appear at each point. A value of 0 is a clear sky, a value of 1 is fully overcast, note that values in-between don't make the cloud more or less transparent, instead they make the clouds inflate and deflate in a natural way.
 
 Examples from terragen but the principle is the same:
 
