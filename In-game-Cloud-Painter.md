@@ -21,4 +21,4 @@ When done you can save textures (they will be saved to GameData/EVETextureExport
 
 ## Limitations
 * Doesn't support cubemaps for now
-* Doesn't correctly handle any alphamaps but alphamap_R
+* Doesn't correctly handle any alphamaps apart from alphamap_R
