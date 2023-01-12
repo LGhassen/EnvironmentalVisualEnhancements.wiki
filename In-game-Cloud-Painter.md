@@ -1,4 +1,4 @@
-#Overview
+## Overview
 
 An in-game cloud painter can be accessed via the CloudPainterManager
 
@@ -10,7 +10,7 @@ See video:
 
 [![IMAGE ALT TEXT HERE](https://i.ytimg.com/vi/a96inAa04q4/maxresdefault.jpg)](https://www.youtube.com/watch?v=a96inAa04q4)
 
-#Usage
+## Usage
 
 Just select the cloud layer you want, select a mode (coverage, type, coverage+type, color), enter the brush values you want and start painting.
 
