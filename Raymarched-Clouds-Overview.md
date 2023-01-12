@@ -32,7 +32,7 @@ This map is sort of like a "biome map" of the clouds, it controls where specific
 
 Once you've configured your cloud types (see related config section, [INSERT LINK]), you can paint on this map where they appear.
 
-If you have n cloud types, then each cloud type will be indexed on the map by the value (i-1)/(n-1) where i is the index of the cloud in the list.
+If you have n cloud types, then each cloud type will be indexed on the map by the value (i-1)/(n-1) where i is the index of the cloud in the list. You can bave 16 cloud types max per layer, if you need to have more contact me and I can add them.
 
 Values in between cloud types are an interpolation of both (note that all the properties are interpolated, vertical profile, noise size etc).
 
