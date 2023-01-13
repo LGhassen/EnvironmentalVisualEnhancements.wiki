@@ -75,6 +75,8 @@ On thin rain/fog these shadows form godrays.
 
 This is a new concept to make the clouds appear or disappear at certain points in time. To create things like intermittent rain, fog, cloud layers etc... This also affects the 2d layer so they are consistent  with the volumetrics.
 
+See the relevant config section [here](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Time-settings)
+
 When a cloud fully disappears it is not loaded and will not use any performance.
 
 There are two transition modes:
