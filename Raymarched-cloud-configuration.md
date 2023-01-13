@@ -47,6 +47,16 @@ There is no in-game preview of the noise generated but it will be added. For now
 
 See [this link](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-Clouds-Overview#coverage-map) for an explanation of what each map type does.
 
+Cubemap type 2_1 (the one with 2 textures each containing a face in each RGB channel) isn't supported for now, equirectangular and cubemap with 6 textures are supported.
+
+The same cubemap type needs to be used for all the textures on the same layer. Otherwise it won't work.
+
+Alphamaps are supported and a different one can be used per texture.
+
+CoverageMap will use the alpha channel by default if no alphamap is selected.
+
+CloudTypeMap will use the red  channel by default if no alphamap is selected.
+
 ## CloudTypes
 
 A list of defined cloud-types, see [this link](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-Clouds-Overview#cloud-type-map) for an overview of what cloud types are.
