@@ -10,6 +10,8 @@ Volumetric cloud layers should not overlap (in altitudes) as then they will rend
 
 This map holds the "coverage" value which defines how much cloud cover should appear at each point. A value of 0 is a clear sky, a value of 1 is fully overcast, note that values in-between don't make the cloud more or less transparent, instead they make the clouds inflate and deflate in a natural way.
 
+You can get a feel for how this works in-game by using the [painter tool](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/In-game-Cloud-Painter)
+
 Examples from terragen but the principle is the same:
 
 ![](https://planetside.co.uk/wiki/images/8/86/EasyCld_95_MainTab_Coverage0p4.jpg)
@@ -18,7 +20,7 @@ Examples from terragen but the principle is the same:
 
 Satellite cloud maps work well as coverage maps but they can look flat and uniform inside the covered areas.
 
-For this reason I typically layer them with noise generated with software like [TerraNoise](https://www.guruware.at/main/terraNoise/index.html) (a simple perlin noise at the right frequency is enough to start, layer it in with photoshop but set the minimum value of the noise to be a middle value instead of 0 so it doesn't eat your cloud map) or paint over them by hand with the in-game cloud painter. For this reason the coverage map used by the raymarched cloud layer can be distinct from the 2d MainTex used by the 2d layer.
+For this reason I typically layer them with noise generated with software like [TerraNoise](https://www.guruware.at/main/terraNoise/index.html) (a simple perlin noise at the right frequency is enough to start, layer it in with photoshop but set the minimum value of the noise to be a middle value instead of 0 so it doesn't eat your cloud map) or paint over them by hand with the [painter tool in-game](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/In-game-Cloud-Painter). For this reason the coverage map used by the raymarched cloud layer can be distinct from the 2d MainTex used by the 2d layer.
 
 Detail of a satellite image layered with noise, this works well in-game and the noise in the 2d texture interacts with the 3d noise to produce a good level of variation:
 
@@ -48,7 +50,7 @@ We get this:
 
 ![](https://i.imgur.com/6xvUrKa.png)
 
-This is easiest to understand and manipulate if you use the painter tool in-game as then you don't have to mess with intermediate values, you just select the cloud type you want and paint directly.
+This is easiest to understand and manipulate if you use the [painter tool in-game](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/In-game-Cloud-Painter) as then you don't have to mess with intermediate values, you just select the cloud type you want and paint directly.
 
 I typically also use noise as a base to create variation of small size clouds and then paint the big formations in-game.
 
