@@ -14,6 +14,6 @@ Add the timeSettings node to your cloud layer or add it via the UI: [insert imag
 
 * FadeTime: How long to fade the clouds in when they start being active, and to fade them out. These are subsets of Duration.
 
-* Offset: Offset the time at which the cycle starts.
+* Offset: Offset the time at which the cycle starts. Otherwise the first cycle starts at the game's universal time of 0.
 
 * FadeMode: Coverage or Density. See what they do [here](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-Clouds-Overview#time-settings)
