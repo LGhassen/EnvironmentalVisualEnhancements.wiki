@@ -32,7 +32,7 @@ Feel free to experiment.
 
 This map is sort of like a "biome map" of the clouds, it controls where specific types of clouds appear.
 
-Once you've configured your cloud types (see related config section, [INSERT LINK]), you can paint on this map where they appear.
+Once you've configured your cloud types (see related [config section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#cloudtypes)), you can paint on this map where they appear.
 
 If you have n cloud types, then each cloud type will be indexed on the map by the value (i-1)/(n-1) where i is the index of the cloud in the list. You can have 16 cloud types max per layer, if you need to have more contact me and I can add them.
 
