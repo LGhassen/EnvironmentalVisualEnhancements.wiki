@@ -44,7 +44,7 @@ I have 5 cloud types defined, 3 for smaller ones, and 2 for towering clouds. The
 
 Therefore by painting this:
 
-![](https://i.imgur.com/P2u33PQ.png)
+![image](https://user-images.githubusercontent.com/11978271/212299942-5c0919b3-6be4-44dc-b2d3-fbe90f14e03c.png)
 
 We get this:
 
