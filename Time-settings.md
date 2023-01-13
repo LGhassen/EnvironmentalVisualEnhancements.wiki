@@ -16,4 +16,4 @@ Add the timeSettings node to your cloud layer or add it via the UI: [insert imag
 
 * RepeatInterval
 
-* FadeMode: Coverage or Density: See what they do [here](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-Clouds-Overview#time-settings)
+* FadeMode: Coverage or Density. See what they do in the .gifs here [here](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-Clouds-Overview#time-settings)
