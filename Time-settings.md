@@ -2,7 +2,7 @@ Time settings is a new node you can add to the Cloud object to enable/disable th
 
 ## Adding time settings
 
-Add the timeSettings node to your cloud layer or add it via the UI: [insert image]
+Add the timeSettings node to your cloud layer or add it via the UI.
 
 ## Variables
 
