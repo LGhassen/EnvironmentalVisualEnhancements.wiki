@@ -8,7 +8,7 @@ Add the timeSettings node to your cloud layer or add it via the UI: [insert imag
 
 [insert diagram explaining time settings here]
 
-All these variables are in seconds.
+All these variables are in **seconds**.
 
 * RepeatInterval: How much time before the cycle (clouds being active then inactive) repeats
 
