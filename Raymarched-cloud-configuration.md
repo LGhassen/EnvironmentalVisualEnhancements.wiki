@@ -19,6 +19,8 @@ To add a volumetric layer add a layerRaymarchedVolume node to your clouds Object
 
 * DetailNoiseTiling: The size at which the detail noise will be tiled, see the noise section below for explanation.
 
+* UseDetailTex: If the detail tex should be used with the coverageMap (useful to create dynamic clouds). This has a performance cost so isn't enabled by default.
+
 ## Noise
 
 3d noise is used to add detail to the cloud and can be configured here. A small 3d noise texture is generated via these settings.
@@ -33,7 +35,7 @@ Settings:
 
 You can add a worley node for worley noise, perlin node for perlin noise, or both for a mix (perlin-worley).
 
-Each nopde will have these settings:
+Each node will have these settings:
 
 * Octaves: The number of times noise is layered. [Explanation](http://www.campi3d.com/External/MariExtensionPack/userGuide5R4v1/Understandingsomebasicnoiseterms.html#Octaves)
 * Periods: How many periods of noise, how fine/small the noise will be. This is the same as [Frequency](http://www.campi3d.com/External/MariExtensionPack/userGuide5R4v1/Understandingsomebasicnoiseterms.html#Frequency)
@@ -57,6 +59,8 @@ CoverageMap will use the alpha channel by default if no alphamap is selected.
 
 CloudTypeMap will use the red  channel by default if no alphamap is selected.
 
+The detailTexture of the 2d layer can be reused with the coverageMap here (useful to create dynamic clouds), for that you need to check the useDetailTex option. This has a performance cost so isn't enabled by default.
+
 ## CloudTypes
 
 A list of defined cloud-types, see [this link](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-Clouds-Overview#cloud-type-map) for an overview of what cloud types are.
@@ -69,9 +73,7 @@ Settings:
 
 * MinAltitude and MaxAltitude: Defines the altitude ranges at which the volumetrics will appear. Volumetric layers that are active (see time settings) should not overlap or they will render wrong.
 
-* CoverageCurve: A float curve defining the "vertical profile" of the cloud. Can be used to create any cloud shape. Different shapes of different cloud types will be interpolated between them if you paint intermediary values on the cloud type map. See the CoverageCurve in effect in this video:
-
-[![See youtube video](https://i.ytimg.com/vi/a96inAa04q4/ejpxSUyc8p8.jpg)](https://www.youtube.com/watch?v=ejpxSUyc8p8)
+* CoverageCurve: A float curve defining the "vertical profile" of the cloud. Can be used to create any cloud shape. Different shapes of different cloud types will be interpolated between them if you paint intermediary values on the cloud type map. See the CoverageCurve in effect in this video: [youtube](https://www.youtube.com/watch?v=ejpxSUyc8p8)
 
 * BaseNoiseTiling: The size at which the base noise will be tiled (see noise section above)
 
@@ -82,3 +84,14 @@ Settings:
 * Density: How dense the cloud is. Smaller values should use bigger raymarching steps to keep performance. See raymarching settings quality section below. Additionally density may need to be adjusted for the cloud's scale. Super big clouds will look weird if they are too dense as lighting won't get inside them.
 
 ## RaymarchingSettings
+
+The volume is stepped through in discrete steps and evaluated. This is called raymarching, the smaller the step size, the higher the quality, the slower it will run. The bigger the step size, the faster it will be but it will become noisier and noisier. The goal of these settings is to find the sweet spot, as a general rule the smaller your noise scale the smaller the step sizes need to be to sample it. The lower the density the higher the step size can be. Adjust until you get good performance and no/less noise.
+
+* BaseStepSize: The step size of the raymarching at the camera position.
+* AdaptiveStepSizeFactor: How quickly to increase the step size when raymarching, this helps performance where less precision is needed in the distance.
+* MaxStepSize: The maximum step size to use with the adaptive stepping configured above.
+
+Additionally, inside the raymarch a secondary one is needed to check how much light reaches the cloud. The number of steps and max distance of which can be configured here, this affects the look of the cloud but also will cause noise if the number of steps is too low for the distance selected.
+
+* LightMarchSteps: THe number of samples used for the secondary raymarch
+* LightMarchDistance: How far to raymarch
