@@ -43,12 +43,27 @@ Each nopde will have these settings:
 
 There is no in-game preview of the noise generated but it will be added. For now you can preview it on the clouds themselves.
 
-## CoverageMap
+## CoverageMap, CloudTypeMap and CloudColorMap 
 
-## CloudTypeMap
-
-## CloudColorMap 
+See [this link](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-Clouds-Overview#coverage-map) for an explanation of what each map type does.
 
 ## CloudTypes
+
+A list of defined cloud-types, see [this link](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-Clouds-Overview#cloud-type-map) for an overview of what cloud types are.
+
+You can add or remove CloudTypes in-game via the UI but it will only add or remove new types at the end of the list.
+
+Settings:
+
+* TypeName: Name of the cloud type, for you to keep track of the types, or for selecting the type in the in-game painter.
+* MinAltitude and MaxAltitude: Defines the altitude ranges at which the volumetrics will appear. Volumetric layers that are active (see time settings) should not overlap or they will render wrong.
+* CoverageCurve: A float curve defining the "vertical profile" of the cloud. Can be used to create any cloud shape. Different shapes of different cloud types will be interpolated between them if you paint intermediary values on the cloud type map. See the CoverageCurve in effect in this video:
+
+
+* interpolateCloudHeights = true
+* baseNoiseTiling = 80000
+* density = 0.003
+
+
 
 ## RaymarchingSettings
