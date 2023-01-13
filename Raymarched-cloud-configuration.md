@@ -73,7 +73,7 @@ Settings:
 
 * MinAltitude and MaxAltitude: Defines the altitude ranges at which the volumetrics will appear. Volumetric layers that are active (see time settings) should not overlap or they will render wrong.
 
-* CoverageCurve: A float curve defining the "vertical profile" of the cloud. Can be used to create any cloud shape. Different shapes of different cloud types will be interpolated between them if you paint intermediary values on the cloud type map. See the CoverageCurve in effect in this video: [youtube](https://www.youtube.com/watch?v=ejpxSUyc8p8)
+* CoverageCurve:  A [float curve](https://forum.kerbalspaceprogram.com/index.php?/topic/84201-info-ksp-floatcurves-and-you-the-magic-of-tangents/) defining the "vertical profile" of the cloud. Can be used to create any cloud shape. Different shapes of different cloud types will be interpolated between them if you paint intermediary values on the cloud type map. See the CoverageCurve in effect in this video: [youtube](https://www.youtube.com/watch?v=ejpxSUyc8p8) There is no visual editor in the game for now, and the values are difficult to edit by text, so you can use waterfall's editor in-game or you can use one of these: [example](https://forum.kerbalspaceprogram.com/index.php?/topic/112317-18-amazing-curve-editor-13/), [other example](https://forum.kerbalspaceprogram.com/index.php?/topic/75187-unity-floatcurve-editor-10/)
 
 * BaseNoiseTiling: The size at which the base noise will be tiled (see noise section above)
 
