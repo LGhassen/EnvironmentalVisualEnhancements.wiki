@@ -4,8 +4,9 @@ Time settings is a new node you can add to the Cloud object, it applies to the 2
 
 Add the timeSettings node to your cloud layer or add it via the UI: [insert image]
 
-
 ## Variables
+
+[insert diagram explaining time settings here]
 
 * Duration
 
