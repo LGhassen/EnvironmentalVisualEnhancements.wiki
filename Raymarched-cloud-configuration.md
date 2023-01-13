@@ -59,11 +59,15 @@ Settings:
 * MinAltitude and MaxAltitude: Defines the altitude ranges at which the volumetrics will appear. Volumetric layers that are active (see time settings) should not overlap or they will render wrong.
 * CoverageCurve: A float curve defining the "vertical profile" of the cloud. Can be used to create any cloud shape. Different shapes of different cloud types will be interpolated between them if you paint intermediary values on the cloud type map. See the CoverageCurve in effect in this video:
 
+[![See youtube video](https://i.ytimg.com/vi/a96inAa04q4/ejpxSUyc8p8.jpg)](https://www.youtube.com/watch?v=ejpxSUyc8p8)
 
-* interpolateCloudHeights = true
-* baseNoiseTiling = 80000
-* density = 0.003
+* BaseNoiseTiling: The size at which the base noise will be tiled (see noise section above)
 
+* DetailNoiseStrength: The strength of the detail Noise  (see noise section above)
+
+* InterpolateCloudHeights: If this cloud's curve should be interpolated with that of its neighbours when blending them. Check this if you have a specific shape which you don't want to get "warped" when mixing the cloud type with its neighbours.
+
+* Density: How dense the cloud is. Smaller values should use bigger raymarching steps to keep performance. See raymarching settings quality section below.
 
 
 ## RaymarchingSettings
