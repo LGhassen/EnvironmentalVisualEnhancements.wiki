@@ -9,7 +9,7 @@ To add a volumetric layer add a layerRaymarchedVolume node to your clouds Object
 
 * SkylightMultiplier: How much light the clouds receive from the (Scatterer) sky, this ignores tint at the moment.
 
-* ReceiveShadowsFromLayer: Name of a layer on the same planet to receive shadows from, needs to be a layer with raymarched volumetrics, the coverage map of the volumetrics will be used.
+* ReceiveShadowsFromLayer: Name of a layer on the same planet to receive shadows from, needs to be a layer with raymarched volumetrics, the coverage map of the volumetrics will be used. See [inter-layer shadows](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-Clouds-Overview#inter-layer-shadows)
 
 * ReceivedShadowsDensity: Density of the received shadows. Adjust to taste
 
@@ -56,7 +56,9 @@ You can add or remove CloudTypes in-game via the UI but it will only add or remo
 Settings:
 
 * TypeName: Name of the cloud type, for you to keep track of the types, or for selecting the type in the in-game painter.
+
 * MinAltitude and MaxAltitude: Defines the altitude ranges at which the volumetrics will appear. Volumetric layers that are active (see time settings) should not overlap or they will render wrong.
+
 * CoverageCurve: A float curve defining the "vertical profile" of the cloud. Can be used to create any cloud shape. Different shapes of different cloud types will be interpolated between them if you paint intermediary values on the cloud type map. See the CoverageCurve in effect in this video:
 
 [![See youtube video](https://i.ytimg.com/vi/a96inAa04q4/ejpxSUyc8p8.jpg)](https://www.youtube.com/watch?v=ejpxSUyc8p8)
@@ -67,7 +69,6 @@ Settings:
 
 * InterpolateCloudHeights: If this cloud's curve should be interpolated with that of its neighbours when blending them. Check this if you have a specific shape which you don't want to get "warped" when mixing the cloud type with its neighbours.
 
-* Density: How dense the cloud is. Smaller values should use bigger raymarching steps to keep performance. See raymarching settings quality section below.
-
+* Density: How dense the cloud is. Smaller values should use bigger raymarching steps to keep performance. See raymarching settings quality section below. Additionally density may need to be adjusted for the cloud's scale. Super big clouds will look weird if they are too dense as lighting won't get inside them.
 
 ## RaymarchingSettings
