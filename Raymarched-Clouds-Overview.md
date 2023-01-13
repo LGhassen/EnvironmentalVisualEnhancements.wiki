@@ -80,12 +80,12 @@ When a cloud fully disappears it is not loaded and will not use any performance.
 There are two transition modes:
 
 * Coverage: Changes the coverage value while doing a transition, clouds appear to shrink or inflate while transitioning.
-Example: 
+Example of clouds fading in: 
 
 ![](https://thumbs.gfycat.com/LeadingImmediateBobcat-size_restricted.gif)
 
 * Density: Clouds slowly become more or less transparent but don't change shape, I typically use this for rain/fog.
-Example:
+Example of fog fading in:
 
 ![](https://thumbs.gfycat.com/TinyGrayAvocet-size_restricted.gif)
 
