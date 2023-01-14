@@ -22,3 +22,5 @@ When done you can save textures (they will be saved to GameData/EVETextureExport
 ## Limitations
 * Doesn't support cubemaps for now
 * Doesn't correctly handle any alphamaps apart from alphamap_R
+* Will create the same resolution textures as the textures you start with
+* If a texture type isn't assigned to the layer before painting you will not be able to paint in that mode
