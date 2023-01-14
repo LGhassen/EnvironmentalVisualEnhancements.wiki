@@ -1,13 +1,15 @@
 ## Overview
 
-An in-game cloud painter can be accessed via the CloudPainterManager
+An in-game cloud painter can be accessed from the UI via the CloudPainterManager.
 
 It can paint to cloud coverage, cloud type and cloud color and export textures.
 
 
 ## Usage
 
-Just select the cloud layer you want
+Open the UI with ctrl + alt + 0, then navigate to CloudPainterManager with the top right arrow.
+
+Now just select the cloud layer you want and press paint.
 
 ![image](https://user-images.githubusercontent.com/11978271/212187512-7c62ab38-d16b-4a06-80c8-edb682a4f8b8.png)
 
