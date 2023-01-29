@@ -20,7 +20,7 @@ Examples from terragen but the principle is the same:
 
 Satellite cloud maps work well as coverage maps but they can look flat and uniform inside the covered areas.
 
-For this reason I typically layer them with noise generated with software like [TerraNoise](https://www.guruware.at/main/terraNoise/index.html) (a simple perlin noise at the right frequency is enough to start, layer it in with photoshop but set the minimum value of the noise to be a middle value instead of 0 so it doesn't eat your cloud map) or paint over them by hand with the [painter tool in-game](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/In-game-Cloud-Painter). For this reason the coverage map used by the raymarched cloud layer can be distinct from the 2d MainTex used by the 2d layer.
+For this reason I typically layer them with noise generated with software like [TerraNoise](https://www.guruware.at/main/terraNoise/index.html) (you can generate a spherical/equirectangular noise directly with the aforementioned software, a simple perlin noise at the right frequency is enough to start, layer it in with photoshop but set the minimum value of the noise to be a middle value instead of 0 so it doesn't eat your cloud map) or paint over them by hand with the [painter tool in-game](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/In-game-Cloud-Painter). For this reason the coverage map used by the raymarched cloud layer can be distinct from the 2d MainTex used by the 2d layer.
 
 Example: Detail of a satellite image layered with noise, this works well in-game and the noise in the 2d texture interacts with the 3d noise to produce a good level of variation:
 
