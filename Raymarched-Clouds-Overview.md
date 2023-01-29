@@ -54,7 +54,7 @@ This is easiest to understand and manipulate if you use the [painter tool in-gam
 
 I typically also use noise as a base to create variation of small size clouds and then paint the big formations in-game.
 
-3 Cloud types where used to make the volcanoes on Laythe
+3 Cloud types were used to make the volcanoes on Laythe
 
 ![](https://i.imgur.com/W2L2e0c.png)
 ## Cloud color map
