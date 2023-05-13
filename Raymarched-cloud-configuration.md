@@ -49,7 +49,7 @@ There is no in-game preview of the noise generated but it will be added. For now
 
 ### Curl noise (upcoming in Release 2)
 
-## CoverageMap, CloudTypeMap and CloudColorMap 
+## CoverageMap, CloudTypeMap, CloudColorMap and FlowMap
 
 See [this link](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-Clouds-Overview#coverage-map) for an explanation of what each map type does.
 
