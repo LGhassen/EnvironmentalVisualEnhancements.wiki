@@ -65,9 +65,17 @@ A color map the cloud at that location will use, if used this color will be mult
 
 Flowmaps are used to simulate the movement of clouds. They work by encoding directional information in the RGB channels of the texture. This is then used to make the clouds move locally. This can be used to make storms, moving bands on gas giants or other moving features.
 
+![](https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExM2MzZmEzNDM3OTdhNTUwNWViZjQ4NDg3NzA0NmQ1NzRmMjIxNmU1NyZlcD12MV9pbnRlcm5hbF9naWZzX2dpZklkJmN0PWc/7Q4kqjShJRrFHCCbd6/giphy.gif)
+
+![](https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExNWEyODZkOWRhMjc1ZTE1YjcwNDM3ZmJmMDBiNzhhOGRiNTM0ODAxMyZlcD12MV9pbnRlcm5hbF9naWZzX2dpZklkJmN0PWc/PGFq111lqBxqB3ePSv/giphy.gif)
+
 The red channel encodes movement in the tangent direction, green channel in bitangent direction, and blue channel in up/normal direction. Encoded flow can be negative or positive, however [-1,1] has to be stored as [0, 1] in the image file, therefore a value of 0.5 for any channel means zero flow in that direction.
 
-Painting a flowmap texture is challenging, think of it like trying to paint a normalmap by hand. For this reason I recommend using the in-game band and vortex tools (see related section [TODO add link when done]). Alternatively, an easy trick is to generate a curl field from a black and white image (for example from a gas giant texture). Generally a curl field will make stuff flow around painted features, so if you paint a soft sphere it will generate a swirl around it. Generating a curl field is very easy: Generate a normalmap using a normalmap generator, then rotate the X and Y vectors by 90°, to accomplish this rotation just flip the R and G channels of your image, then you might have to invert either channel depending on how your normalmap was generated. Typically I've used https://cpetry.github.io/NormalMap-Online/ and only had to flip the R and G channels. 
+![](https://www.opengl-tutorial.org/assets/images/tuto-13-normal-mapping/NTBFromUVs.png)
+
+Painting a flowmap texture is challenging, think of it like trying to paint a normalmap by hand. For this reason I recommend using the in-game band and vortex tools (see related section [TODO add link when done]). Alternatively, an easy trick is to generate a curl field from a black and white image (for example from a gas giant texture). Generally a curl field will make stuff flow around painted features, so if you paint a soft sphere it will generate a swirl around it. Generating a curl field is very easy: Generate a normalmap using a normalmap generator, then rotate the X and Y vectors by 90°, to accomplish this rotation just flip the R and G channels of your image, then you might have to invert either channel depending on how your normalmap was generated. Typically I've used https://cpetry.github.io/NormalMap-Online/ and only had to flip the R and G channels. You may have to blur the image if you have a lot of high-frequency detail.
+
+![From left to right: Input, normal vectors, curl vectors](https://i.imgur.com/t2TIXdR.png)
 
 For the raymarched volumetric clouds only the noise will be moved, coverage, cloud type and colormap information stays as is.
 
