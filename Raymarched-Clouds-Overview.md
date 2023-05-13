@@ -95,6 +95,8 @@ Another thing to keep in mind is that flowmaps and [noise detiling](https://gith
 
 ## Particle fields (upcoming in Release 2)
 
+## Ambient sounds (upcoming in Release 2)
+
 ## Inter-layer shadows
 
 A volumetric layer can receive shadows from one other layer (which can be configured). The shadows are generated only from the 2d coverage map of the other layer.
