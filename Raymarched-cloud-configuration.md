@@ -45,6 +45,10 @@ Each node will have these settings:
 
 There is no in-game preview of the noise generated but it will be added. For now you can preview it on the clouds themselves.
 
+### Separate detail noise settings (upcoming in Release 2)
+
+### Curl noise (upcoming in Release 2)
+
 ## CoverageMap, CloudTypeMap and CloudColorMap 
 
 See [this link](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-Clouds-Overview#coverage-map) for an explanation of what each map type does.
