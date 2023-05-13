@@ -73,7 +73,11 @@ The red channel encodes movement in the tangent direction, green channel in bita
 
 ![](https://www.opengl-tutorial.org/assets/images/tuto-13-normal-mapping/NTBFromUVs.png)
 
-Painting a flowmap texture is challenging, think of it like trying to paint a normalmap by hand. For this reason I recommend using the in-game band and vortex tools (see related section [TODO add link when done]). Alternatively, an easy trick is to generate a curl field from a black and white image (for example from a gas giant texture). Generally a curl field will make stuff flow around painted features, so if you paint a soft sphere it will generate a swirl around it. Generating a curl field is very easy: Generate a normalmap using a normalmap generator, then rotate the X and Y vectors by 90°, to accomplish this rotation just flip the R and G channels of your image, then you might have to invert either channel depending on how your normalmap was generated. Typically I've used https://cpetry.github.io/NormalMap-Online/ and only had to flip the R and G channels. You may have to blur the image if you have a lot of high-frequency detail.
+Painting a flowmap texture is challenging, think of it like trying to paint a normalmap by hand. For this reason I recommend using the in-game band and vortex tools (see related section [TODO add link when done]). Alternatively, an easy trick is to generate a curl field from a black and white image (for example from a gas giant texture). Generally a curl field will make stuff flow around painted features, so if you paint a soft sphere it will generate a swirl around it.
+
+Generating a curl field is very easy:
+* Generate a normalmap using a normalmap generator, you may have to blur the input image if you have a lot of high-frequency detail.
+* Rotate the X and Y vectors by 90°, to accomplish this rotation just flip the R and G channels of your image, then you might have to invert either channel depending on how your normalmap was generated. Typically I've used https://cpetry.github.io/NormalMap-Online/ and only had to flip the R and G channels
 
 ![From left to right: Input, normal vectors, curl vectors](https://i.imgur.com/t2TIXdR.png)
 
