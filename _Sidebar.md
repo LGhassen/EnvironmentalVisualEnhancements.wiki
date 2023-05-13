@@ -11,6 +11,10 @@
 
 * [Time settings](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Time-settings)
 
+* [Lightning (upcoming in Release 2)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Lightning)
+
+* [Particle fields (upcoming in Release 2)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Particle-fields)
+
 ## Global quality settings
 
 * [Temporal upscaling and noise detiling](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Temporal-upscaling-and-noise-detiling)
