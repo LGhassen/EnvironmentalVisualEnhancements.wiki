@@ -77,6 +77,8 @@ Painting a flowmap texture is challenging, think of it like trying to paint a no
 
 ![From left to right: Input, normal vectors, curl vectors](https://i.imgur.com/t2TIXdR.png)
 
+_From left to right: Input, normal vectors, curl vectors_
+
 For the raymarched volumetric clouds only the noise will be moved, coverage, cloud type and colormap information stays as is.
 
 For the 2d clouds the main texture will be moved, bands can be painted in map view with the appropriate painting mode.
