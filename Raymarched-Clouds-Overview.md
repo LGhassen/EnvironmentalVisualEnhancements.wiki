@@ -38,10 +38,10 @@ If you have n cloud types, then each cloud type will be indexed on the map by th
 
 So accordingly if you have 4 cloud types:
 
-Cloud type 1 is 0
-Cloud type 2 is 85
-Cloud type 3 is 171
-Cloud type 4 is 255
+* Cloud type 1 is 0
+* Cloud type 2 is 85
+* Cloud type 3 is 171
+* Cloud type 4 is 255
 
 Values in between cloud types are an interpolation of both (note that all the properties are interpolated, vertical profile, noise size etc).
 
