@@ -9,24 +9,28 @@ Lighting is spawned at random times using the spawnChancePerSecond variable, whe
 ## Settings
 
 * name: The lightning config name, you will use this to reference a lightning config in a volumetric layer config
+
 * spawnChancePerSecond: The spawn chance per second for a lightning bolt. This is then further modulated by the lightningFrequency of the cloud type. Note that this is a "chance" and exact spawn times are randomized. 
 * minSpawnRange: The spawn range of the lightning is increased with the camera altitude, and decreased when closer to the planet surface so as to maximize the number of visible lightning strikes, this is the minimum spawn range that will be used when you get closer to sea level.
+* spawnAltitude: The altitude at which the lightning will be spawned, this is the altitude at which the coverage and coverageCurve will be checked for spawning the lightning, so this needs to match what you have in the volumetric layer.
+
 * lifeTime: How long the lightning strike lives, bolt transparency and light intensity will fall off during this lifetime.
 * lightColor: The color of the emitted light
 * lightIntensity: The brightness of the emitted light
 * lightRange: The range of the emitted light
-* spawnAltitude: The altitude at which the lightning will be spawned, this is the altitude at which the coverage and coverageCurve will be checked for spawning the lightning, so this needs to match what you have in the volumetric layer.
+
 * boltWidth: The width of the spawned lightningBolt
 * boltheight: The height of the spawned lightningBolt
 * boltTexture: The texture sheet of lightningBolts
 * lightningSheetCount: The horizontal and vertical counts of textures in the bolt sheet, a random texture from the sheet will be taken at every strike
 * boltColor: Color of the spawned bolt
+
 * soundMinDistance: Sound is modulated by the distance, this is the distance from the camera where sound is at its loudest
 * soundMaxDistance: Sound intensity will falloff in between the minDistance and maxDistance, below maxDistance no sound is audible.
-* realisticAudioDelayMultiplier: Set to 1 for realistic audio delay, disabled by default on my configs because it's confusing and just looks random.
 * nearSounds: A list of sounds that will be played close to the camera, I use loud cracks for these
 * farSounds: A list of sounds that will be played far from the camera, I use deep thunder for these
 * soundFarThreshold: The distance from the camera beyond which far sounds will be used
+* realisticAudioDelayMultiplier: Set to 1 for realistic audio delay, disabled by default on my configs because it's confusing and just looks random.
 
 ## Adding lightning to a volumetric cloud layer
 
