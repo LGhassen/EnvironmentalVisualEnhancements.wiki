@@ -16,6 +16,8 @@ Lighting is spawned at random times using the spawnChancePerSecond variable, whe
 * minSpawnRange: The spawn range of the lightning is increased with the camera altitude, and decreased when closer to the planet surface so as to maximize the number of visible lightning strikes, this is the minimum spawn range that will be used when you get closer to sea level.
 * spawnAltitude: The altitude at which the lightning will be spawned, this is the altitude at which the coverage and coverageCurve will be checked for spawning the lightning, so this needs to match what you have in the volumetric layer.
 
+***
+
 * lifeTime: How long the lightning strike lives, bolt transparency and light intensity will fall off during this lifetime.
 * lightColor: The color of the emitted light
 * lightIntensity: The brightness of the emitted light
