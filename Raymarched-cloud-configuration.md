@@ -7,7 +7,9 @@ To add a volumetric layer add a layerRaymarchedVolume node to your clouds Object
 
 * Color: Color of the volumetric layer, will be multiplied by the value of the color map if used.
 
-* SkylightMultiplier: How much light the clouds receive from the (Scatterer) sky, this ignores tint at the moment.
+* SkylightMultiplier: How much light the clouds receive from the (Scatterer) sky.
+
+* SkyLightTint (added in Release 2): The tint of the skylight, I tend to use 0 for no tint, because with the lack of white balance in KSP this can overpower all the other colors.
 
 * ReceiveShadowsFromLayer: Name of a layer on the same planet to receive shadows from, needs to be a layer with raymarched volumetrics, the coverage map of the volumetrics will be used. See [inter-layer shadows](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-Clouds-Overview#inter-layer-shadows)
 
@@ -86,6 +88,14 @@ Settings:
 * InterpolateCloudHeights: If this cloud's curve should be interpolated with that of its neighbours when blending them. Check this if you have a specific shape which you don't want to get "warped" when mixing the cloud type with its neighbours.
 
 * Density: How dense the cloud is. Smaller values should use bigger raymarching steps to keep performance. See raymarching settings quality section below. Additionally density may need to be adjusted for the cloud's scale. Super big clouds will look weird if they are too dense as lighting won't get inside them.
+
+* LightningFrequency (added in Release2):
+
+* AmbientVolume (added in Release2):
+
+* LightningFrequency (added in Release2):
+
+* ParticleFieldDensity (added in Release2):
 
 ## RaymarchingSettings
 
