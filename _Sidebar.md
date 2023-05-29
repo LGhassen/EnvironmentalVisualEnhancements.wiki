@@ -11,9 +11,9 @@
 
 * [Time settings](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Time-settings)
 
-* [Lightning (upcoming in Release 2)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Lightning)
+* [Lightning (added in Release 2)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Lightning)
 
-* [Particle fields (upcoming in Release 2)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Particle-fields)
+* [Particle fields (added in Release 2)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Particle-fields)
 
 ## Global quality settings
 
