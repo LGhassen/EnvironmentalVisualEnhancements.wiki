@@ -4,7 +4,7 @@ Lightning configs are separate from the cloud layer config, the lightning config
 
 Due to using lights which can be performance-intensive in KSP (due to forward rendering) the number of simultaneous lightning strikes is limited, so spawn chance will appear to be soft-capped.
 
-Lighting is spawned at random times using the spawnChancePerSecond variable, when lightning is about to be spawned, a random position is generated and if a cloud is there (by checking the coverage and densityCurves) and then the spawn chance is further modulated by the cloudtype's lightningFrequency. This allows different types (fog, rain, heavy rain) etc to handle lightning separately in the same layer. The bolt is cast downwards from the spawn point with configurable dimensions.
+Lighting is spawned at random times using the spawnChancePerSecond variable, when lightning is about to be spawned, a random position is generated and if a cloud is there (by checking the coverage and coverageCurves) and then the spawn chance is further modulated by the cloudtype's lightningFrequency. This allows different types (fog, rain, heavy rain) etc to handle lightning separately in the same layer. The bolt is cast downwards from the spawn point with configurable dimensions.
 
 ## Settings
 
