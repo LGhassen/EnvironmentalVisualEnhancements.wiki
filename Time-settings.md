@@ -14,8 +14,7 @@ The horizontal axis is time.
 
 ![image](https://user-images.githubusercontent.com/11978271/212310516-4735308f-4d45-48d6-8ee8-c8e8bdc55f2e.png)
 
-
-All these variables are in **seconds**.
+* Unit (added in Release 2): the time unit used, Seconds or Hours, seconds are used by default and kept for compatibility with configs made with Release 1.
 
 * RepeatInterval: How much time before the cycle (clouds being active then inactive) repeats
 
