@@ -19,11 +19,13 @@ Lighting is spawned at random times using the spawnChancePerSecond variable, whe
 * lightIntensity: The brightness of the emitted light
 * lightRange: The range of the emitted light
 
+
 * boltWidth: The width of the spawned lightningBolt
 * boltheight: The height of the spawned lightningBolt
 * boltTexture: The texture sheet of lightningBolts
 * lightningSheetCount: The horizontal and vertical counts of textures in the bolt sheet, a random texture from the sheet will be taken at every strike
 * boltColor: Color of the spawned bolt
+
 
 * soundMinDistance: Sound is modulated by the distance, this is the distance from the camera where sound is at its loudest
 * soundMaxDistance: Sound intensity will falloff in between the minDistance and maxDistance, below maxDistance no sound is audible.
