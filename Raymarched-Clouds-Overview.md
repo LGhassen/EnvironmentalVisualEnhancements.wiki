@@ -100,11 +100,17 @@ DDS compression will really mess up flowmaps and introduce artifacts, to avoid t
 
 Another thing to keep in mind is that flowmaps and [noise detiling](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Temporal-upscaling-and-noise-detiling#noise-detiling) aren't compatible due to technical and performance reasons, therefore using a flowmap disables detiling by default. However they can be still enabled on a case by case basis but any given area on the cloud layer can only use either flow or detiling, this will cause visible seams between areas with flow and areas without (with have detiling), however this is fine if they are painted on disconnected areas (with empty coverage in-between), so for example I use this on the main layer on Kerbin to make some isolated hurricanes rotate, while the main layer can keep detiling, however on Jool where the bottom layer is all connected I disable detiling to avoid seams.
 
-## Lightning (upcoming in Release 2)
+## Lightning (Added in Release 2)
 
-## Particle fields (upcoming in Release 2)
+![](https://i.imgur.com/My6PLSd.png)
 
-## Ambient sounds (upcoming in Release 2)
+Lightning can be added to cloud layers, it's configurable with a bolt texture, emitted light that affects scenery and clouds, as well as near and far sounds.
+
+Check the related config section here: https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Lightning
+
+## Particle fields (Added in Release 2)
+
+## Ambient sounds (Added in Release 2)
 
 ## Inter-layer shadows
 
