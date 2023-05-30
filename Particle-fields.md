@@ -19,7 +19,7 @@ Only one particle field can be added to a volumetric layer, but a trick to have 
 
 * fieldParticleCount: How many particles the field will contain.
 
-* fieldSize: The distance in front of the camera in which the particles will be rendered, the particle count will be spread evenly around this space.
+* fieldSize: The distance in front of the camera in which the particles will be rendered, the particle count will be spread around this space.
 
 * particleSize: The size of the individual particles, in meters, if the particles don't use any stretch.
 
