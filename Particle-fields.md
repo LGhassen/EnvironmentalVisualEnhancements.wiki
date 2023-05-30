@@ -45,7 +45,7 @@ Only one particle field can be added to a volumetric layer, but a trick to have 
 
 ***
 
-* Splashes: Optional, mostly identical to the above settings, but will be used for separate "splashes" particles which will only appear when in contact with the surface. Used for rain splashes as the name implies. If set to the same fall speed of rain, splashes will appear exactly where particles hit surfaces but they will be short-lived due to technical limitations. If set to a different, lower speed, they won't match the rain particle positions but they will look more natural. The decorrelation doesn't seem to be an issue in practice.
+* Splashes: Optional, mostly identical to the above settings, but will be used for separate "splashes" particles which will only appear when in contact with solid surfaces. Used for rain splashes as the name implies. If set to the same fall speed of rain, splashes will appear exactly where particles hit surfaces but they will be short-lived due to technical limitations. If set to a different, lower speed, they won't match the rain particle positions but they will look more natural. The decorrelation doesn't seem to be an issue in practice.
 
 ## Adding particles to a volumetric cloud layer
 
