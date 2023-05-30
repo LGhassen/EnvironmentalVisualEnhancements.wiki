@@ -43,6 +43,6 @@ The game always compresses uncompressed textures when starting up, so if you use
 
 ## Videos:
 
-[![ScaledFlowmapBands](https://i.ytimg.com/vi/b5TPm_7yqOE/hqdefault.jpg)](https://www.youtube.com/watch?v=b5TPm_7yqO)
+[![ScaledFlowmapBands](https://i.ytimg.com/vi/b5TPm_7yqOE/hqdefault.jpg)](https://www.youtube.com/watch?v=b5TPm_7yqOE&ab_channel=blackrack)
 
 [![Coverage and cloudType](https://i.ytimg.com/vi/a96inAa04q4/maxresdefault.jpg)](https://www.youtube.com/watch?v=a96inAa04q4)
