@@ -112,6 +112,12 @@ Additionally, inside the raymarch a secondary one is needed to check how much li
 
 ## Lightning (added in Release 2)
 
+Optional, the name of a lightning config to use with the volumetric layer. See how to configure lightning [here](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Lightning).
+
 ## ParticleField (added in Release 2)
 
+Optional, the name of a particle field config to use with the volumetric layer. See how to configure lightning [here](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Particle-fields).
+
 ## AmbientSound (added in Release 2)
+
+Optional, the path to a sound file to play inside the cloud layer, the volume will be modulated by the coverage, the coverage curve and the ambientVolume of the cloudType. The game accepts .ogg and .wav files, so I've been using .ogg
