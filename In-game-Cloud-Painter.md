@@ -42,6 +42,7 @@ The game always compresses uncompressed textures when starting up, so if you use
 * When painting cloud coverage and types in-game, lightning and particles won't be able to "see" the new changes until the textures are saved to disk and reloaded in a game restart.
 
 Videos:
+
 [![ScaledFlowmapBands](https://i.ytimg.com/vi/b5TPm_7yqOE/hqdefault.jpg)](https://www.youtube.com/watch?v=b5TPm_7yqO)
 
 [![Coverage and cloudType](https://i.ytimg.com/vi/a96inAa04q4/maxresdefault.jpg)](https://www.youtube.com/watch?v=a96inAa04q4)
