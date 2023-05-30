@@ -14,4 +14,4 @@ Summary of new config sections introduced in released 2:
   * [Skylight Tint](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#layerraymarchedvolume-settings)
 
 
-* Time setting units
+* [Time settings units](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Time-settings#variables)
