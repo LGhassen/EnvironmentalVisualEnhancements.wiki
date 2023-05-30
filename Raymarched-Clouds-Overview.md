@@ -70,7 +70,7 @@ I typically also use noise as a base to create variation of small size clouds an
 
 A color map the cloud at that location will use, if used this color will be multiplied by the configurable color variable of the cloud layer.
 
-## Flowmaps (upcoming in Release 2)
+## Flowmaps (added in Release 2)
 
 Flowmaps are used to simulate the movement of clouds. They work by encoding directional information in the RGB channels of the texture. This is then used to make the clouds move locally. This can be used to make storms, moving bands on gas giants or other moving features.
 
@@ -80,7 +80,7 @@ Flowmaps are used to simulate the movement of clouds. They work by encoding dire
 
 See related [config section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Flowmaps-(added-in-Release-2))
 
-## Lightning (Added in Release 2)
+## Lightning (added in Release 2)
 
 ![](https://i.imgur.com/My6PLSd.png)
 
@@ -88,9 +88,15 @@ Lightning can be added to cloud layers, it's configurable with a bolt texture, e
 
 Check the related [config section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Lightning)
 
-## Particle fields (Added in Release 2)
+## Particle fields (added in Release 2)
 
-## Ambient sounds (Added in Release 2)
+Particle fields are designed to handle lots of small particles efficiently on the GPU, for use in environmental effects such as rain, snow and dust.
+
+See related [config section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Particle-fields)
+
+## Ambient sounds (added in Release 2)
+
+Ambient sounds can be played inside a cloud layer, can be used for rain for example.
 
 ## Inter-layer shadows
 
