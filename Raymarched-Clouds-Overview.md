@@ -92,6 +92,8 @@ Check the related [config section](https://github.com/LGhassen/EnvironmentalVisu
 
 Particle fields are designed to handle lots of small particles efficiently on the GPU, for use in environmental effects such as rain, snow and dust.
 
+![](https://i.imgur.com/2JLWS65.png)
+
 See related [config section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Particle-fields)
 
 ## Ambient sounds (added in Release 2)
