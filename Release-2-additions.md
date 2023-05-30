@@ -7,7 +7,7 @@ Summary of new config sections introduced in released 2:
 * [Flowmaps](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Flowmaps-(added-in-Release-2))
 
 * Cloud configs:
-  * [Separate Detail noise settings](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Flowmaps-(added-in-Release-2))
+  * [Separate Detail noise settings](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#separate-detail-noise-settings-added-in-release-2)
   * [Curl noise](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#curl-noise-added-in-release-2)
   * [Ambient sound](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#ambientsound-added-in-release-2)
   * [Per-type settings for intensity of lightning, particles and ambientSound](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#cloudtypes)
