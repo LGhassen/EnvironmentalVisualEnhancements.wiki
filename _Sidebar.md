@@ -25,6 +25,6 @@
 
 * [In-game cloud painter](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/In-game-Cloud-Painter)
 
-## Additions per release
+## Wiki additions per release
 
 * [Release 2](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Release-2-additions)
