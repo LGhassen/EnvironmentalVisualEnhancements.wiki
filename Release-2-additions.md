@@ -15,8 +15,8 @@ Summary of new config sections introduced in released 2:
 
 * Cloud painter:
 
-  * Scaled and volumetric Flowmap painting
+  * [Scaled and volumetric Flowmap painting](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/In-game-Cloud-Painter#painting-modes)
 
-  * Map view painting
+  * [Map view painting](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/In-game-Cloud-Painter#videos)
 
 * [Time settings units](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Time-settings#variables)
