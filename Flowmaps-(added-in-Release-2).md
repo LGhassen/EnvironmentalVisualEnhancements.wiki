@@ -10,7 +10,7 @@ Painting a flowmap texture is challenging, think of it like trying to paint a no
 
 Generating a curl field is very easy:
 * Generate a normalmap using a normalmap generator, you may have to blur the input image if you have a lot of high-frequency detail.
-* Rotate the X and Y vectors by 90°, to accomplish this rotation just flip the R and G channels of your image, then you might have to invert either channel depending on how your normalmap was generated. Typically I've used https://cpetry.github.io/NormalMap-Online/ and only had to flip the R and G channels
+* Rotate the X and Y vectors by 90°, to accomplish this rotation just switch the R and G channels of your image, then you might have to invert either channel depending on how your normalmap was generated. Typically I've used https://cpetry.github.io/NormalMap-Online/ and only had to flip the R and G channels
 
 ![From left to right: Input, normal vectors, curl vectors](https://i.imgur.com/t2TIXdR.png)
 
