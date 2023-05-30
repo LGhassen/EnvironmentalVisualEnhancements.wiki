@@ -1,4 +1,4 @@
-Particle fields are designed to handle lots of small particles efficiently on the GPU, for use in environmental effects such as rain, snow and dust. They render in a small area around the camera.
+Particle fields are designed to handle lots of small particles efficiently on the GPU, for use in environmental effects such as rain, snow and dust. They render in a small area around the camera. They receive light from player light sources.
 
 ![](https://i.imgur.com/2JLWS65.png)
 
