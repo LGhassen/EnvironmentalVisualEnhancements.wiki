@@ -4,7 +4,8 @@ Particle field configs are separate from the cloud layer config, the Particle fi
 
 The particle field density will be modulated by the cloud's coverage map and coverage curve at the current camera position. Additionally every cloud type has a ParticleFieldDensity variable to further modulate it.
 
-Particles can be made to stretch in their movement direction, this is perfect for making rain. Splashes can also be added for contact with surfaces.
+Particles can be made to stretch in their movement direction, this is perfect for making rain. When the craft is moving they will stretch more in the opposite of the craft's movement direction.
+Splashes can also be added for contact with surfaces.
 
 Only one particle field can be added to a volumetric layer, but a trick to have multiple is to add a second volumetric layer with 0 density and very high step sizes (that way it doesn't cost anything to render). I use this trick to add both snow and rain to the main layer of Kerbin.
 
