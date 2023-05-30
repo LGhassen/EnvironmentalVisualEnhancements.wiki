@@ -1,5 +1,7 @@
 Lightning can now be added to cloud layers, it's configurable with a bolt texture, emitted light that affects scenery and clouds, as well as near and far sounds.
 
+![](https://i.imgur.com/My6PLSd.png)
+
 Lightning configs are separate from the cloud layer config, the lightning config is then referenced in the volumetric cloud config. Lightning has a separate manager and config nodes.
 
 Due to using lights which can be performance-intensive in KSP (due to forward rendering) the number of simultaneous lightning strikes is limited, so spawn chance will appear to be soft-capped.
