@@ -6,7 +6,7 @@ In each flowmap texture, the red channel encodes movement in the tangent directi
 
 ![](https://www.opengl-tutorial.org/assets/images/tuto-13-normal-mapping/NTBFromUVs.png)
 
-Painting a flowmap texture is challenging, think of it like trying to paint a normalmap by hand. For this reason I recommend using the in-game band and vortex tools (see related section [TODO add link when done]). Alternatively, an easy trick is to generate a curl field from a black and white image (for example from a gas giant texture). Generally a curl field will make stuff flow around painted features, so if you paint a soft sphere it will generate a swirl around it.
+Painting a flowmap texture is challenging, think of it like trying to paint a normalmap by hand. For this reason I recommend using the in-game band and vortex tools (see [related section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/In-game-Cloud-Painter#painting-modes)). Alternatively, an easy trick is to generate a curl field from a black and white image (for example from a gas giant texture). Generally a curl field will make stuff flow around painted features, so if you paint a soft sphere it will generate a swirl around it.
 
 Generating a curl field is very easy:
 * Generate a normalmap using a normalmap generator, you may have to blur the input image if you have a lot of high-frequency detail.
