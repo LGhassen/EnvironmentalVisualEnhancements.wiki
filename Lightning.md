@@ -37,7 +37,7 @@ Lightning is spawned at random times using the spawnChancePerSecond variable, wh
 
 * soundMinDistance: Sound is modulated by the distance, this is the distance from the camera where sound is at its loudest, in meters.
 * soundMaxDistance: Sound intensity will falloff in between the minDistance and maxDistance, beyond maxDistance no sound is audible, in meters.
-* nearSounds: A list of sounds that will be played close to the camera, I use loud cracks for these
+* nearSounds: A list of sounds that will be played close to the camera, I use loud cracks for these. The game seems to accept .ogg and .wav files so I've been using .ogg
 * farSounds: A list of sounds that will be played far from the camera, I use deep thunder for these
 * soundFarThreshold: The distance from the camera beyond which far sounds will be used, in meters.
 * realisticAudioDelayMultiplier: Set to 1 for realistic audio delay, disabled by default on my configs because it's confusing and just looks random and feels decorrelated from the lightning, the large distances in KSP certainly don't help this.
