@@ -47,9 +47,27 @@ Each node will have these settings:
 
 There is no in-game preview of the noise generated but it will be added. For now you can preview it on the clouds themselves.
 
-### Separate detail noise settings (upcoming in Release 2)
+### Separate detail noise settings (added in Release 2)
 
-### Curl noise (upcoming in Release 2)
+Separate noise settings can now be used for the detail noise, this is optional, if not used then the same base noise settings will be used. One advantage of this approach is being able to use Worley as base and Perlin as detail, or having negative contrast in the detail noise (creates a wispier look).
+
+### Curl noise (added in Release 2)
+
+This is curl noise that can be used to warp the other noises sampled. This can help produce a wispier and more "wind-swept" look.
+
+[TODO: images at various strengths]
+
+Settings:
+
+* Octaves:
+
+* Period:
+
+* Tiling:
+
+* Strength:
+
+* Smooth:
 
 ## CoverageMap, CloudTypeMap, CloudColorMap and FlowMap
 
@@ -89,13 +107,11 @@ Settings:
 
 * Density: How dense the cloud is. Smaller values should use bigger raymarching steps to keep performance. See raymarching settings quality section below. Additionally density may need to be adjusted for the cloud's scale. Super big clouds will look weird if they are too dense as lighting won't get inside them.
 
-* LightningFrequency (added in Release2):
+* LightningFrequency (added in Release 2): Modulates the lightning spawn chance for this cloud type, see the related [config section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Lightning)
 
-* AmbientVolume (added in Release2):
+* AmbientVolume (added in Release 2): Modulates the volume of layer's ambient sound for this cloud type. See the related [config section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#ambientsound-added-in-release-2)
 
-* LightningFrequency (added in Release2):
-
-* ParticleFieldDensity (added in Release2):
+* ParticleFieldDensity (added in Release2): Modulates the particle field density for this cloud type, see the related [config section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Particle-fields)
 
 ## RaymarchingSettings
 
