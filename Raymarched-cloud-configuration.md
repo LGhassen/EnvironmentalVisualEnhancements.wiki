@@ -55,19 +55,17 @@ Separate noise settings can now be used for the detail noise, this is optional, 
 
 This is curl noise that can be used to warp the other noises sampled. This can help produce a wispier and more "wind-swept" look.
 
-[TODO: images at various strengths]
+![From left to right: No curl noise, increasing curl noise tiling and strength](https://i.imgur.com/cK12DFd.jpg)
 
 Settings:
 
-* Octaves:
+* Octaves and period: Properties of the noise that curl noise will be generated from
 
-* Period:
+* Tiling: The size at which the curl noise will be tiled
 
-* Tiling:
+* Strength: The strength of the displacement of curl noise applied to regular noises
 
-* Strength:
-
-* Smooth:
+* Smooth: When enabled it attempts to remove loops frm curl noise at high strengths, limited utility but can give a different look
 
 ## CoverageMap, CloudTypeMap, CloudColorMap and FlowMap
 
