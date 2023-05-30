@@ -53,7 +53,7 @@ Separate noise settings can now be used for the detail noise, this is optional, 
 
 ### Curl noise (added in Release 2)
 
-This is curl noise that can be used to warp the other noises sampled. This can help produce a wispier and more "wind-swept" look.
+This is curl noise that can be used to warp the other noises sampled. This can help produce a wispier and more "flowy" look. This may not work correctly with flowMaps.
 
 ![From left to right: No curl noise, increasing curl noise tiling and strength](https://i.imgur.com/cK12DFd.jpg)
 
