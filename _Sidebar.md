@@ -11,9 +11,11 @@
 
 * [Time settings](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Time-settings)
 
-* [Lightning (added in Release 2)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Lightning)
+* [Flowmaps (Release 2)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-Clouds-Overview#flowmaps-added-in-release-2)
 
-* [Particle fields (added in Release 2)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Particle-fields)
+* [Lightning (Release 2)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Lightning)
+
+* [Particle fields (Release 2)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Particle-fields)
 
 ## Global quality settings
 
