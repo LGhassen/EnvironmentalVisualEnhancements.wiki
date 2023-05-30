@@ -109,3 +109,9 @@ Additionally, inside the raymarch a secondary one is needed to check how much li
 
 * LightMarchSteps: THe number of samples used for the secondary raymarch
 * LightMarchDistance: How far to raymarch
+
+## Lightning (added in Release 2)
+
+## ParticleField (added in Release 2)
+
+## AmbientSound (added in Release 2)
