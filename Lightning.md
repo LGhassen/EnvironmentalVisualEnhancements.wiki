@@ -38,7 +38,7 @@ Lightning is spawned at random times using the spawnChancePerSecond variable, wh
 * nearSounds: A list of sounds that will be played close to the camera, I use loud cracks for these
 * farSounds: A list of sounds that will be played far from the camera, I use deep thunder for these
 * soundFarThreshold: The distance from the camera beyond which far sounds will be used
-* realisticAudioDelayMultiplier: Set to 1 for realistic audio delay, disabled by default on my configs because it's confusing and just looks random.
+* realisticAudioDelayMultiplier: Set to 1 for realistic audio delay, disabled by default on my configs because it's confusing and just looks random and feels decorrelated from the lightning, the large distances in KSP certainly don't help this.
 
 ## Adding lightning to a volumetric cloud layer
 
