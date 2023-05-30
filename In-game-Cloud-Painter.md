@@ -41,7 +41,7 @@ The game always compresses uncompressed textures when starting up, so if you use
 * If a texture type isn't assigned to the layer before painting you will not be able to paint in that mode
 * When painting cloud coverage and types in-game, lightning and particles won't be able to "see" the new changes until the textures are saved to disk and reloaded in a game restart.
 
-Videos:
+## Videos:
 
 [![ScaledFlowmapBands](https://i.ytimg.com/vi/b5TPm_7yqOE/hqdefault.jpg)](https://www.youtube.com/watch?v=b5TPm_7yqO)
 
