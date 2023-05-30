@@ -78,27 +78,7 @@ Flowmaps are used to simulate the movement of clouds. They work by encoding dire
 
 ![](https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExNWEyODZkOWRhMjc1ZTE1YjcwNDM3ZmJmMDBiNzhhOGRiNTM0ODAxMyZlcD12MV9pbnRlcm5hbF9naWZzX2dpZklkJmN0PWc/PGFq111lqBxqB3ePSv/giphy.gif)
 
-The red channel encodes movement in the tangent direction, green channel in bitangent direction, and blue channel in up/normal direction. Encoded flow can be negative or positive, however [-1,1] has to be stored as [0, 1] in the image file, therefore a value of 0.5 for any channel means zero flow in that direction.
-
-![](https://www.opengl-tutorial.org/assets/images/tuto-13-normal-mapping/NTBFromUVs.png)
-
-Painting a flowmap texture is challenging, think of it like trying to paint a normalmap by hand. For this reason I recommend using the in-game band and vortex tools (see related section [TODO add link when done]). Alternatively, an easy trick is to generate a curl field from a black and white image (for example from a gas giant texture). Generally a curl field will make stuff flow around painted features, so if you paint a soft sphere it will generate a swirl around it.
-
-Generating a curl field is very easy:
-* Generate a normalmap using a normalmap generator, you may have to blur the input image if you have a lot of high-frequency detail.
-* Rotate the X and Y vectors by 90°, to accomplish this rotation just flip the R and G channels of your image, then you might have to invert either channel depending on how your normalmap was generated. Typically I've used https://cpetry.github.io/NormalMap-Online/ and only had to flip the R and G channels
-
-![From left to right: Input, normal vectors, curl vectors](https://i.imgur.com/t2TIXdR.png)
-
-_From left to right: Input, normal vectors, curl vectors_
-
-For the raymarched volumetric clouds only the noise will be moved, coverage, cloud type and colormap information stays as is.
-
-For the 2d clouds the main texture will be moved, bands can be painted in map view with the appropriate painting mode.
-
-DDS compression will really mess up flowmaps and introduce artifacts, to avoid this rename your *.png file to *.truecolor and it will be loaded in-game without compression. You could also look into compressing them as DXT5_NM but I haven't tested it.
-
-Another thing to keep in mind is that flowmaps and [noise detiling](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Temporal-upscaling-and-noise-detiling#noise-detiling) aren't compatible due to technical and performance reasons, therefore using a flowmap disables detiling by default. However they can be still enabled on a case by case basis but any given area on the cloud layer can only use either flow or detiling, this will cause visible seams between areas with flow and areas without (with have detiling), however this is fine if they are painted on disconnected areas (with empty coverage in-between), so for example I use this on the main layer on Kerbin to make some isolated hurricanes rotate, while the main layer can keep detiling, however on Jool where the bottom layer is all connected I disable detiling to avoid seams.
+See related [config section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Flowmaps-(added-in-Release-2))
 
 ## Lightning (Added in Release 2)
 
@@ -106,7 +86,7 @@ Another thing to keep in mind is that flowmaps and [noise detiling](https://gith
 
 Lightning can be added to cloud layers, it's configurable with a bolt texture, emitted light that affects scenery and clouds, as well as near and far sounds.
 
-Check the related config section here: https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Lightning
+Check the related [config section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Lightning)
 
 ## Particle fields (Added in Release 2)
 
