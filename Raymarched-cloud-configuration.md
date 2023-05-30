@@ -7,9 +7,9 @@ To add a volumetric layer add a layerRaymarchedVolume node to your clouds Object
 
 * Color: Color of the volumetric layer, will be multiplied by the value of the color map if used.
 
-* SkylightMultiplier: How much light the clouds receive from the (Scatterer) sky.
+* SkylightMultiplier: How much light the clouds receive from the (Scatterer) sky. This wasn't always working correctly in Release 1 and sometimes requiring extreme values to look right. This was fixed in Release 2 so older configs may need to be adjusted.
 
-* SkyLightTint (added in Release 2): The tint of the skylight, I tend to use 0 for no tint, because with the lack of white balance in KSP this can overpower all the other colors.
+* SkyLightTint (added in Release 2): The tint of the skylight, I tend to use 0 for no tint, because with the lack of white balance in KSP this can overpower all the other colors. Release 1 had a hardcoded 0 tint value so older configs are compatible by default.
 
 * ReceiveShadowsFromLayer: Name of a layer on the same planet to receive shadows from, needs to be a layer with raymarched volumetrics, the coverage map of the volumetrics will be used. See [inter-layer shadows](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-Clouds-Overview#inter-layer-shadows)
 
