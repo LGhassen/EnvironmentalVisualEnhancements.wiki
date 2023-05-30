@@ -34,7 +34,7 @@ Lightning is spawned at random times using the spawnChancePerSecond variable, wh
 ***
 
 * soundMinDistance: Sound is modulated by the distance, this is the distance from the camera where sound is at its loudest
-* soundMaxDistance: Sound intensity will falloff in between the minDistance and maxDistance, below maxDistance no sound is audible.
+* soundMaxDistance: Sound intensity will falloff in between the minDistance and maxDistance, beyond maxDistance no sound is audible.
 * nearSounds: A list of sounds that will be played close to the camera, I use loud cracks for these
 * farSounds: A list of sounds that will be played far from the camera, I use deep thunder for these
 * soundFarThreshold: The distance from the camera beyond which far sounds will be used
