@@ -11,7 +11,7 @@
 
 * [Time settings](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Time-settings)
 
-* [Flowmaps (Release 2)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-Clouds-Overview#flowmaps-added-in-release-2)
+* [Flowmaps (Release 2)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Flowmaps-(added-in-Release-2))
 
 * [Lightning (Release 2)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Lightning)
 
