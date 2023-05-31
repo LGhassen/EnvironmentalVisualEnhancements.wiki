@@ -23,3 +23,15 @@ For the 2d clouds the main texture will be moved, bands can be painted in map vi
 DDS compression will really mess up flowmaps and introduce artifacts, to avoid this rename your *.png file to *.truecolor and it will be loaded in-game without compression. You could also look into compressing them as DXT5_NM but I haven't tested it.
 
 Another thing to keep in mind is that flowmaps and [noise detiling](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Temporal-upscaling-and-noise-detiling#noise-detiling) aren't compatible due to technical and performance reasons, therefore using a flowmap disables detiling by default. However they can be still enabled on a case by case basis but any given area on the cloud layer can only use either flow or detiling, this will cause visible seams between areas with flow and areas without (with have detiling), however this is fine if they are painted on disconnected areas (with empty coverage in-between), so for example I use this on the main layer on Kerbin to make some isolated hurricanes rotate, while the main layer can keep detiling, however on Jool where the bottom layer is all connected I disable detiling to avoid seams.
+
+## Configuration
+
+There is an optional node in layerRaymarchedVolume for adding flowmaps.
+
+* Texture:
+
+* Speed:
+
+* Displacement:
+
+* UseUntilingOnZeroFlowAreas:
