@@ -83,6 +83,8 @@ CloudTypeMap will use the red  channel by default if no alphamap is selected.
 
 The detailTexture of the 2d layer can be reused with the coverageMap here (useful to create dynamic clouds), for that you need to check the useDetailTex option. This has a performance cost so isn't enabled by default.
 
+Flowmaps are added in Release 2 and allow clouds to move locally, see the [related section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Flowmaps-(added-in-Release-2))
+
 ## CloudTypes
 
 A list of defined cloud-types, see [this link](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-Clouds-Overview#cloud-type-map) for an overview of what cloud types are.
