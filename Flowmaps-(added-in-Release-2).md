@@ -35,3 +35,5 @@ There is an optional node in layerRaymarchedVolume for adding flowmaps.
 * Displacement:
 
 * UseUntilingOnZeroFlowAreas:
+
+A similar node is present on the layer2D but without UseUntilingOnZeroFlowAreas
