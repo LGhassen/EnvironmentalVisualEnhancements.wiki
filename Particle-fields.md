@@ -51,4 +51,4 @@ Only one particle field can be added to a volumetric layer, but a trick to have 
 
 ## Adding particles to a volumetric cloud layer
 
-To add particles to a volumetric layer, enable the lightning node and reference the name of your config (as seen above).
+To add particles to a volumetric layer, enable the particle field node and reference the name of your config (as seen above).
