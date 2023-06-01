@@ -2,7 +2,7 @@ Flowmaps are used to simulate the movement of clouds. They work by encoding dire
 
 ![](https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExM2MzZmEzNDM3OTdhNTUwNWViZjQ4NDg3NzA0NmQ1NzRmMjIxNmU1NyZlcD12MV9pbnRlcm5hbF9naWZzX2dpZklkJmN0PWc/7Q4kqjShJRrFHCCbd6/giphy.gif)
 
-In each flowmap texture, the red channel encodes movement in the tangent direction (usually west->east), green channel in bitangent direction(south->north), and blue channel in the up/normal direction. Encoded flow can be negative or positive, however [-1,1] has to be stored as [0, 1] in the image file, therefore a value of 0.5 for any channel means zero flow in that direction.
+In each flowmap texture, the red channel encodes movement in the tangent direction (usually west->east), green channel in bitangent direction(south->north), and blue channel in the up/normal direction. Encoded flow can be negative or positive, however [-1,1] has to be stored as [0, 1] in the image file, therefore a value of 0.5 (127 in RGBA) for any channel means zero flow in that direction.
 
 ![](https://www.opengl-tutorial.org/assets/images/tuto-13-normal-mapping/NTBFromUVs.png)
 
