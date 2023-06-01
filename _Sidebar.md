@@ -27,4 +27,4 @@
 
 ## Wiki additions per release
 
-* [Release 2](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Release-2-additions)
+* [Release 2 (21-05-2023)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Release-2-additions)
