@@ -17,6 +17,8 @@
 
 * [Particle fields (Release 2)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Particle-fields)
 
+* [Load on demand (upcoming)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Load-on-demand-(upcoming))
+
 ## Global quality settings
 
 * [Temporal upscaling and noise detiling](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Temporal-upscaling-and-noise-detiling)
