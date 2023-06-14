@@ -30,7 +30,7 @@ There is an optional node in layerRaymarchedVolume for adding flowmaps.
 
 * Texture: The path to the flowmap, remember to use .truecolor if you get compression artifacts
 
-* Speed: This is the speed at least the flow moves. The flow will loop every 1/speed seconds.
+* Speed: This is the speed at least the flow moves. The flow will loop every 1/speed seconds. In the future the loop will be hidden better.
 
 * Displacement: By how much to move the clouds over the full duration of the effect. For volumetrics a value close to the base noise tiling seems to work well.
 
