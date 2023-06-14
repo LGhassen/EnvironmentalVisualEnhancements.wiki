@@ -70,36 +70,6 @@ I typically also use noise as a base to create variation of small size clouds an
 
 A color map the cloud at that location will use, if used this color will be multiplied by the configurable color variable of the cloud layer.
 
-## Flowmaps (added in Release 2)
-
-Flowmaps are used to simulate the movement of clouds. They work by encoding directional information in the RGB channels of the texture. This is then used to make the clouds move locally. This can be used to make storms, moving bands on gas giants or other moving features.
-
-![](https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExM2MzZmEzNDM3OTdhNTUwNWViZjQ4NDg3NzA0NmQ1NzRmMjIxNmU1NyZlcD12MV9pbnRlcm5hbF9naWZzX2dpZklkJmN0PWc/7Q4kqjShJRrFHCCbd6/giphy.gif)
-
-![](https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExNWEyODZkOWRhMjc1ZTE1YjcwNDM3ZmJmMDBiNzhhOGRiNTM0ODAxMyZlcD12MV9pbnRlcm5hbF9naWZzX2dpZklkJmN0PWc/PGFq111lqBxqB3ePSv/giphy.gif)
-
-See related [config section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Flowmaps-(added-in-Release-2))
-
-## Lightning (added in Release 2)
-
-![](https://i.imgur.com/My6PLSd.png)
-
-Lightning can be added to cloud layers, it's configurable with a bolt texture, emitted light that affects scenery and clouds, as well as near and far sounds.
-
-Check the related [config section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Lightning)
-
-## Particle fields (added in Release 2)
-
-Particle fields are designed to handle lots of small particles efficiently on the GPU, for use in environmental effects such as rain, snow and dust.
-
-![](https://i.imgur.com/2JLWS65.png)
-
-See related [config section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Particle-fields)
-
-## Ambient sounds (added in Release 2)
-
-Ambient sounds can be played inside a cloud layer, can be used for rain for example.
-
 ## Inter-layer shadows
 
 A volumetric layer can receive shadows from one other layer (which can be configured). The shadows are generated only from the 2d coverage map of the other layer.
@@ -130,3 +100,32 @@ Example of fog fading in:
 
 ![](https://thumbs.gfycat.com/TinyGrayAvocet-size_restricted.gif)
 
+## Flowmaps (added in Release 2)
+
+Flowmaps are used to simulate the movement of clouds. They work by encoding directional information in the RGB channels of the texture. This is then used to make the clouds move locally. This can be used to make storms, moving bands on gas giants or other moving features.
+
+![](https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExM2MzZmEzNDM3OTdhNTUwNWViZjQ4NDg3NzA0NmQ1NzRmMjIxNmU1NyZlcD12MV9pbnRlcm5hbF9naWZzX2dpZklkJmN0PWc/7Q4kqjShJRrFHCCbd6/giphy.gif)
+
+![](https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExNWEyODZkOWRhMjc1ZTE1YjcwNDM3ZmJmMDBiNzhhOGRiNTM0ODAxMyZlcD12MV9pbnRlcm5hbF9naWZzX2dpZklkJmN0PWc/PGFq111lqBxqB3ePSv/giphy.gif)
+
+See related [config section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Flowmaps-(added-in-Release-2))
+
+## Lightning (added in Release 2)
+
+![](https://i.imgur.com/My6PLSd.png)
+
+Lightning can be added to cloud layers, it's configurable with a bolt texture, emitted light that affects scenery and clouds, as well as near and far sounds.
+
+Check the related [config section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Lightning)
+
+## Particle fields (added in Release 2)
+
+Particle fields are designed to handle lots of small particles efficiently on the GPU, for use in environmental effects such as rain, snow and dust.
+
+![](https://i.imgur.com/2JLWS65.png)
+
+See related [config section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Particle-fields)
+
+## Ambient sounds (added in Release 2)
+
+Ambient sounds can be played inside a cloud layer, can be used for rain for example.
