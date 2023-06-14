@@ -19,6 +19,8 @@
 
 * [Load on demand (upcoming)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Load-on-demand-(upcoming))
 
+* [Part effects (upcoming)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Part-effects)
+
 ## Global quality settings
 
 * [Temporal upscaling and noise detiling](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Temporal-upscaling-and-noise-detiling)
