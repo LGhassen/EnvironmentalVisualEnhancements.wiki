@@ -28,12 +28,12 @@ Another thing to keep in mind is that flowmaps and [noise detiling](https://gith
 
 There is an optional node in layerRaymarchedVolume for adding flowmaps.
 
-* Texture:
+* Texture: The path to the flowmap, remember to use .truecolor if you get compression artifacts
 
-* Speed:
+* Speed: This is the speed at least the flow moves. The flow will loop every 1/speed seconds.
 
-* Displacement:
+* Displacement: By how much to move the clouds over the full duration of the effect. For volumetrics a value close to the base noise tiling seems to work well.
 
-* UseUntilingOnZeroFlowAreas:
+* UseUntilingOnZeroFlowAreas: The option to enable both flowmap and untiling on the same layer. You should only use thisif flow and zero-flow areas do not touch (seaprated by zero-coverage areas) or you get seams.
 
 A similar node is present on the layer2D but without UseUntilingOnZeroFlowAreas
