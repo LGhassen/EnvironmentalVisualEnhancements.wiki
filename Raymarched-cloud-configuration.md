@@ -132,7 +132,7 @@ Optional, the name of a lightning config to use with the volumetric layer. See h
 
 ## ParticleField (added in Release 2)
 
-Optional, the name of a particle field config to use with the volumetric layer. See how to configure lightning [here](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Particle-fields).
+Optional, the name of a particle field config to use with the volumetric layer. See how to configure particle fields [here](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Particle-fields).
 
 ## AmbientSound (added in Release 2)
 
