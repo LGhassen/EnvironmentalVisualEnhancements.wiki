@@ -17,9 +17,9 @@
 
 * [Particle fields (Release 2)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Particle-fields)
 
-* [Load on demand (Release 3)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Load-on-demand-(upcoming))
+* [Load on demand (Release 3)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Load-on-demand)
 
-* [Droplets (Release 3)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Part-effects)
+* [Droplets (Release 3)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Droplets)
 
 ## Global quality settings
 
