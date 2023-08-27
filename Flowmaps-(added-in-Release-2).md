@@ -28,7 +28,7 @@ Another thing to keep in mind is that flowmaps and [noise detiling](https://gith
 
 There is an optional node in layerRaymarchedVolume for adding flowmaps.
 
-* Texture: The path to the flowmap, remember to use .truecolor if you get compression artifacts
+* Texture: The path to the flowmap, remember to use .truecolor if you get compression artifacts. Support for cubemaps here was added in release 3.
 
 * Speed: This is the speed at least the flow moves. The flow will loop every 1/speed seconds. In the future the loop will be hidden better.
 
