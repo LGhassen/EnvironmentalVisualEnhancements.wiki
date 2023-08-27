@@ -2,7 +2,7 @@ By default the game loads all the textures at startup, which can result in heavy
 
 ## Using load on demand
 
-To properly use load on demand, the game must not load the textures at startup, this can be done by placing the textures inside a "PluginData" folder, which you can create inside your mod directory inside GameData.
+To properly use load on demand, the game must not load the textures at startup, this can be done by placing the textures inside a "PluginData" folder, which you can create inside your mod directory inside GameData, everything else is the same.
 
 ## Compression formats to use
 
