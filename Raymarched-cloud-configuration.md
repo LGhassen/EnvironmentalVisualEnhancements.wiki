@@ -111,9 +111,9 @@ Settings:
 
 * AmbientVolume (added in Release 2): Modulates the volume of layer's ambient sound for this cloud type. See the related [config section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#ambientsound-added-in-release-2)
 
-* ParticleFieldDensity (added in Release2): Modulates the particle field density for this cloud type, see the related [config section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Particle-fields)
+* ParticleFieldDensity (added in Release 2): Modulates the particle field density for this cloud type, see the related [config section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Particle-fields)
 
-* Droplets (added in Release3): Droplets config to use for this cloud type, see the related [config section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Droplets)
+* Droplets (added in Release 3): Droplets config to use for this cloud type, see the related [config section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Droplets)
 
 ## RaymarchingSettings
 
