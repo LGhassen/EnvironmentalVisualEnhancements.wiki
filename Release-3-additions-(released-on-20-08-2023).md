@@ -7,3 +7,4 @@ Summary of new config sections introduced in released 3:
 * Cloud configs:
   * [Separate ambient sound file for IVA view](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#ambientsound-added-in-release-2)
   * [Per-type settings for cockpit droplets](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#cloudtypes)
+  * [Cubemap support for flowmaps](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Flowmaps-(added-in-Release-2)#configuration)
