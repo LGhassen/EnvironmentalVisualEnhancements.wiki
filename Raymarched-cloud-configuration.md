@@ -136,4 +136,5 @@ Optional, the name of a particle field config to use with the volumetric layer. 
 
 ## AmbientSound (added in Release 2)
 
-Optional, the path to a sound file to play inside the cloud layer, the volume will be modulated by the coverage, the coverage curve and the ambientVolume of the cloudType. The game accepts .ogg and .wav files, so I've been using .ogg
+* SoundName: Optional, the path to a sound file to play inside the cloud layer, the volume will be modulated by the coverage, the coverage curve and the ambientVolume of the cloudType. The game accepts .ogg and .wav files, so I've been using .ogg
+* IvaSoundName (added in Release 3): Optional, the path to a sound file to play inside the cloud layer when in IVA view, will be modulated in the same way as above. When this sound is present and when in IVA view, the regular sound will play at slightly lower volume and the IVA sound will play at a higher volume.
