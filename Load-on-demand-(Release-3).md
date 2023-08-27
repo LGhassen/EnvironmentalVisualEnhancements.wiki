@@ -6,7 +6,7 @@ To properly use load on demand, the game must not load the textures at startup, 
 
 ## Compression formats to use
 
-Load on demand supports .PNG (and .truecolor) and .DDS, most of the common DDS formats are supported. BC4 support has been added in release 3 and is recommended for the highest quality grayscale textures (regular coverage/cloutype/maintex maps), you can use paint.net to export textures as DDS and BC4 DDS (make sure you vertically flip the texture before exporting).
+Load on demand supports .png (and .truecolor) and .dds, most of the common DDS formats are supported. BC4 support has been added in release 3 and is recommended for the highest quality grayscale textures (regular coverage/cloutype/maintex maps), you can use paint.net to export textures as DDS and BC4 DDS (make sure you vertically flip the texture before exporting).
 
 You might be tempted to use DXT1/DXT5 textures to pack multiple grayscale textures in one texture to reduce texture size but that's a horrible idea:
 * The compression artifacts will slightly mess up your cloud type or coverage map and you might not realize it at first but your cloud formations will look weird (happened to me with anvil clouds)
