@@ -113,6 +113,8 @@ Settings:
 
 * ParticleFieldDensity (added in Release2): Modulates the particle field density for this cloud type, see the related [config section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Particle-fields)
 
+* Droplets (added in Release3): Droplets config to use for this cloud type, see the related [config section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Droplets)
+
 ## RaymarchingSettings
 
 The volume is stepped through in discrete steps and evaluated. This is called raymarching, the smaller the step size, the higher the quality, the slower it will run. The bigger the step size, the faster it will be but it will become noisier and noisier. The goal of these settings is to find the sweet spot, as a general rule the smaller your noise scale the smaller the step sizes need to be to sample it. The lower the density the higher the step size can be. Adjust until you get good performance and no/less noise.
