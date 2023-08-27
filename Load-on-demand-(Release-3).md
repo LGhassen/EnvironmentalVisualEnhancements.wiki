@@ -16,4 +16,4 @@ You might be tempted to use DXT1/DXT5 textures to pack multiple grayscale textur
 
 All the textures used in raymarched volumetrics (Coverage, CloudType, ColorMap, FlowMap) don't use mipmaps so no need to include them as they take up additional space.
 
-Textures for 2D layer look best with sharp mipmaps (there's an option for paint.net for it).
+Textures for 2D layers look best with sharp mipmaps (there's an option for paint.net for it).
