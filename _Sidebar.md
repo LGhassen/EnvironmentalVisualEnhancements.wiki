@@ -17,7 +17,7 @@
 
 * [Particle fields (Release 2)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Particle-fields)
 
-* [Load on demand (Release 3)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Load-on-demand)
+* [Load on demand (Release 3)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Load-on-demand-(Release-3))
 
 * [Droplets (Release 3)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Droplets)
 
