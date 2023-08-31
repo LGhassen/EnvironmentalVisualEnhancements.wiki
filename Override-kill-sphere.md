@@ -6,6 +6,8 @@ This feature overrides it to a custom altitude, which allows for a lot more vert
 
 For best effect you can combine this with scatterer config points to make the atmosphere get progressively darker as the altitude gets lower or between cloud layers.
 
+This feature is implemented in a simplistic manner and breaks if you try to go IVA below the stock kill sphere altitude, but that's good enough for gas giants.
+
 ## How to use
 
 Add an overrideKillSphere node to your PQS_MANAGER OBJECT node with a custom altitude inside.
