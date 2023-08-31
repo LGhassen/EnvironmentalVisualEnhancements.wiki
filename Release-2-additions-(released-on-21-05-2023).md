@@ -12,7 +12,7 @@ Summary of new config sections introduced in released 2:
   * [Ambient sound](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#ambientsound-added-in-release-2)
   * [Per-type settings for intensity of lightning, particles and ambientSound](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#cloudtypes)
   * [Skylight Tint](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#layerraymarchedvolume-settings)
-  * [Override gas giant kill sphere (for underworlds) (Release 2)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Override-kill-sphere)
+  * [Override gas giant kill sphere (for underworlds)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Override-kill-sphere)
 
 * Cloud painter:
 
