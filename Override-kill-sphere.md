@@ -1,4 +1,6 @@
-In the stock game, a kill sphere is placed at an altitude at -250m, preventing you from diving anywhere under the surface of a gas giant.This feature overrides it to a custom altitude, which allows for a lot more vertical space below the atmosphere/clouds/surface.
+In the stock game, a kill sphere is placed at an altitude at -250m, preventing you from diving anywhere under the surface of a gas giant, or any body.
+
+This feature overrides it to a custom altitude, which allows for a lot more vertical space below the atmosphere/clouds/surface.
 
 ![Inside Jool](https://i.imgur.com/PL0iDOg.png)
 
