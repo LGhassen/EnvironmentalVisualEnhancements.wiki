@@ -1,4 +1,4 @@
-When in IVA view droplets will now be visible through transparent parts on the outside of the craft (eg glass, cockpits).
+When in IVA view rain droplets will now be visible through transparent parts on the outside of the craft (eg glass, cockpits).
 
 ![](https://i.imgur.com/mUEIo6O.png)
 
