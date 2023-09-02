@@ -4,7 +4,7 @@ This feature overrides it to a custom altitude, which allows for a lot more vert
 
 ![Inside Jool](https://i.imgur.com/PL0iDOg.png)
 
-For best effect you can combine this with Scatterer config points to make the atmosphere get progressively darker as the altitude gets lower or between cloud layers, especially since Scatterer atmos will look weird when you go under them.
+For best effect you can combine this with Scatterer config points to make the atmosphere get progressively darker as the altitude gets lower or between cloud layers, especially since Scatterer atmos will look weird/broken when you go under them, so you can just make it fully dark then.
 
 This feature is implemented in a simplistic manner and breaks and kills you if you try to go EVA below the stock kill sphere altitude, but that's good enough for gas giants.
 
