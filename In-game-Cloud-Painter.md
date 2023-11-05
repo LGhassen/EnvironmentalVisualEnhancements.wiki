@@ -20,7 +20,7 @@ When done you can save textures (they will be saved to GameData/EVETextureExport
 
 ## A note about editing and saving textures
 
-The game always compresses uncompressed textures when starting up, so if you use the in-game textures to paint and then save them you will accumulate compression artifacts. To avoid this you can rename your .png files to .truecolor and they will be loaded uncompressed, you can then edit them in-game without quality loss. WHen done you can rename them back to .png or convert to .dds
+The game always compresses uncompressed textures when starting up, so if you use the in-game textures to paint and then save them you will accumulate compression artifacts. To avoid this you can rename your .png files to .truecolor and they will be loaded uncompressed, you can then edit them in-game without quality loss. When done you can rename them back to .png or convert to .dds
 
 ## Painting modes
 
