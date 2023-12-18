@@ -4,6 +4,16 @@ The light volume is a system for handling large scale cloud shadows and ambient.
 
 Global settings affect its resolution and update rate, they can be changed from the in-game UI (ctrl+alt+0) from the RaymarchedCloudsQualityManager.
 
-# Temporal upscaling
+# Settings
 
 * horizontalResolution:
+
+* verticalResolution:
+
+* stepCount:
+
+* directLightTimeSlicing:
+
+* ambientLightTimeSlicing:
+
+* timewarpRateMultiplier:
