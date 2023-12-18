@@ -23,7 +23,7 @@
 
 * [Droplets (Release 3)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Droplets)
 
-* [Signed distance fields (Upcoming)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/SignedDistanceFields)
+* [Signed distance fields (Upcoming)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Signed-Distance-Fields)
 
 ## Global quality settings
 
