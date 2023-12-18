@@ -8,5 +8,5 @@ Summary of new config sections introduced in released 4:
 
 * Cloud configs:
   * [Configurable phase functions](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#phase-functions-release-4)
-  * Light volume settings
+  * [Light volume settings](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#light-volume-settings-upcoming)
   * Cubemap support for painting
