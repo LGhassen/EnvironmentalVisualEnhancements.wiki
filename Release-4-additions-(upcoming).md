@@ -2,7 +2,7 @@ Summary of new config sections introduced in released 4:
 
 * [Light volume](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/LightVolume)
 
-* Godrays
+* [Godrays](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-Clouds-Overview#atmospheric-godrays)
 
 * [Signed distance fields](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Signed-Distance-Fields)
 
