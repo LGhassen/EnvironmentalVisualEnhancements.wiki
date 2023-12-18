@@ -21,7 +21,7 @@ To add a volumetric layer add a layerRaymarchedVolume node to your clouds Object
 
 * DetailNoiseTiling: The size at which the detail noise will be tiled, see the noise section below for explanation.
 
-* UseDetailTex: If the detail tex should be used with the coverageMap (useful to create dynamic clouds). This has a performance cost so isn't enabled by default.
+* UseDetailTex: If the detail tex should be used with the coverageMap (useful to create dynamic clouds). This has a performance cost so isn't enabled by default. (Removed in Release 4)
 
 ## Noise
 
@@ -84,6 +84,10 @@ CloudTypeMap will use the red  channel by default if no alphamap is selected.
 The detailTexture of the 2d layer can be reused with the coverageMap here (useful to create dynamic clouds), for that you need to check the useDetailTex option. This has a performance cost so isn't enabled by default.
 
 Flowmaps are added in Release 2 and allow clouds to move locally, see the [related section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Flowmaps-(added-in-Release-2))
+
+## SDFMap
+
+The path to the SDF, see https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Signed-Distance-Fields
 
 ## CloudTypes
 
