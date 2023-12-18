@@ -36,10 +36,9 @@ The game always compresses uncompressed textures when starting up, so if you use
 * scaledFlowMapBand: Same as flowMapBand but for scaledFlowmap, see video below for example, you should use map view to paint this
 
 ## Limitations
-* Doesn't support cubemaps for now
 * Will create the same resolution textures as the textures you start with
 * If a texture type isn't assigned to the layer before painting you will not be able to paint in that mode
-* When painting cloud coverage and types in-game, lightning and particles won't be able to "see" the new changes until the textures are saved to disk and reloaded in a game restart.
+* When painting cloud coverage and types in-game, lightning and particles won't be able to "see" the new changes until the textures are saved to disk and reloaded (you can export the textures, unload the painter and asign new textures).
 
 ## Videos:
 
