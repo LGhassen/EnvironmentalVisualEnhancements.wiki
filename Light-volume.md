@@ -1,5 +1,7 @@
 The light volume is a system for handling large scale cloud shadows and ambient. It is shared between all active layers that use it. Layers have [separate opt-out settings](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#light-volume-settings-upcoming) to skip using it if needed.
 
+When porting old configs you'll want to reduce the number of light raymarching steps and distance, because the light volume can now handle the longer distance ones. This helps offset the (small) performance cost of using the light volume. You'll want to keep some light raymarching steps for small scale detail though, although on some effects like fog and rain the light raymarching steps can be completely removed and replaced with light volume.
+
 Examples: Left lightVolume is disabled (shading as it appeared in previous versions), middle is with light volume shadows only, right is with lightvolume shadows+ambient
 
 ![](https://i.imgur.com/YI43LAj.png)
