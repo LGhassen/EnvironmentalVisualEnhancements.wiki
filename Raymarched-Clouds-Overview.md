@@ -80,6 +80,12 @@ On thin rain/fog these shadows form godrays.
 
 ![](https://i.imgur.com/aY7obkR.png)
 
+## Atmospheric godrays
+
+A scatterer feature which requires [light volume](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/LightVolume) (release 4).
+
+![](https://i.imgur.com/ZrRXOLX.jpeg)
+
 ## Time settings
 
 This is a new concept to make the clouds appear or disappear at certain points in time. To create things like intermittent rain, fog, cloud layers etc... This also affects the 2d layer so they are consistent  with the volumetrics.
