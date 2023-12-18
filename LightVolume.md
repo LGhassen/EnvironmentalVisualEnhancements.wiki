@@ -8,14 +8,14 @@ Global settings affect its resolution and update rate, they can be changed from 
 
 # Settings
 
-* horizontalResolution:
+* horizontalResolution: The horizontal resolution of the light volume, this will be used to cover all the clouds up to the visible horizon, detail is concetrated around the camera and lower in the distance. This is recentered dynamically based on movement/altitude.
 
-* verticalResolution:
+* verticalResolution: The vertical resolution or number of slices in the light volume, this will be distributed to cover all altitudes from the lowest altitude of the lowest layer using light volume, to the highest altitude of the highest layers. Rescales dynamically when the layers move/enable/disable.
 
-* stepCount:
+* stepCount: The number of raymarching steps used to resolve the long-distance shadows and ambient used in the light volume.
 
-* directLightTimeSlicing:
+* directLightTimeSlicing: Over how many frames to render the shadows. Lower is better but more performance-intensive.
 
-* ambientLightTimeSlicing:
+* ambientLightTimeSlicing: Over how many frames to render the ambient. Lower is better but more performance-intensive. This is more intensive than the shadows.
 
-* timewarpRateMultiplier:
+* timewarpRateMultiplier: Multiplier to increase the update rate of direct and ambient in time warp.
