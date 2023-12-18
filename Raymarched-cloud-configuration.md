@@ -134,7 +134,7 @@ Additionally, inside the raymarch a secondary one is needed to check how much li
 
 ## Phase Functions (Release 4)
 
-Phase functions describe how light is scattered with regards of the viewing the angle to the light source. Four phase functions can be defined here for customizing the look of the clouds.
+Phase functions describe how light is scattered relative to the viewing the angle to the light source. Four phase functions can be defined here for customizing the look of the clouds.
 
 Each phase function is a Vector where the first value is the eccentricity and the second is the brightness/strength. Use high eccentricity for strong forward scattering, low eccentricity for evenly distributed scattering and negative values for backscattering.
 
