@@ -151,6 +151,13 @@ Example: Left is single scattering only (brightened), right is single+multiple s
 
 ![](https://i.imgur.com/JspVfuI.jpg)
 
+### Settings
+
+* singleScattering1: Eccentricity and brightness for single scattering phase function
+* singleScattering2: Eccentricity and brightness for single scattering phase function
+* multipleScattering1: Eccentricity and brightness for multiple scattering phase function
+* multipleScattering2: Eccentricity and brightness for multiple scattering phase function
+
 ## Light volume settings (upcoming)
 
 ## Lightning (added in Release 2)
