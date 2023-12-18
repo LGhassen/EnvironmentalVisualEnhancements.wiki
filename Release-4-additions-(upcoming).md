@@ -1,6 +1,6 @@
 Summary of new config sections introduced in released 4:
 
-* [Light volume](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/LightVolume)
+* [Light volume](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Light-volume)
 
 * [Godrays](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-Clouds-Overview#atmospheric-godrays)
 
