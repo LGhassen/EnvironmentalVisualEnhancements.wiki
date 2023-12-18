@@ -128,6 +128,10 @@ Additionally, inside the raymarch a secondary one is needed to check how much li
 * LightMarchSteps: THe number of samples used for the secondary raymarch
 * LightMarchDistance: How far to raymarch
 
+## Phase Functions (upcoming)
+
+## Light volume settings (upcoming)
+
 ## Lightning (added in Release 2)
 
 Optional, the name of a lightning config to use with the volumetric layer. See how to configure lightning [here](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Lightning).
