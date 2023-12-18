@@ -1,6 +1,6 @@
 Summary of new config sections introduced in released 4:
 
-* Light volume
+* [Light volume](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/LightVolume)
 
 * Godrays
 
