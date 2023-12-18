@@ -6,7 +6,7 @@ The current implementation only skips the empty areas in the coveragemap, that m
 
 ## Performance
 
-In practice performance with the current implementation is not improved a lot with SDFs except in certain situations:
+In practice performance is currently not improved a lot with SDFs except in certain situations:
 * The cloud layer is very sparse and has a lot of empty space (for example Laythe volcanoes)
 * The cloud layer is very sparse and very tall (for example Laythe volcanoes if they were made even taller)
 * The raymarching step size is very small
