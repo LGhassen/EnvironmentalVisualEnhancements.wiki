@@ -130,6 +130,27 @@ Additionally, inside the raymarch a secondary one is needed to check how much li
 
 ## Phase Functions (upcoming)
 
+Phase functions describe how light is scattered with regards of the viewing the angle to the light source. Four phase functions can be defined here for customizing the look of the clouds.
+
+Each phase function is a Vector where the first value is the eccentricity and the second is the brightness/strength. Use high eccentricity for strong forward scattering, low eccentricity for evenly distributed scattering and negative values for backscattering.
+
+Two phase functions are provided for single scattering and two are provided for multiple scattering.
+
+### Single scattering
+
+Single scattering is very bright but doesn't penetrate deep inside the cloud and is very "harsh" looking, it is best to use it with high eccentricity for silver linings.
+
+Example: Left is multiple scattering only, right is single+multiple scattering
+![](https://i.imgur.com/s4LJwG2.png)
+
+### Multiple scattering
+
+Multiple scattering is not as bright but it penetrates very deep inside the cloud and has a very soft look which gives a fluffy appearance
+
+Example: Left is single scattering only (brightened), right is single+multiple scattering
+
+![](https://i.imgur.com/JspVfuI.jpg)
+
 ## Light volume settings (upcoming)
 
 ## Lightning (added in Release 2)
