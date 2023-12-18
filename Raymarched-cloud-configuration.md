@@ -164,6 +164,9 @@ Example: Left is single scattering only (brightened), right is single+multiple s
 
 ## Light volume settings (upcoming)
 
+* useLightVolume: Whether or not this layer should use the [light volum](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/LightVolume)e effects. You may want to disable this on invisible layers, or for artistic direction.
+* maxLightVolumeRadius: The max radius used for light volume effects. You may want to limit this to maximize resolution near the camera or for other reasons. The min value between all visible layers will be picked. Light volume effects will softly fadeout towards the end of this radius and the old 2d cloud shadows will fade in. A default value of infinity is ok for stock scale and means everything will be rendered up to the horizon.
+
 ## Lightning (added in Release 2)
 
 Optional, the name of a lightning config to use with the volumetric layer. See how to configure lightning [here](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Lightning).
