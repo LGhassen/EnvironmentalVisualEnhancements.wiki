@@ -72,7 +72,7 @@ A color map the cloud at that location will use, if used this color will be mult
 
 ## Inter-layer shadows
 
-A volumetric layer can receive shadows from one other layer (which can be configured). The shadows are generated only from the 2d coverage map of the other layer.
+A volumetric layer can receive shadows from one other layer (which can be configured). The shadows are generated via [light volume](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/LightVolume) or (if disabled or older version) only from the 2d coverage map of the other layer.
 
 ![](https://i.imgur.com/LOWVxYv.png)
 
