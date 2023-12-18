@@ -29,7 +29,7 @@
 
 * [Temporal upscaling and noise detiling](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Temporal-upscaling-and-noise-detiling)
 
-* [Light volume (Upcoming)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/LightVolume)
+* [Light volume (Upcoming)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Light-volume)
 
 ## In-game cloud painter
 
