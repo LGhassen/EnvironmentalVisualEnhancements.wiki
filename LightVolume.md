@@ -1,4 +1,4 @@
-The light volume is a system for handling large scale cloud shadows and ambient. It is shared between all active layers that use. layers have a separate opt-out setting to skip using it if needed.
+The light volume is a system for handling large scale cloud shadows and ambient. It is shared between all active layers that use it. Layers have [separate opt-out settings](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#light-volume-settings-upcoming) to skip using it if needed.
 
 Examples: Left lightVolume is disabled (shading as it appeared in previous versions), middle is with light volume shadows only, right is with lightvolume shadows+ambient
 
@@ -16,6 +16,6 @@ Global settings affect its resolution and update rate, they can be changed from 
 
 * directLightTimeSlicing: Over how many frames to render the shadows. Lower is better but more performance-intensive.
 
-* ambientLightTimeSlicing: Over how many frames to render the ambient. Lower is better but more performance-intensive. This is more intensive than the shadows.
+* ambientLightTimeSlicing: Over how many frames to render the ambient. Lower is better but more performance-intensive. This is more intensive than the shadows, but also less noticeable if it doesn't update as often.
 
 * timewarpRateMultiplier: Multiplier to increase the update rate of direct and ambient in time warp.
