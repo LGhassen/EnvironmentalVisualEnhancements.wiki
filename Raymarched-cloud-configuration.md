@@ -128,7 +128,7 @@ Additionally, inside the raymarch a secondary one is needed to check how much li
 * LightMarchSteps: THe number of samples used for the secondary raymarch
 * LightMarchDistance: How far to raymarch
 
-## Phase Functions (upcoming)
+## Phase Functions (Release 4)
 
 Phase functions describe how light is scattered with regards of the viewing the angle to the light source. Four phase functions can be defined here for customizing the look of the clouds.
 
