@@ -82,7 +82,7 @@ On thin rain/fog these shadows form godrays.
 
 ## Atmospheric godrays
 
-A scatterer feature which requires [light volume](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/LightVolume) (release 4).
+A scatterer feature which requires [light volume](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/LightVolume) (release 4). Apart from light volume settings, other settings to improve the quality and use this on terrain will be in the scatterer settings panel in KSC menu.
 
 ![](https://i.imgur.com/ZrRXOLX.jpeg)
 
