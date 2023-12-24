@@ -164,7 +164,7 @@ Example: Left is single scattering only (brightened), right is single+multiple s
 
 ## Light volume settings (Release 4)
 
-* useLightVolume: Whether or not this layer should use the [light volume](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/LightVolume) effects. You may want to disable this on invisible layers, or for artistic direction, on layers you don't want to be darkened by other layers above for example.
+* useLightVolume: Whether or not this layer should use the [light volume](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Light-volume-(Release-4)) effects. You may want to disable this on invisible layers, or for artistic direction, on layers you don't want to be darkened by other layers above for example.
 * maxLightVolumeRadius: The max radius used for light volume effects. You may want to limit this to maximize resolution near the camera or for other reasons. The min value between all visible layers will be picked. Light volume effects will softly fadeout towards the end of this radius and the old 2d cloud shadows will fade in. A default value of infinity is ok for stock scale and means everything will be rendered up to the horizon.
 
 ## Lightning (added in Release 2)
