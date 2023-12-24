@@ -72,7 +72,7 @@ A color map the cloud at that location will use, if used this color will be mult
 
 ## Inter-layer shadows
 
-A volumetric layer can receive shadows from one other layer (which can be configured). The shadows are generated via [light volume](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/LightVolume) or (if disabled or older version) only from the 2d coverage map of the other layer.
+A volumetric layer can receive shadows from one other layer (which can be configured). The shadows are generated via [light volume](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Light-volume-(Release-4)) or (if disabled or older version) only from the 2d coverage map of the other layer.
 
 ![](https://i.imgur.com/LOWVxYv.png)
 
@@ -82,7 +82,7 @@ On thin rain/fog these shadows form godrays.
 
 ## Atmospheric godrays (Added in Release 4)
 
-A scatterer feature which requires [light volume](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/LightVolume) (release 4). Apart from light volume settings, other settings to improve the quality and use this on terrain will be in the scatterer settings panel in KSC menu.
+A scatterer feature which requires [light volume](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Light-volume-(Release-4)) (release 4). Apart from light volume settings, other settings to improve the quality and use this on terrain will be in the scatterer settings panel in KSC menu.
 
 ![](https://i.imgur.com/ZrRXOLX.jpeg)
 
