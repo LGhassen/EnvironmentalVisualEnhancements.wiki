@@ -23,13 +23,13 @@
 
 * [Droplets (Release 3)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Droplets)
 
-* [Signed distance fields (Upcoming)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Signed-Distance-Fields)
+* [Signed distance fields (Release 4)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Signed-Distance-Fields-(Release-4))
 
 ## Global quality settings
 
 * [Temporal upscaling and noise detiling](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Temporal-upscaling-and-noise-detiling)
 
-* [Light volume (Upcoming)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Light-volume)
+* [Light volume (Release 4)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Light-volume-(Release-4))
 
 ## In-game cloud painter
 
@@ -49,4 +49,4 @@
 
 * [Release 3 (20-08-2023)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Release-3-changelog-(released-on-20-08-2023))
 
-* [Release 4 (Upcoming)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Release-4-changelog-(upcoming))
+* [Release 4 (22-23-2023)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Release-4-changelog-(released-on-22-23-2023))
