@@ -41,7 +41,7 @@
 
 * [Release 3 (20-08-2023)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Release-3-additions-(released-on-20-08-2023))
 
-* [Release 4 (Upcoming)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Release-4-additions-(upcoming))
+* [Release 4 (22-12-2023)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Release-4-additions-(released-on-22-12-2023))
 
 ## Changelogs per release
 
