@@ -18,7 +18,7 @@ Select a mode enter the brush values you want and start painting
 
 When done you can save textures (they will be saved to GameData/EVETextureExports) or you can reset them to how they originally were.
 
-You can also generated [Signed Distance Fields](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Signed-Distance-Fields) from this screen.
+You can also generated [Signed Distance Fields](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Signed-Distance-Fields-(Release-4)) from this screen.
 
 ## A note about editing and saving textures
 
