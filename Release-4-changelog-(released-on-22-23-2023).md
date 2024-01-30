@@ -1,3 +1,19 @@
+# 2.3.1 - 30/01/24
+
+## New features:
+	- Make it possible to combine SMAA and TAA for better AA and the best of both worlds
+	- Make it possible to disable TAA below a configurable fps threshold (26  by default) and fallback to SMAA-only if TAA and SMAA are both enabled
+	- Support for new non-Kerbin homeworld name (see latest versions of Kopernicus)
+
+## Fixes:
+	- Fixed V4 clouds not working correctly on Mac and appearing blocky and undefined (ie with no noises applied)
+	- Fixed several issues leading to a black sky on all platforms, a few cases remain which I'm investigating
+	- Fixed error leading to a double image with an old image of the craft stuck on screen, notably when switching to Jool from tracking station
+	- Fixed saturated planets in scaled space being caused by the scaled color adjustment feature in Scatterer
+	- Fixed stock ocean occasionally reappearing and conflicting with scatterer ocean
+	- Fixed black scaled scattering when switching to bodies from tracking station
+	- Fixed atmo failing to load if EVE integration is disabled in the main settings
+
 # 2.3.0 - 22/12/23
 
 ## New features:
