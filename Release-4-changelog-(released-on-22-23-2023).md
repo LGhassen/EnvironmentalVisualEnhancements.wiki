@@ -1,3 +1,11 @@
+# 2.3.2 - 28/02/24
+
+- Fixes:
+	- Fix missing ocean and other effects when applying any of the in-game video settings in flight or when changing game resolution or monitor
+	- Fix occasional nullref spam caused by ocean failing to load when switching ships from tracking station or loading a savegame
+	- Fix black sky issue on intel integrated graphics and Macs
+	- Fix white sky issue on slow GPUs when generating atmos
+
 # 2.3.1 - 30/01/24
 
 ## New features:
