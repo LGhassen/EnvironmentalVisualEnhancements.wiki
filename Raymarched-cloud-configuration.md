@@ -21,7 +21,7 @@ To add a volumetric layer add a layerRaymarchedVolume node to your clouds Object
 
 * DetailNoiseTiling: The size at which the detail noise will be tiled, see the noise section below for explanation.
 
-* UseDetailTex: If the detail tex should be used with the coverageMap (useful to create dynamic clouds). This has a performance cost so isn't enabled by default. (Removed in Release 4)
+* UseDetailTex: If the detail tex should be used with the coverageMap (useful to create dynamic clouds). This has a performance cost so isn't enabled by default. (Removed in Release 4 initially but restored on 09/03/24 for use by modders)
 
 ## Noise
 
