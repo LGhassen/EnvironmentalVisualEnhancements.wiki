@@ -1,3 +1,6 @@
+# 2.3.3 - 09/03/24
+	- Restored DetailTex functionality on volumetric clouds for modders
+
 # 2.3.2 - 28/02/24
 
 - Fixes:
