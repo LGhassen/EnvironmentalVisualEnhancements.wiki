@@ -8,6 +8,8 @@ Examples: Left lightVolume is disabled (shading as it appeared in previous versi
 
 Global settings affect its resolution and update rate, they can be changed from the in-game UI (ctrl+alt+0) from the RaymarchedCloudsQualityManager.
 
+The light volume is also used by scatterer to create [godrays](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-Clouds-Overview#atmospheric-godrays-added-in-release-4)
+
 # Settings
 
 * horizontalResolution: The horizontal resolution of the light volume, this will be used to cover all the clouds up to the visible horizon, detail is concetrated around the camera and lower in the distance. This is recentered dynamically based on movement/altitude.
