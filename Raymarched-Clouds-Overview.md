@@ -4,7 +4,7 @@ This section describes how the Raymarched clouds work and some key Concepts
 
 The clouds are modeled using a combination of 2d textures (equirectangular or cubemaps) which define where and how clouds appear, and 3d noise to add detail to the shapes created from the 2d textures. This is done for every cloud layer.
 
-Volumetric cloud layers should not overlap (in altitudes) as then they will render incorrectly.
+Volumetric cloud layers should not overlap (in altitudes) as then they will render incorrectly, this will be fixed in release 5.
 
 ## Coverage map
 
