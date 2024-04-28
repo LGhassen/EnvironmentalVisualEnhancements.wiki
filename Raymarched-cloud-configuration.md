@@ -87,7 +87,7 @@ Flowmaps are added in Release 2 and allow clouds to move locally, see the [relat
 
 ## SDFMap (Release 4)
 
-The path to the SDF, see https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Signed-Distance-Fields
+The path to the SDF, see https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Signed-Distance-Fields-(Release-4)
 
 ## CloudTypes
 
