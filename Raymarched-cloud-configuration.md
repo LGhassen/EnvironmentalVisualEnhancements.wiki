@@ -129,7 +129,7 @@ The volume is stepped through in discrete steps and evaluated. This is called ra
 
 Additionally, inside the raymarch a secondary one is needed to check how much light reaches the cloud. The number of steps and max distance of which can be configured here, this affects the look of the cloud but also will cause noise if the number of steps is too low for the distance selected.
 
-* LightMarchSteps: THe number of samples used for the secondary raymarch
+* LightMarchSteps: The number of samples used for the secondary raymarch
 * LightMarchDistance: How far to raymarch
 
 ## Phase Functions (Release 4)
