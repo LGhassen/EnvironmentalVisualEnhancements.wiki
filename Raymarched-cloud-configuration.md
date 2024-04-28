@@ -132,6 +132,8 @@ Additionally, inside the raymarch a secondary one is needed to check how much li
 * LightMarchSteps: The number of samples used for the secondary raymarch
 * LightMarchDistance: How far to raymarch
 
+Keep in mind that the light volume (release 4) now handles long-distance shadows so these settings should only be used to add small-scale detail and the number of steps can be lowered.
+
 ## Phase Functions (Release 4)
 
 Phase functions describe how light is scattered relative to the viewing the angle to the light source. Four phase functions can be defined here for customizing the look of the clouds.
