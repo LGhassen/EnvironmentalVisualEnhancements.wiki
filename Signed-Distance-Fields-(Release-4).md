@@ -2,6 +2,8 @@
 
 Signed Distance Fields are textures where each texel stores the distance to the nearest surface. They are a way to skip empty space when raymarching, for better performance.
 
+They are optional.
+
 The current implementation only skips the empty areas in the coveragemap, that means that space above a cloud within the same layer cannot be skipped.
 
 ## Performance
