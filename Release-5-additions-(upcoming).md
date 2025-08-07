@@ -8,9 +8,13 @@ Summary of new config sections introduced in released 5:
     * Density curve (not to be confused with coverage curve)
     * Edge sharpness
     * Curl noise strength
-  * New raymarching setting:
+  * PainterTiles
+  * PainterTileMasks
+  * New raymarching settings:
 
 * Painting
+  * Painting live preview
+  * New painting modes
 
 * Rendering
 
