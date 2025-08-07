@@ -25,6 +25,8 @@
 
 * [Signed distance fields (Release 4)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Signed-Distance-Fields-(Release-4))
 
+* [Wet surface effects (Release 5)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Wet-Surface-Effects-(Release-5))
+
 ## Global quality settings
 
 * [Temporal upscaling and noise detiling](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Temporal-upscaling-and-noise-detiling)
