@@ -27,11 +27,9 @@ To add a volumetric layer add a layerRaymarchedVolume node to your clouds Object
 
 3d noise is used to add detail to the cloud and can be configured here. A small 3d noise texture is generated via these settings.
 
-It will be sampled twice:
+It will be sampled once per cloud type, with size configurable per cloud type.
 
-* One sample per cloud type (called baseNoise), with size configurable per cloud type.
-
-* One global sample (called detailNoise), with size configurable globally, but strength configured per cloud type.
+Releases before 5 had an additional sample (called detailNoise), with size configurable globally, but strength configured per cloud type. This is no longer needed in release 5 as it gets a lot more detail out of the base noise.
 
 Settings:
 
@@ -41,13 +39,16 @@ Each node will have these settings:
 
 * Octaves: The number of times noise is layered. [Explanation](http://www.campi3d.com/External/MariExtensionPack/userGuide5R4v1/Understandingsomebasicnoiseterms.html#Octaves)
 * Periods: How many periods of noise, how fine/small the noise will be. This is the same as [Frequency](http://www.campi3d.com/External/MariExtensionPack/userGuide5R4v1/Understandingsomebasicnoiseterms.html#Frequency)
-* Brightness: The brightness
-* Contrast: The contrast
-* Lift: Raises the lowest values of the generated noise. Use if the  noise has too many gaps and the gaps are eating your cloud texture.
+* Lacunarity (Added in release 5):
+* Persistence (Added in release 5):
+* Erosion depth (Added in release 5):
+* Brightness (Releases 1-4, removed in 5): The brightness
+* Contrast (Releases 1-4, removed in 5): The contrast
+* Lift (Releases 1-4, removed in 5): Raises the lowest values of the generated noise. Use if the noise has too many gaps and the gaps are eating your cloud texture.
 
 There is no in-game preview of the noise generated but it will be added. For now you can preview it on the clouds themselves.
 
-### Separate detail noise settings (added in Release 2)
+### Separate detail noise settings (added in Release 2, removed in release 5 as detail noise is now removed completely)
 
 Separate noise settings can now be used for the detail noise, this is optional, if not used then the same base noise settings will be used. One advantage of this approach is being able to use Worley as base and Perlin as detail, or having negative contrast in the detail noise (creates a wispier look).
 
@@ -66,6 +67,8 @@ Settings:
 * Strength: The strength of the displacement of curl noise applied to regular noises
 
 * Smooth: When enabled it attempts to remove loops frm curl noise at high strengths, limited utility but can give a different look
+
+* Contrast: Added in release 5
 
 ## CoverageMap, CloudTypeMap, CloudColorMap and FlowMap
 
@@ -103,13 +106,17 @@ Settings:
 
 * CoverageCurve:  A [float curve](https://forum.kerbalspaceprogram.com/index.php?/topic/84201-info-ksp-floatcurves-and-you-the-magic-of-tangents/) defining the "vertical profile" of the cloud, this defines the coverage (y axis) over height (x axis where 0 is the base of the cloud and 1 is the top). Can be used to create any cloud shape. If you're having trouble visualizing this mentally, put the curve sideways and you can see the shape of the cloud [as seen here](https://i.imgur.com/ercdoCH.png). Different shapes of different cloud types will be interpolated between them if you paint intermediary values on the cloud type map. See the CoverageCurve in effect in this video: [youtube](https://www.youtube.com/watch?v=ejpxSUyc8p8) There is no visual editor in the game for now, and the values are difficult to edit by text, so you can use waterfall's editor in-game or you can use one of these: [example](https://forum.kerbalspaceprogram.com/index.php?/topic/112317-18-amazing-curve-editor-13/), [other example](https://forum.kerbalspaceprogram.com/index.php?/topic/75187-unity-floatcurve-editor-10/)
 
+* DensityCurve (Added in release 5):
+
 * BaseNoiseTiling: The size at which the base noise will be tiled (see noise section above)
 
-* DetailNoiseStrength: The strength of the detail Noise  (see noise section above)
+* DetailNoiseStrength (Removed in release 5): The strength of the detail Noise (see noise section above)
 
 * InterpolateCloudHeights: If this cloud's curve should be interpolated with that of its neighbours when blending them. Check this if you have a specific shape which you don't want to get "warped" when mixing the cloud type with its neighbours.
 
 * Density: How dense the cloud is. Smaller values should use bigger raymarching steps to keep performance. See raymarching settings quality section below. Additionally density may need to be adjusted for the cloud's scale. Super big clouds will look weird if they are too dense as lighting won't get inside them.
+
+* Edge sharpness (Added in release 5):
 
 * LightningFrequency (added in Release 2): Modulates the lightning spawn chance for this cloud type, see the related [config section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Lightning)
 
@@ -133,6 +140,8 @@ Additionally, inside the raymarch a secondary one is needed to check how much li
 * LightMarchDistance: How far to raymarch
 
 Keep in mind that the light volume (release 4) now handles long-distance shadows so these settings should only be used to add small-scale detail and the number of steps can be lowered.
+
+* ContinuousAccumulationDistance (release 5):
 
 ## Phase Functions (Release 4)
 
