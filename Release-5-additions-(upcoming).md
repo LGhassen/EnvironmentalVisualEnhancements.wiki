@@ -6,11 +6,14 @@ Summary of new wiki modifications introduced in released 5:
   * New noise settings for base noise and curl noise
   * New per-type settings:
     * Density curve (not to be confused with coverage curve)
-    * Edge sharpness
+    * Noise edge hardness
+    * Wet Surfaces Intensity
     * Curl noise strength
   * PainterTiles
   * PainterTileMasks
   * New raymarching settings:
+
+* Wet surfaces
 
 * Painting
   * Painting live preview
