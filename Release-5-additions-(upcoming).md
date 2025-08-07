@@ -1,6 +1,6 @@
 Upcoming
 
-Summary of new config sections introduced in released 5:
+Summary of new wiki modifications introduced in released 5:
 
 * Cloud configs:
   * New noise settings for base noise and curl noise
