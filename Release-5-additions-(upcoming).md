@@ -1,1 +1,17 @@
-upcoming
+Upcoming
+
+Summary of new config sections introduced in released 5:
+
+* Cloud configs:
+  * New noise settings for base noise and curl noise
+  * New per-type settings:
+    * Density curve (not to be confused with coverage curve)
+    * Edge sharpness
+    * Curl noise strength
+  * New raymarching setting:
+
+* Painting
+
+* Rendering
+
+* Anti-tiling
