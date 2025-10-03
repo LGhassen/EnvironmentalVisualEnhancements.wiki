@@ -11,9 +11,9 @@ To add a volumetric layer add a layerRaymarchedVolume node to your clouds Object
 
 * SkyLightTint (added in Release 2): The tint of the skylight, I tend to use 0 for no tint, because with the lack of white balance in KSP this can overpower all the other colors. Release 1 had a hardcoded 0 tint value so older configs are compatible by default.
 
-* ReceiveShadowsFromLayer: Name of a layer on the same planet to receive shadows from, needs to be a layer with raymarched volumetrics, the coverage map of the volumetrics will be used. See [inter-layer shadows](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-Clouds-Overview#inter-layer-shadows)
+* ReceiveShadowsFromLayer (removed in Release 4): Name of a layer on the same planet to receive shadows from, needs to be a layer with raymarched volumetrics, the coverage map of the volumetrics will be used. See [inter-layer shadows](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-Clouds-Overview#inter-layer-shadows), made obsolete with light volume in V4
 
-* ReceivedShadowsDensity: Density of the received shadows. Adjust to taste
+* ReceivedShadowsDensity (removed in Release 4): Density of the received shadows. Adjust to taste, made obsolete with light volume in V4
 
 * ScaledFadeStartAltitude and ScaledFadeEndAltitude: Altitudes at which the volumetrics start and end fading into the scaled layer. Needs to be the same for all layers on the same planet (otherwise the min value is used anyway).
 
