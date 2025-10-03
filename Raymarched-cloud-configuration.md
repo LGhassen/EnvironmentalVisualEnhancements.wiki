@@ -54,13 +54,13 @@ Example with lacunarity 3.0, from left to right persistence 0.4, 0.5 and 0.6, no
 
 ![alt](https://images2.imgbox.com/c4/1f/DlMGUNWb_o.png)
 
-Examples from left to right spherical 0.0, 0.5 and 1.0
+Examples from left to right, erosion depth 0.4, 0.65 and 0.9
 
 * Spherical (For worley noise only, added in release 5): Important setting that makes worley noise look billowy and puffy, you'll want this set to 1.0 for cumulus variations and convective clouds. Noise in previous versions would be the equivalent of this set 0.
 
 ![alt](https://images2.imgbox.com/21/40/FIPUeHR6_o.png)
 
-Examples from left to right, erosion depth 0.4, 0.65 and 0.9
+Examples from left to right spherical 0.0, 0.5 and 1.0
 
 * Brightness (Releases 1-4, removed in V5): Scales the value of the noise
 * Contrast (Releases 1-4, removed in V5): The separattion between max and min values of the noise
