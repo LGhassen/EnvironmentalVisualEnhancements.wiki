@@ -37,14 +37,30 @@ You can add a worley node for worley noise, perlin node for perlin noise, or bot
 
 Each node will have these settings:
 
-* Octaves: The number of times noise is layered. [Explanation](http://www.campi3d.com/External/MariExtensionPack/userGuide5R4v1/Understandingsomebasicnoiseterms.html#Octaves)
-* Periods: How many periods of noise, how fine/small the noise will be. This is the same as [Frequency](http://www.campi3d.com/External/MariExtensionPack/userGuide5R4v1/Understandingsomebasicnoiseterms.html#Frequency)
-* Lacunarity (Added in release 5):
-* Persistence (Added in release 5):
-* Erosion depth (Added in release 5):
-* Brightness (Releases 1-4, removed in 5): The brightness
-* Contrast (Releases 1-4, removed in 5): The contrast
-* Lift (Releases 1-4, removed in 5): Raises the lowest values of the generated noise. Use if the noise has too many gaps and the gaps are eating your cloud texture.
+* Octaves: The number of times noise is layered, each octave adds a higher-frequency, lower-amplitude detail layer. in most cases just set this as high as possible.
+* Periods: How many periods of the largest octave will be in the noise texture. In previous releases this was a way to have more variation inside the texture, at the cost of "spreading" the resolution over more octaves. As of V5 the anti-tiling does a much better job of adding variation, so just set this to 1 in V5 to have the highest resolution and detail possible in the 3d noise texture.
+* Lacunarity (Added in release 5): Controls how frequency increases across octaves. Each octave’s frequency is multiplied by lacunarity, so frequencyN = baseFrequency * lacunarity^n. Only integer values are supported. Lacunarity should be balanced with Persistence for best effect, you'll find some illustrated examples below.
+* Persistence (Added in release 5): Controls how amplitude decays across octaves. Each octave’s amplitude is multiplied by persistence, so amplitudeN = baseAmplitude * persistence^n. Typical values range from about 0.25 to 0.75; higher persistence preserves more high-frequency energy and gives rougher, more contrasty detail, while lower persistence rapidly attenuates finer octaves and produces smoother results. For best effect balance it with Lacunarity.
+
+With lacunarity and persistence it is important not to push the "detail" too high so that the individual octaves do not separate too much, otherwise the cloud stops feeling like a cohesive whole and starts to feel like dissolving particles. If in doubt use the default settings from Kerbin's config.
+
+![alt](https://images2.imgbox.com/bc/84/1f20kVUT_o.png)
+Example with lacunarity 2.0, from left to right persistence 0.4, 0.6 and 0.7
+
+![alt](https://images2.imgbox.com/1e/c4/rwGL3S1C_o.png)
+Example with lacunarity 3.0, from left to right persistence 0.4, 0.5 and 0.6, note how higher persistence values "greeble" the cloud much faster with higher lacunarity
+
+* Erosion depth (Added in release 5): How far inside the cloud the noise-based erosion will apply. Imagine the cloud body as a gradient from outside to inside, this decides how far towards the inside of the cloud chunks will be carved out with noise. It is important to find a good balance here, not deep enough and the cloud looks blobby and not detailed, too deep and the cloud starts to dissolve and lose it's structure.
+
+* Spherical (For worley noise only, added in release 5): Important setting that makes worley noise look billowy and puffy, you'll want this set to 1.0 for cumulus variations and convective clouds. Noise in previous versions would be the equivalent of this set 0.
+
+![alt](https://images2.imgbox.com/21/40/FIPUeHR6_o.png)
+
+Examples from left to right spherical 0.0, 0.5 and 1.0
+
+* Brightness (Releases 1-4, removed in V5): Scales the value of the noise
+* Contrast (Releases 1-4, removed in V5): The separattion between max and min values of the noise
+* Lift (Releases 1-4, removed in V5): Raises the lowest values of the generated noise. Use if the noise has too many gaps and the gaps are eating your cloud texture.
 
 There is no in-game preview of the noise generated but it will be added. For now you can preview it on the clouds themselves.
 
