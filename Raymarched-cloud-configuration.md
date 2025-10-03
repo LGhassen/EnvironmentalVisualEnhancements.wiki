@@ -52,11 +52,15 @@ Example with lacunarity 3.0, from left to right persistence 0.4, 0.5 and 0.6, no
 
 * Erosion depth (Added in release 5): How far inside the cloud the noise-based erosion will apply. Imagine the cloud body as a gradient from outside to inside, this decides how far towards the inside of the cloud chunks will be carved out with noise. It is important to find a good balance here, not deep enough and the cloud looks blobby and not detailed, too deep and the cloud starts to dissolve and lose it's structure.
 
+![alt](https://images2.imgbox.com/c4/1f/DlMGUNWb_o.png)
+
+Examples from left to right spherical 0.0, 0.5 and 1.0
+
 * Spherical (For worley noise only, added in release 5): Important setting that makes worley noise look billowy and puffy, you'll want this set to 1.0 for cumulus variations and convective clouds. Noise in previous versions would be the equivalent of this set 0.
 
 ![alt](https://images2.imgbox.com/21/40/FIPUeHR6_o.png)
 
-Examples from left to right spherical 0.0, 0.5 and 1.0
+Examples from left to right, erosion depth 0.4, 0.65 and 0.9
 
 * Brightness (Releases 1-4, removed in V5): Scales the value of the noise
 * Contrast (Releases 1-4, removed in V5): The separattion between max and min values of the noise
