@@ -18,11 +18,11 @@ Textures for 2D layers look best with sharp mipmaps (there's an option in paint.
 | 2D cloud texture with RGB color and alpha     | BC3 (DXT5)                             | Yes     | RGBA      | N/A            |
 | 2D cloud texture with alpha only              | BC4 (Store alpha in R channel)         | Yes     | AlphaMap  | ALPHAMAP_R     |
 | 2D cloud normalmaps                           | BC5                                    | Yes     | RGBA      | N/A            |
-| 2D FlowMap                                    | BC3 (DXT5) if you don't see artifacts, otherwise .png renamed to .truecolor                             | Yes| RGBA      | N/A            |
+| 2D FlowMap                                    | BC5                                    | Yes| RGBA      | N/A            |
 | Volumetric Coverage                           | BC4                                    | No      | AlphaMap  | ALPHAMAP_R     |
 | Volumetric CloudType                          | BC4 (Store alpha in R channel)         | No      | AlphaMap  | ALPHAMAP_R     |
 | Volumetric ColorMap                           | BC1 (DXT1)                             | No      | RGBA      | N/A            |
-| Volumetric FlowMap                            | BC3 (DXT5) if you don't see artifacts, otherwise .png renamed to .truecolor                             | No      | RGBA      | N/A            |
+| Volumetric FlowMap                            | BC1 (DXT1) if you don't see artifacts, otherwise .png renamed to .truecolor                             | No      | RGBA      | N/A            |
 
 You might be tempted to use DXT1/DXT5 textures to pack multiple grayscale textures (eg coverage/type) in one texture to reduce texture size, then use ALPHAMAP_R, ALPHAMAP_G to extract the textures for different textures but that's a bad idea in practice:
 * The compression artifacts will slightly mess up your cloud type or coverage map and you might not realize it at first but your cloud formations will look weird (happened to me with anvil clouds)
