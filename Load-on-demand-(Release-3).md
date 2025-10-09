@@ -20,7 +20,7 @@ Textures for 2D layers look best with sharp mipmaps (there's an option in paint.
 | 2D cloud normalmaps                           | BC5                                    | Yes     | RGBA      | N/A            |
 | 2D FlowMap                                    | BC5, or BC1 (DXT1) if you don't see artifacts, otherwise .png renamed to .truecolor                                     | Yes| RGBA      | N/A            |
 | Volumetric Coverage                           | BC4                                    | No      | AlphaMap  | ALPHAMAP_R     |
-| Volumetric CloudType                          | BC4 (Store alpha in R channel)         | No      | AlphaMap  | ALPHAMAP_R     |
+| Volumetric CloudType                          | BC4                                    | No      | AlphaMap  | ALPHAMAP_R     |
 | Volumetric ColorMap                           | BC1 (DXT1)                             | No      | RGBA      | N/A            |
 | Volumetric FlowMap                            | BC1 (DXT1) if you don't see artifacts, otherwise .png renamed to .truecolor                             | No      | RGBA      | N/A            |
 
