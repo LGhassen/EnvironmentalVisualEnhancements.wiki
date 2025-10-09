@@ -19,7 +19,7 @@
 
 * [Override gas giant kill sphere (for underworlds) (Release 2)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Override-kill-sphere)
 
-* [Load on demand (Release 3)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Load-on-demand-(Release-3))
+* [Texture formats and load on demand (Release 3)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Load-on-demand-(Release-3))
 
 * [Droplets (Release 3)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Droplets)
 
