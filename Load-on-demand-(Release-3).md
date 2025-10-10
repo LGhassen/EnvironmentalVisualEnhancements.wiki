@@ -6,7 +6,7 @@ To properly use load on demand, the game must not load the textures at startup, 
 
 ## Compression formats to use
 
-Load on demand supports .png (and .truecolor) and .dds, most of the common DDS formats are supported. BC4 support has been added in release 3 and is recommended for the highest quality grayscale textures (regular coverage/cloutype/maintex maps), BC5 has been added in release 5 and is recommended for normalmaps, you can use paint.net to export textures as DDS and BC4 DDS (make sure you vertically flip the texture before exporting).
+Load on demand supports .png (and .truecolor) and .dds, most of the common DDS formats are supported. BC4 support has been added in release 3 and is recommended for the highest quality grayscale textures (regular coverage/cloutype/maintex maps), BC5 has been added in release 5 and is recommended for normalmaps, you can use paint.net to export textures as DDS and BC4 DDS (make sure you vertically flip the texture before exporting, if you're converting a PNG to a DDS for the first time, otherwise they will be flipped in-game).
 
 All the textures used in raymarched volumetrics (Coverage, CloudType, ColorMap, FlowMap) don't use mipmaps so no need to include them as they take up additional space.
 
