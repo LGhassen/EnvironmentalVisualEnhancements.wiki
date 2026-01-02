@@ -12,12 +12,9 @@ Summary of new wiki modifications introduced in released 5:
   * PainterTileMasks
   * New raymarching settings:
     * [Continuous accumulation distance and overlap render order](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#raymarchingsettings)
-
 * Rendering
   * Overlapping layers
-
 * Wet surfaces
-
 * Painting
   * Painting live preview
   * New painting modes
