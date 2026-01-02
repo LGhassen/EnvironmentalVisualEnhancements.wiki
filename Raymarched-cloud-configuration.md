@@ -131,7 +131,9 @@ Version 5 can handle overlapping layers, with some caveats, see overlapping laye
 If you're having trouble visualizing this mentally, put the curve sideways and you can see the shape of the cloud as seen on this image:
 ![alt](https://images2.imgbox.com/0b/f9/mgcfII1f_o.png)
 
-* DensityCurve (Added in release 5):
+* DensityCurve (Added in release 5): Similar to the above float curve but controls the density/thickness over height. In real convective clouds the tops of the clouds often appear denser than the bottom, affecting the lighting this curve allows that effect to be recreated, or custom distributions to be set. Keep in mind the lower density will affect performance as more shading and lighting steps need to be taken on thinner areas before the ray becomes opaque.
+The image below shows the density curve in action. Left: Constant density. Middle: Simple gradient. Right: Exaggerated gradient.
+![alt](https://images2.imgbox.com/49/b9/G2Umo69G_o.png)
 
 * BaseNoiseTiling: The size at which the base noise will be tiled (see noise section above)
 
