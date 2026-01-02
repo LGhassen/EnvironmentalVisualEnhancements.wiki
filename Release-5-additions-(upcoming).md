@@ -14,12 +14,15 @@ Summary of new wiki modifications introduced in released 5:
   * PainterTileMasks
   * New raymarching settings:
 
+* Rendering
+  * Overlapping layers
+
 * Wet surfaces
 
 * Painting
   * Painting live preview
   * New painting modes
 
-* Rendering
+
 
 * Anti-tiling
