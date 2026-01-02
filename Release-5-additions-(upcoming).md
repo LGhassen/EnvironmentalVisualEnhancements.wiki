@@ -1,5 +1,3 @@
-Upcoming
-
 Summary of new wiki modifications introduced in released 5:
 
 * Cloud configs:
