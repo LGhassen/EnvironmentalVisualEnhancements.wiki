@@ -8,6 +8,9 @@ Example of overlapping a base layer to create a realistic cumulonimbus cloud wit
 
 ![alt](https://images2.imgbox.com/25/4e/98BTryTL_o.jpg)
 
+References/goals:
+![alt](https://images2.imgbox.com/40/f7/dZC6b6Z9_o.png)
+
 ## Configuration and limitations
 
 For performance, a combined volumetric volume is not practical so the rendering still happens in multiple passes. The occlusion between different cloud layers that overlap is approximative and it's important to render the layers in order of decreasing density to get the best results. [Raymarching settings](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#raymarchingsettings) now include an overlap render order for every layer which has to be set manually.
