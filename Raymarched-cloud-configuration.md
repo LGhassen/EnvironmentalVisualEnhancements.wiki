@@ -170,7 +170,7 @@ Additionally, inside the raymarch a secondary one is needed to check how much li
 
 Keep in mind that the light volume (release 4) now handles long-distance shadows so these settings should only be used to add small-scale detail and the number of steps can be lowered.
 
-* ContinuousAccumulationDistance (release 5):
+* ContinuousAccumulationDistance (release 5): Distance from the camera at which noise will be more agressively absorbed at the cost of added trails/temporal artifacts. This is needed to reduce flickering with temporal upscaling from orbital distances and to keep the cost of raymarching under control (by keeping step sizes high) at large distances.
 
 * OverlapRenderOrder (release 5): Controls the rendering order for overlapping layers, see overlapping layers section for an explanation of what this does and why it's important.
 
