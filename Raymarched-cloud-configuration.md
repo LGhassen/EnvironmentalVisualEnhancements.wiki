@@ -144,8 +144,8 @@ The image below shows the density curve in action. Left: Constant density. Middl
 * Density: How dense the cloud is. Smaller values should use bigger raymarching steps to keep performance. See raymarching settings quality section below. Additionally density may need to be adjusted for the cloud's scale. Super big clouds will look weird if they are too dense as lighting won't get inside them.
 
 * Edge sharpness (Added in release 5): Important setting that defines how sharp the cloud edges are. Higher values will make the cloud appear more detailed, but values too high will make it look like wax. Use low values for diffuse clouds and fog. Higher values also can introduce more noise or need smaller step sizes to resolve correctly.
-Examples from left to right: Sharpness 0.5, 0.95 and 0.9999
-![alt](https://images2.imgbox.com/21/2c/45e1I9n0_o.png)
+Examples: Left 0.5, Right 0.97
+![alt](https://images2.imgbox.com/83/e8/dwNS3BVp_o.png)
 
 * LightningFrequency (added in Release 2): Modulates the lightning spawn chance for this cloud type, see the related [config section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Lightning)
 
