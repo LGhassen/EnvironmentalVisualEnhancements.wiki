@@ -10,7 +10,8 @@ Summary of new wiki modifications introduced in released 5:
     * [Curl noise contrast](<https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#curl-noise-added-in-release-2#:~:text=Contrast:>)
   * PainterTiles
   * PainterTileMasks
-  * New raymarching settings: [Continuous accumulation distance and overlap render order](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#raymarchingsettings)
+  * New raymarching settings:
+    * [Continuous accumulation distance and overlap render order](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#raymarchingsettings)
 
 * Rendering
   * Overlapping layers
