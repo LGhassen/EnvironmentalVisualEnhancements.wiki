@@ -10,8 +10,7 @@ Example of overlapping a base layer to create a realistic cumulonimbus cloud wit
 
 The above formation is not possible to recreate in a single layer with the same "chaotic" look especially for where the overhangs are placed.
 
-References/goals:
-![alt](https://images2.imgbox.com/40/f7/dZC6b6Z9_o.png)
+Overlapping layers will only shadow each other through the [light volume](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Light-volume-(Release-4))
 
 ## Configuration and limitations
 
