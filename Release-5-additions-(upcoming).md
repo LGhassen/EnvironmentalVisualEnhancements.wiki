@@ -13,8 +13,8 @@ Summary of new wiki modifications introduced in released 5:
   * New raymarching settings:
     * [Continuous accumulation distance and overlap render order](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#raymarchingsettings)
 * Rendering
-  * Overlapping layers
-* Wet surfaces
+  * [Overlapping layers](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Overlapping-layers(Release-5))
+* [Wet surfaces](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Wet-Surface-Effects-(Release-5))
 * Painting
   * Painting live preview
   * New painting modes
