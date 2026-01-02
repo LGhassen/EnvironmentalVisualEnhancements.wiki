@@ -39,6 +39,8 @@
 
 * [In-game cloud painter](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/In-game-Cloud-Painter)
 
+* [Painter tiles (Release 5)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Painter-tiles-(Release-5))
+
 ## Wiki additions per release
 
 * [Release 5 (28-09-2025)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Release-5-additions-(28%E2%80%9009%E2%80%902025))
