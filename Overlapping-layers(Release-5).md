@@ -8,6 +8,8 @@ Example of overlapping a base layer to create a realistic cumulonimbus cloud wit
 
 ![alt](https://images2.imgbox.com/25/4e/98BTryTL_o.jpg)
 
+The above formation is not possible to recreate in a single layer with the same "chaotic" look especially for where the overhangs are placed.
+
 References/goals:
 ![alt](https://images2.imgbox.com/40/f7/dZC6b6Z9_o.png)
 
