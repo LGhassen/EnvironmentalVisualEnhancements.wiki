@@ -17,7 +17,7 @@ Main layer -> cumulonimbus layer -> fog layer
 
 So the overlapRenderOrder values for these layers has to reflect this, they can be set to (0, 1, 2) respectively, or any increasing values like (-1, 10, 120) as long as they are set in the correct order. Setting the same value for different layers is undefined and will cause them to render in a random order if they overlap (if they don't overlap then everything still renders correctly as before release 5).
 
-Example of the impact of rendering order: Left: Thinner layers first, leads to more visible occlusion issue. Right: Denser layers first, better results.
+Example of the impact of rendering order: Left: Thinner layers first, leads to more visible occlusion issue on complex cases. Right: Denser layers first, better results.
 
 ![alt](https://images2.imgbox.com/33/fb/2vJTjhlQ_o.png)
 
