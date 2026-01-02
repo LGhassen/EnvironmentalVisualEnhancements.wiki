@@ -122,7 +122,10 @@ Settings:
 
 * TypeName: Name of the cloud type, for you to keep track of the types, or for selecting the type in the in-game painter.
 
-* MinAltitude and MaxAltitude: Defines the altitude ranges at which the volumetrics will appear. Volumetric layers that are active (see time settings) should not overlap or they will render wrong. Keep in mind that no matter which cloud type you're looking at, space will always be raymarched between the highest maxAltitude and lowest minAltitude, keep this in mind when configuring clouds as it will affect performance. A lot of vertical space raymarched will increase the workload, especially with small step sizes. Keep in mind that the altitudes of different volumetric layers that are active at the same time should not overlap, or else they render incorrectly (wrongly render behind/on top of each other).
+* MinAltitude and MaxAltitude: Defines the altitude ranges at which the volumetrics will appear.
+No matter which cloud type you're looking at, space will always be raymarched between the highest maxAltitude and lowest minAltitude of the current layer, keep this in mind when making configs as it will affect performance.
+In versions 1-4 altitudes of different volumetric layers that are active (see time settings) should not overlap or they will render incorrectly.
+Version 5 can handle overlapping layers, with some caveats, see overlapping layers section.
 
 * CoverageCurve:  A [float curve](https://forum.kerbalspaceprogram.com/index.php?/topic/84201-info-ksp-floatcurves-and-you-the-magic-of-tangents/) defining the "vertical profile" of the cloud, this defines the coverage (y axis) over height (x axis where 0 is the base of the cloud and 1 is the top). Can be used to create any cloud shape. If you're having trouble visualizing this mentally, put the curve sideways and you can see the shape of the cloud [as seen here](https://i.imgur.com/ercdoCH.png). Different shapes of different cloud types will be interpolated between them if you paint intermediary values on the cloud type map. See the CoverageCurve in effect in this video: [youtube](https://www.youtube.com/watch?v=ejpxSUyc8p8) There is no visual editor in the game for now, and the values are difficult to edit by text, so you can use waterfall's editor in-game or you can use one of these: [example](https://forum.kerbalspaceprogram.com/index.php?/topic/112317-18-amazing-curve-editor-13/), [other example](https://forum.kerbalspaceprogram.com/index.php?/topic/75187-unity-floatcurve-editor-10/)
 
@@ -162,6 +165,8 @@ Additionally, inside the raymarch a secondary one is needed to check how much li
 Keep in mind that the light volume (release 4) now handles long-distance shadows so these settings should only be used to add small-scale detail and the number of steps can be lowered.
 
 * ContinuousAccumulationDistance (release 5):
+
+* OverlapRenderOrder (release 5): Controls the rendering order for overlapping layers, see overlapping layers section for an explanation of what this does and why it's important.
 
 ## Phase Functions (Release 4)
 
