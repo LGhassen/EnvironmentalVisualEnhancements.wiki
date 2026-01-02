@@ -7,7 +7,7 @@ Summary of new wiki modifications introduced in released 5:
     * [Density curve (not to be confused with coverage curve)](<https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#cloudtypes#:~:text=DensityCurve>)
     * [Noise edge hardness](<https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#:~:text=Edge%20Hardness>)
     * [Wet Surfaces Intensity](<https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#cloudtypes:~:text=Wet Surfaces Intensity>)
-    * [Curl noise contrast](<https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#curl-noise-added-in-release-2#:~:text=Contrast:>)
+    * [Curl noise strength](<https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#cloudtypes>)
   * PainterTiles
   * PainterTileMasks
   * New raymarching settings:
