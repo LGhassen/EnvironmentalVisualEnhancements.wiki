@@ -125,7 +125,7 @@ Settings:
 * MinAltitude and MaxAltitude: Defines the altitude ranges at which the volumetrics will appear.
 No matter which cloud type you're looking at, space will always be raymarched between the highest maxAltitude and lowest minAltitude of the current layer, keep this in mind when making configs as it will affect performance.
 In versions 1-4 altitudes of different volumetric layers that are active (see time settings) should not overlap or they will render incorrectly.
-Version 5 can handle overlapping layers, with some caveats, see overlapping layers section.
+Version 5 can handle overlapping layers, with some caveats, see [overlapping layers](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Overlapping-layers(Release-5)).
 
 * CoverageCurve:  A [float curve](https://forum.kerbalspaceprogram.com/index.php?/topic/84201-info-ksp-floatcurves-and-you-the-magic-of-tangents/) defining the shape of the cloud, this defines the coverage (y axis) over height (x axis where 0 is the base of the cloud and 1 is the top). Can be used to create any cloud shape. Different shapes of different cloud types will be interpolated between them if you paint intermediary values on the cloud type map. See the CoverageCurve in effect in this video: [youtube](https://www.youtube.com/watch?v=ejpxSUyc8p8) There is no visual editor in the game for now, and the values are difficult to edit by text, so you can use waterfall's editor in-game or you can use one of these: [example](https://forum.kerbalspaceprogram.com/index.php?/topic/112317-18-amazing-curve-editor-13/), [other example](https://forum.kerbalspaceprogram.com/index.php?/topic/75187-unity-floatcurve-editor-10/)
 If you're having trouble visualizing this mentally, put the curve sideways and you can see the shape of the cloud as seen on this image:
@@ -174,7 +174,7 @@ Keep in mind that the light volume (release 4) now handles long-distance shadows
 
 * ContinuousAccumulationDistance (release 5): Distance from the camera at which noise will be more agressively absorbed at the cost of added trails/temporal artifacts. This is needed to reduce flickering with temporal upscaling from orbital distances and to keep the cost of raymarching under control (by keeping step sizes high) at large distances.
 
-* OverlapRenderOrder (release 5): Controls the rendering order for overlapping layers, see overlapping layers section for an explanation of what this does and why it's important.
+* OverlapRenderOrder (release 5): Controls the rendering order for overlapping layers, see [overlapping layers](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Overlapping-layers(Release-5)) for an explanation of what this does and why it's important.
 
 ## Phase Functions (Release 4)
 
