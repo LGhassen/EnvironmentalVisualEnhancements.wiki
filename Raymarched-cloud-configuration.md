@@ -153,7 +153,7 @@ Examples: Left 0.5, Right 0.97
 
 * ParticleFieldDensity (added in Release 2): Modulates the particle field density for this cloud type, see the related [config section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Particle-fields)
 
-* Droplets (added in Release 3): Droplets config to use for this cloud type, see the related [config section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Droplets)
+* Droplets Density (added in Release 3): Density of windshield droplets to use for this cloud type, see the related [config section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Droplets)
 
 ## RaymarchingSettings
 
@@ -221,3 +221,7 @@ Optional, the name of a particle field config to use with the volumetric layer. 
 
 * SoundName: Optional, the path to a sound file to play inside the cloud layer, the volume will be modulated by the coverage, the coverage curve and the ambientVolume of the cloudType. The game accepts .ogg and .wav files, so I've been using .ogg
 * IvaSoundName (added in Release 3): Optional, the path to a sound file to play inside the cloud layer when in IVA view, will be modulated in the same way as above. When this sound is present and when in IVA view, the regular sound will play at slightly lower volume and the IVA sound will play at a higher volume.
+
+## Droplets(added in Release 3)
+
+Windshield droplets config to use for this cloud layer, see the related [config section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Droplets)
