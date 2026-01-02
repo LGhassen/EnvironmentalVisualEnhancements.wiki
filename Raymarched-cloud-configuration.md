@@ -131,21 +131,25 @@ Version 5 can handle overlapping layers, with some caveats, see [overlapping lay
 If you're having trouble visualizing this mentally, put the curve sideways and you can see the shape of the cloud as seen on this image:
 ![alt](https://images2.imgbox.com/0b/f9/mgcfII1f_o.png)
 
-* DensityCurve (Added in release 5): Similar to the above float curve but controls the density/thickness over height. In real convective clouds the tops of the clouds often appear denser than the bottom, affecting the lighting. This curve allows that effect to be recreated, or custom distributions to be set. Keep in mind the lower density will affect performance as more shading and lighting steps need to be taken on thinner areas before the ray becomes opaque.
+* DensityCurve (added in release 5): Similar to the above float curve but controls the density/thickness over height. In real convective clouds the tops of the clouds often appear denser than the bottom, affecting the lighting. This curve allows that effect to be recreated, or custom distributions to be set. Keep in mind the lower density will affect performance as more shading and lighting steps need to be taken on thinner areas before the ray becomes opaque.
 The image below shows the density curve in action. Left: Constant density. Middle: Simple gradient. Right: Exaggerated gradient.
 ![alt](https://images2.imgbox.com/49/b9/G2Umo69G_o.png)
 
 * BaseNoiseTiling: The size at which the base noise will be tiled (see noise section above)
 
-* DetailNoiseStrength (Removed in release 5): The strength of the detail Noise (see noise section above)
+* DetailNoiseStrength (removed in release 5): The strength of the detail Noise (see noise section above)
 
 * InterpolateCloudHeights: If this cloud's curve should be interpolated with that of its neighbours when blending them. Check this if you have a specific shape which you don't want to get "warped" when mixing the cloud type with its neighbours.
 
 * Density: How dense the cloud is. Smaller values should use bigger raymarching steps to keep performance. See raymarching settings quality section below. Additionally density may need to be adjusted for the cloud's scale. Super big clouds will look weird if they are too dense as lighting won't get inside them.
 
-* Edge hardness (Added in release 5): Important setting that defines how sharp the cloud edges are. Higher values will make the cloud appear more detailed, but values too high will make it look like wax. Use low values for diffuse clouds and fog. Higher values also can introduce more noise or need smaller step sizes to resolve correctly.
+* Edge hardness (added in release 5): Important setting that defines how sharp the cloud edges are. Higher values will make the cloud appear more detailed, but values too high will make it look like wax. Use low values for diffuse clouds and fog. Higher values also can introduce more noise or need smaller step sizes to resolve correctly.
 Examples: Left 0.5, Right 0.97
 ![alt](https://images2.imgbox.com/83/e8/dwNS3BVp_o.png)
+
+* Curl noise strength (added in release 5): Allows the curl noise to be applied selectively on different cloud types.
+Example on cumulonimbus clouds: The edges and trailing part have curl noise to look wispy while the core/trunk doesn't have it to look billowy
+![alt](https://images2.imgbox.com/2c/7e/oxEmzmsy_o.png)
 
 * LightningFrequency (added in Release 2): Modulates the lightning spawn chance for this cloud type, see the related [config section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Lightning)
 
