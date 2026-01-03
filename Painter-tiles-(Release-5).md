@@ -57,7 +57,7 @@ And isolating the brightest regions (and adding a slight blur) to use as a type 
 
 ![alt](https://images2.imgbox.com/b8/dd/gpcoKb5k_o.jpg)
 
-These are just examples (not something I use), but you can look at the included tiles for something I use.
+These are just examples (not something I use), but you can look at the included tiles for something I use. You can also use other sources, feel free to experiment.
 
 ### Making tiles tileable
 
