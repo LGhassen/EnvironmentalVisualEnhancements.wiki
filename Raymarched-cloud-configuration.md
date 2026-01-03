@@ -161,6 +161,14 @@ Example on cumulonimbus clouds: The edges and trailing part have curl noise to l
 
 * Wet surfaces intensity (added in Release 5): Intensity of wet surfaces (puddles and wet effect) this cloud type will create, see the related [config section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Wet-Surface-Effects-(Release-5))
 
+## PainterTiles
+
+A list of pre-authored coverage/type maps to use with the painter as "brushes", see the [painter tiles](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Painter-tiles-(Release-5)) section for more info.
+
+## PainterTileMasks
+
+A list of masks to use with the above tiles to paint areas selectively, see the [painter tiles](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Painter-tiles-(Release-5)) section for more info.
+
 ## RaymarchingSettings
 
 The volume is stepped through in discrete steps and evaluated. This is called raymarching, the smaller the step size, the higher the quality, the slower it will run. The bigger the step size, the faster it will be but it will become noisier and noisier. The goal of these settings is to find the sweet spot, as a general rule the smaller your noise scale the smaller the step sizes need to be to sample it. The lower the density the higher the step size can be. Adjust until you get good performance and no/less noise.
