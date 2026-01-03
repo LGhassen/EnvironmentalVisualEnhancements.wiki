@@ -161,11 +161,11 @@ Example on cumulonimbus clouds: The edges and trailing part have curl noise to l
 
 * Wet surfaces intensity (added in Release 5): Intensity of wet surfaces (puddles and wet effect) this cloud type will create, see the related [config section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Wet-Surface-Effects-(Release-5))
 
-## PainterTiles
+## PainterTiles (Release 5)
 
 A list of pre-authored coverage/type maps to use with the painter as "brushes", see the [painter tiles](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Painter-tiles-(Release-5)) section for more info.
 
-## PainterTileMasks
+## PainterTileMasks (Release 5)
 
 A list of masks to use with the above tiles to paint areas selectively, see the [painter tiles](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Painter-tiles-(Release-5)) section for more info.
 
