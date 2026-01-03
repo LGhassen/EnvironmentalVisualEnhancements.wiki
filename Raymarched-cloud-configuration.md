@@ -88,7 +88,7 @@ Settings:
 
 * Smooth: When enabled it attempts to remove loops frm curl noise at high strengths, limited utility but can give a different look
 
-* Contrast: Added in release 5
+* Contrast: Added in release 5, can be used to give a softer look to the curl noise which wasn't possible in previous versions. Left: Contrast 0.25. Right: Contrast 1.0 ![alt](https://images2.imgbox.com/9a/37/sGZeWaBh_o.png)
 
 ## CoverageMap, CloudTypeMap, CloudColorMap and FlowMap
 
