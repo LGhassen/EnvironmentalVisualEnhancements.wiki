@@ -1,6 +1,6 @@
 ## Overview
 
-Realistic cloud formations are difficult to paint entirely by hand, as hand-painted means you have to paint every individual cloud which is difficult to have enough variety, and they are difficult to author using global satellite maps which don't contain enough information to connect the global scale to the small scale clouds.
+Realistic cloud formations are difficult to paint entirely by hand, as hand-painting means you have to paint every individual cloud which is difficult to to do with enough variety and very time-consuming. They are also difficult to author using global satellite maps which don't contain enough information to connect the global scale to the small scale clouds.
 
 Painter tiles have been added in Release 5 to allow the ability to paint an intermediate scale, the idea is to author tiles of more realistic and common formations and types and use them to build up an entire cloudscape.
 
@@ -11,10 +11,31 @@ Tiles can contain coverage or cloud type information and are used to paint those
 
 Additionally the coverage and type values of tiles can be remapped when painting to add variations.
 
+Tile "Masks" can also be used, these are global maps that just act as an additional coverage multiplier on tiles. Typically the use for this is to make it easier to paint only certain areas with a given tile, or to follow a satellite map. These can be made from satellite maps or any other process, but it's important to blur these a bit to not give sharp edges which look weird.
+
+## Configuration
+
+Because tiles have coverage and type information, they are strongly linked to a given cloud layer config, as such they are defined directly in the cloud layer config as a list.
+
+### Tiles 
+
+In a given layerRaymarchedVolumeV5 config you can add a "painterTiles" tiles node with a list inside. For every element you can set the following settings:
+
+* tileName: The tile's name, will be used to select it from the painter.
+* size: The size the tile will be tiled at.
+* coverageMap: The coverage map to use for this tile.
+* remapCoverage: Min and max values to remap the values in the coverageMap to, 0 and 1 respectively will use the coverage map as it is. Can be used for different effects. Eg I usually take a cumulus tile and remap the min coverage to a higher value then just use it to add variation to covered areas.
+* typeMap: Optional, when used the tile will also paint to the cloud type.
+* remapType: Min and max values to remap the values in the typeMap to, can be used to paint a specific type, eg for cumulus clouds I typically use the same texture as coverage and use the remapType to give a slight type gradient to make the inside a slightly bigger/denser type than the outside, see examples below.
+
+### Masks
+
+* tileMaskName: The mask's name, will be used to select it from the painter.
+* texture: The texture map to use.
+
 ## Authoring tiles
 
 ## Included tiles
 
 ## Example flow for making Kerbin/Earth-like configs
 
-## Configuration
