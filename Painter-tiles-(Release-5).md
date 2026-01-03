@@ -39,7 +39,7 @@ Any source can be used but I typically try to use landSat images for these as th
 
 ### LandSat tiles
 
-Samuel Krug has a [good video](https://www.youtube.com/watch?v=rMIGFGCxfSw&t=4m30s) on getting land sat tiles (shout out to Samuel Krug), band 4 and band 8 are fine for most uses but in my experience we don't need the added size and detail of band 8 here. Band 9 is good for isolating cirrus clouds but I didn't end up using any of these tiles at the moment. Just keep in mind this can be very time-consuming to find and create good tiles. Once you like a tile you can extract part of it and tweak the brightness or use the levels tool in photoshop to get the vlaues you want.
+Samuel Krug has a [good video](https://www.youtube.com/watch?v=rMIGFGCxfSw&t=4m30s) on getting land sat tiles, band 4 and band 8 are fine for most uses but in my experience we don't need the added size and detail of band 8 here. Band 9 is good for isolating cirrus clouds but I didn't end up using any of these tiles at the moment. Just keep in mind this can be very time-consuming to find and create good tiles. Once you like a tile you can extract part of it and tweak the brightness or use the levels tool in photoshop to get the vlaues you want.
 
 I've had success taking tiles like these for stratocumulus
 
