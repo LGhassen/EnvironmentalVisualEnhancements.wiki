@@ -46,8 +46,8 @@ Starting in release 5, the painter shows what the current brush will paint, befo
   * scaledFlowMapBand: Same as flowMapBand but for scaledFlowmap
 
 * Tile paint modes (Release 5)
-  * tile:
-  * maskedTile:
+  * tile: Paint using tiles, see [relevant section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Painter-tiles-(Release-5))
+  * maskedTile: Paint using tiles, only where masks allow, see [relevant section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Painter-tiles-(Release-5))
 
 ## Limitations
 * Will create the same resolution textures as the textures you start with
