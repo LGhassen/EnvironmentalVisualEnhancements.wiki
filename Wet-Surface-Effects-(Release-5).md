@@ -4,9 +4,11 @@ Starting in release 5 it is now possible to make layers apply a wet surface effe
 
 ![alt](https://images2.imgbox.com/5f/77/LcE8d0KM_o.jpeg)
 
-These work like deferred decals, making surface albedo darker and increasing smoothness, and requires [Deferred](https://github.com/LGhassen/Deferred) to work, if Deferred is not installed, the effects won't load at all. The wet smoothness effect is also applied more strongly on matte non-shiny materials, to emulate how more porous rough materials look when wet, although this is subtle in-game.
+These work like deferred decals, making surface albedo darker and increasing smoothness, and requires [Deferred](https://github.com/LGhassen/Deferred) to work, if Deferred is not installed, the effects won't load at all.
 
-The effect is handled differently for Terrain surfaces, Scenery surfaces (buildings and statics) and parts. Parts only get a wet effect while static surfaces also get puddles and ripples. Terrain and scenery also get different accumulation speeds and limits to avoid the terrain looking flooded while giving tarmac surfaces a properly wet look. The surfaces are distinguished via the [stencil values](https://github.com/LGhassen/Deferred?tab=readme-ov-file#stencil-buffer-usage) set by Deferred, when using custom part/static shaders they need to use the correct stencil values. 
+The effect is handled differently for Terrain surfaces, Scenery surfaces (buildings and statics) and parts. Parts only get a wet effect while static surfaces also get puddles and ripples. Terrain and scenery also get different accumulation speeds and limits to avoid the terrain looking flooded while giving tarmac surfaces a properly wet look. The surfaces are distinguished via the [stencil values](https://github.com/LGhassen/Deferred?tab=readme-ov-file#stencil-buffer-usage) set by Deferred, when using custom part/static shaders they need to use the correct stencil values.
+
+The puddles only apply on horizontal surfaces. The non-puddle wet smoothness effect is applied more strongly on matte non-shiny materials, to emulate how more porous rough materials look when wet, although this is subtle in-game.
 
 Wet surfaces are handled per-planet and are simulated in the background, wetness and puddles will accumulate and dry off-screen at different locations, they also work in time warp and when loading save games to load/simulate the correct state.
 
@@ -28,15 +30,15 @@ To get started add an EVE_WET_SURFACES_CONFIG object or create one via the wet s
 
 * maxCoverageThreshold: The coverage value of the cloud layer where wet/puddle effects will reach max accumulation speed.
 
-* puddlesTexture: The texture to use for puddles, this should have smooth gradients to allow the puddles to naturally grow and shrink when the puddles accumulate. Note that this texture also gets applied with anti-tiling so it's not tiled in a grid.
+* puddlesTexture: The texture to use for puddles, this should have smooth gradients to allow the puddles to naturally grow and shrink when the puddles accumulate. Note that this texture also gets applied with anti-tiling so it's not tiled in a repeating grid.
 
 * puddleTextureScale: The scale of the puddles texture.
 
-* rippleScale: Animated ripples are generated at runtime, this is the scale of the ripples texture, not the size of individual meters.
+* rippleScale: Animated ripples are generated at runtime, this is the scale the entire ripples texture is applied at, not the size of individual meters.
 
 * rippleSpeed: Ripple animation speed, default value of 1 feels natural but feel free to adjust.
 
-* scenery: settings controlling how the effect is applied on static scenery surfaces (buildings, KSC etc)
+* scenery: Settings controlling how the effect is applied on static scenery surfaces (buildings, KSC etc)
   * wetnessAccumulationSpeed: Accumulation speed for the wet effect (darkening+smoothness, applied to all surface orientations)
   * wetnessDryingSpeed: Drying speed for the wet effect, should be lower than accumulation speed.
   * wetDiffuse: The albedo multiplier to darken objects when they get wet, the more shiny the object is the less this is applied.
