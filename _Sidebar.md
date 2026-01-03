@@ -41,7 +41,7 @@
 
 * [Painter tiles (Release 5)](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Painter-tiles-(Release-5))
 
-* Example workflow for painting earth-like Release 5 maps
+* [Example workflow for painting earth-like Release 5 maps](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Painter-workflows)
 
 ## Wiki additions per release
 
