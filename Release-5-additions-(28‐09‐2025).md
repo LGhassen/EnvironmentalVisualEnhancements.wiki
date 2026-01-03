@@ -8,8 +8,8 @@ Summary of new wiki modifications introduced in released 5:
     * [Noise edge hardness](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#cloudtypes)
     * [Wet Surfaces Intensity](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#cloudtypes)
     * [Curl noise strength](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#cloudtypes)
-  * PainterTiles
-  * PainterTileMasks
+  * [PainterTiles](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#paintertiles-release-5)
+  * [PainterTileMasks](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#paintertilemasks-release-5)
   * New raymarching settings:
     * [Continuous accumulation distance and overlap render order](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#raymarchingsettings)
 
