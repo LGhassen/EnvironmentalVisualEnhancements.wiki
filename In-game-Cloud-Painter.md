@@ -26,22 +26,22 @@ The game always compresses uncompressed textures when starting up, so if you use
 
 ## Live preview (release 5)
 
-Starting in release 5, the painter shows what the current brush will paint, before clicking and "committing" to it, which makes it easier to paint complex formations. Previously only a cursor would be shown.
+Starting in release 5, the painter shows what the current brush will paint, before clicking and "committing" to it, which makes it easier to paint complex formations, this works for all painting modes. Previously only a cursor would be shown.
 
 ![alt](https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZzFkMzJ2NjBxdzFzbWY2N3J3c3c2amo2eHB4ZmI3dTVqemtjY3RwaCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/vjyJ5oCnxh1vEbLCJ0/giphy.gif)
 
 ## Painting modes
 
-* coverageAndCloudType
-* coverage
-* cloudType
-* colorMap
-* flowMapDirectional: Click and drag to paint flow in a given direction, can be fiddly
+* coverageAndCloudType: Paints both coverage and type (separate values)
+* coverage: Paints only coverage
+* cloudType: Paints only coverage
+* colorMap: Paints color (for volumetrics), a colorMap needs to be present before loading the painter for this mode to appear.
+* flowMapDirectional: Click and drag to paint flow in a given direction, can be fiddly. A volumetric flowmap needs to be present before loading the painter for the flowmap modes to appear
 * flowMapVortex: Click to paint a flow vortex, can set direction (cw/ccw)
 * flowMapBand: Paints a whole band in a given direction around the planet
-* scaledFlowMapDirectional: Same as flowMapDirectional but for scaledFlowmap, you should use map view to paint this
-* scaledFlowMapVortex: Same as flowMapDirectional but for scaledFlowmap, you should use map view to paint this
-* scaledFlowMapBand: Same as flowMapBand but for scaledFlowmap, see video below for example, you should use map view to paint this
+* scaledFlowMapDirectional: Same as flowMapDirectional but for scaledFlowmap, you should use map view to paint this. A scaled flowmap needs to be present before loading the painter for this mode to appear.
+* scaledFlowMapVortex: Same as flowMapDirectional but for scaledFlowmap
+* scaledFlowMapBand: Same as flowMapBand but for scaledFlowmap, see video below for example
 
 ## Limitations
 * Will create the same resolution textures as the textures you start with
