@@ -36,12 +36,18 @@ Starting in release 5, the painter shows what the current brush will paint, befo
 * coverage: Paints only coverage
 * cloudType: Paints only coverage
 * colorMap: Paints color (for volumetrics), a colorMap needs to be present before loading the painter for this mode to appear.
-* flowMapDirectional: Click and drag to paint flow in a given direction, can be fiddly. A volumetric flowmap needs to be present before loading the painter for the flowmap modes to appear
-* flowMapVortex: Click to paint a flow vortex, can set direction (cw/ccw)
-* flowMapBand: Paints a whole band in a given direction around the planet
-* scaledFlowMapDirectional: Same as flowMapDirectional but for scaledFlowmap, you should use map view to paint this. A scaled flowmap needs to be present before loading the painter for this mode to appear.
-* scaledFlowMapVortex: Same as flowMapDirectional but for scaledFlowmap
-* scaledFlowMapBand: Same as flowMapBand but for scaledFlowmap, see video below for example
+
+* FlowMap paint modes (Release 2):
+  * flowMapDirectional: Click and drag to paint flow in a given direction, can be fiddly. A volumetric flowmap needs to be present before loading the painter for the flowmap modes to appear
+  * flowMapVortex: Click to paint a flow vortex, can set direction (cw/ccw)
+  * flowMapBand: Paints a whole band in a given direction around the planet
+  * scaledFlowMapDirectional: Same as flowMapDirectional but for scaledFlowmap, you should use map view to paint this. A scaled flowmap needs to be present before loading the painter for this mode to appear.
+  * scaledFlowMapVortex: Same as flowMapDirectional but for scaledFlowmap
+  * scaledFlowMapBand: Same as flowMapBand but for scaledFlowmap, see video below for example
+
+* Tile paint modes (Release 5)
+  * tile:
+  * maskedTile:
 
 ## Limitations
 * Will create the same resolution textures as the textures you start with
