@@ -21,3 +21,4 @@ Summary of new wiki modifications introduced in released 5:
 * Painting
   * [Painting live preview](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/In-game-Cloud-Painter#live-preview-release-5)
   * [New painting modes](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/In-game-Cloud-Painter#painting-modes)
+  * [Generating 2d textures and normalmaps from volumetrics](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/In-game-Cloud-Painter#usage)
