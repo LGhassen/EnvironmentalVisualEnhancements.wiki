@@ -19,7 +19,7 @@ Summary of new wiki modifications introduced in released 5:
 * [Wet surfaces](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Wet-Surface-Effects-(Release-5))
 
 * Painting
-  * Painting live preview
+  * [Painting live preview](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/In-game-Cloud-Painter#live-preview-release-5)
   * New painting modes
 
 * Anti-tiling
