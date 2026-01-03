@@ -43,7 +43,7 @@ Starting in release 5, the painter shows what the current brush will paint, befo
   * flowMapBand: Paints a whole band in a given direction around the planet
   * scaledFlowMapDirectional: Same as flowMapDirectional but for scaledFlowmap, you should use map view to paint this. A scaled flowmap needs to be present before loading the painter for this mode to appear.
   * scaledFlowMapVortex: Same as flowMapDirectional but for scaledFlowmap
-  * scaledFlowMapBand: Same as flowMapBand but for scaledFlowmap, see video below for example
+  * scaledFlowMapBand: Same as flowMapBand but for scaledFlowmap
 
 * Tile paint modes (Release 5)
   * tile:
@@ -53,9 +53,3 @@ Starting in release 5, the painter shows what the current brush will paint, befo
 * Will create the same resolution textures as the textures you start with
 * If a texture type isn't assigned to the layer before painting you will not be able to paint in that mode
 * When painting cloud coverage and types in-game, lightning and particles won't be able to "see" the new changes until the textures are saved to disk and reloaded (you can export the textures, unload the painter and asign new textures).
-
-## Videos:
-
-[![ScaledFlowmapBands](https://i.ytimg.com/vi/b5TPm_7yqOE/hqdefault.jpg)](https://www.youtube.com/watch?v=b5TPm_7yqOE&ab_channel=blackrack)
-
-[![Coverage and cloudType](https://i.ytimg.com/vi/a96inAa04q4/maxresdefault.jpg)](https://www.youtube.com/watch?v=a96inAa04q4)
