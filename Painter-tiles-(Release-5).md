@@ -57,7 +57,11 @@ And isolating the brightest regions (and adding a slight blur) to use as a type 
 
 ![alt](https://images2.imgbox.com/b8/dd/gpcoKb5k_o.jpg)
 
+These are just examples (not something I use), but you can look at the included tiles for something I use.
+
 ### Making tiles tileable
+
+Once you're happy with how your tiles look you should make them tileable to eliminate seams. There's a lot of software that can do this, I like to use Materialize and have [my own fork of it](https://github.com/LGhassen/Materialize/releases) that can work with 8192 and 16384 resolutions.
 
 ## Included tiles
 
