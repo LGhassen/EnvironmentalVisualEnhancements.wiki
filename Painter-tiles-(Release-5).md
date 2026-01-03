@@ -53,7 +53,7 @@ Then using a levels adjustment to get a coverageMap that works well
 
 ![alt](https://images2.imgbox.com/5b/ed/JhfyEBRf_o.jpg)
 
-And isolating the brightest regions (and adding a slight blur) to use as a type map
+And isolating the brightest regions (and adding a slight blur) to use as a type map. The goal being mapping a thin stratus type to the dark areas and cumulus-like clouds to the brighter areas
 
 ![alt](https://images2.imgbox.com/b8/dd/gpcoKb5k_o.jpg)
 
@@ -65,5 +65,8 @@ Once you're happy with how your tiles look you should make them tileable to elim
 
 ## Included tiles
 
+Upcoming, check back in a few days
+
 ## Example flow for making Kerbin/Earth-like configs
 
+Upcoming, check back in a few days
