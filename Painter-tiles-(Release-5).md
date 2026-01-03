@@ -7,6 +7,12 @@ Painter tiles have been added in Release 5 to allow the ability to paint an inte
 Examples of tiles included in the stock configs:
 ![alt](https://images2.imgbox.com/5d/53/EW2H3hMm_o.jpeg)
 
+Tiles can contain coverage or cloud type information and are used to paint those directly to your cloud maps like any other painter tool, they are not used at runtime to add detail to global maps.
 
+## Authoring tiles
 
-## 
+## Included tiles
+
+## Example flow for making Kerbin/Earth-like configs
+
+## Configuration
