@@ -37,13 +37,13 @@ To get started add an EVE_WET_SURFACES_CONFIG object or create one via the wet s
 * rippleSpeed: Ripple animation speed, default value of 1 feels natural but feel free to adjust.
 
 * scenery: settings controlling how the effect is applied on static scenery surfaces (buildings, KSC etc)
-  * wetnessAccumulationSpeed
-  * wetnessDryingSpeed
-  * wetDiffuse
-  * wetSmoothness
-  * puddleAccumulationSpeed
-  * puddleDryingSpeed
-  * maxPuddleAccumulation
+  * wetnessAccumulationSpeed: Accumulation speed for the wet effect (darkening+smoothness, applied to all surface orientations)
+  * wetnessDryingSpeed: Drying speed for the wet effect, should be lower than accumulation speed.
+  * wetDiffuse: The albedo multiplier to darken objects when they get wet, the more shiny the object is the less this is applied.
+  * wetSmoothness: The smoothness value to apply to objects when they get wet, the more shiny the object is the less this is applied.
+  * puddleAccumulationSpeed: Accumulation speed for the puddle effect, this is only applied to surfaces that are horizontal or very close to perfectly horizontal.
+  * puddleDryingSpeed: Drying speed of puddle effect, should be lower than accumulation speed.
+  * maxPuddleAccumulation: Max puddle accumulation value, keep below 1 so that the final puddles will still have gaps in them instead of making all surfaces perfectly flooded and wet.
 
 * terrain: Exact same as above but controlling the effect on terrain surfaces
   * wetnessAccumulationSpeed
@@ -54,7 +54,7 @@ To get started add an EVE_WET_SURFACES_CONFIG object or create one via the wet s
   * puddleDryingSpeed
   * maxPuddleAccumulation
 
-* craft: Similar settings to the above but wetness only applied on vessels, diffuse and smoothness here should be kept down
+* craft: Similar settings to the above but wetness only applied on vessels, diffuse and smoothness here should be kept down otherwise crafts become very shiny.
   * wetnessAccumulationSpeed
   * wetnessDryingSpeed
   * wetDiffuse
