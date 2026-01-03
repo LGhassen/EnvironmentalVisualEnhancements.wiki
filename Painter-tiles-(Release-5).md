@@ -35,6 +35,30 @@ In a given layerRaymarchedVolumeV5 config you can add a "painterTiles" tiles nod
 
 ## Authoring tiles
 
+Any source can be used but I typically try to use landSat images for these as they have more detail than global satellite maps, and they also provide 16-bit data which is easier to remap/tweak in image editing software to get the desired results.
+
+### LandSat tiles
+
+Samuel Krug has a [good video](https://www.youtube.com/watch?v=rMIGFGCxfSw&t=4m30s) on getting land sat tiles (shout out to Samuel Krug), band 4 and band 8 are fine for most uses but in my experience we don't need the added size and detail of band 8 here. Band 9 is good for isolating cirrus clouds but I didn't end up using any of these tiles at the moment. Just keep in mind this can be very time-consuming to find and create good tiles. Once you like a tile you can extract part of it and tweak the brightness or use the levels tool in photoshop to get the vlaues you want.
+
+I've had success taking tiles like these for stratocumulus
+
+![alt](https://images2.imgbox.com/e7/ce/hxdlKSMf_o.png)
+
+Then zooming onto specific/interesting details
+
+![alt](https://images2.imgbox.com/21/a3/uNkHlp86_o.jpg)
+
+Then using a levels adjustment to get a coverageMap that works well
+
+![alt](https://images2.imgbox.com/5b/ed/JhfyEBRf_o.jpg)
+
+And isolating the brightest regions (and adding a slight blur) to use as a type map
+
+![alt](https://images2.imgbox.com/b8/dd/gpcoKb5k_o.jpg)
+
+### Making tiles tileable
+
 ## Included tiles
 
 ## Example flow for making Kerbin/Earth-like configs
