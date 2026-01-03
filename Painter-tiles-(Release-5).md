@@ -9,6 +9,8 @@ Examples of tiles included in the stock configs:
 
 Tiles can contain coverage or cloud type information and are used to paint those directly to your cloud maps like any other painter tool, they are not used at runtime to add detail to global maps.
 
+Additionally the coverage and type values of tiles can be remapped when painting to add variations.
+
 ## Authoring tiles
 
 ## Included tiles
