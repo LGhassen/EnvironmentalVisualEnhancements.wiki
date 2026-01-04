@@ -14,7 +14,7 @@ Overlapping layers will only shadow each other through the [light volume](https:
 
 ## Configuration and limitations
 
-For performance, a combined volumetric volume is not practical so the rendering still happens in multiple passes. The occlusion between different cloud layers that overlap is approximative and it's important to render the layers in order of decreasing density to get the best results. [Raymarching settings](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#raymarchingsettings) now include an overlap render order for every layer which has to be set manually.
+For performance, a combined volume is not practical so the rendering still happens in separate passes for different layers. The occlusion between different cloud layers that overlap is approximative and it's important to render the layers in order of decreasing density to get the best results. [Raymarching settings](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#raymarchingsettings) now include an overlap render order for every layer which has to be set manually.
 
 In general for an earth-like config with fog/rain, a main layer and a less dense cumulonimbus layer, the rendering order should be (from densest to thinnest):
 Main layer -> cumulonimbus layer -> fog layer
