@@ -13,6 +13,15 @@
 - Fix square artifacts on ocean surface on NVidia 50 series GPUs
 - Fix some case sensitive cloud texture paths for Linux. Thanks to @pipai for the tip
 
+## 12/10/25
+
+Scatterer:
+- Fix scatterer causing darker ground ambient/reflection in reflection probes
+- VR fixes by JonnyOthan
+- Fix duplicate instance message when switching scenes in editors
+
+Deferred (download separately)
+- Fix nested reflections in reflection probe causing overbright reflections on minmus flats
 
 ## 30/09/25
 
