@@ -1,4 +1,20 @@
-******* 30/09/25 *******
+## 03/01/26
+
+- Improved cloud upscaling:
+	- Fix pixelation in motion when thin clouds/fog passes in front of thicker clouds, this was especially bad when very thin fog passes in front of farther away clouds and causes them to pixelate.
+	- Fix smearing on overlapped cloud layers at long distances
+	- Reduce trailing artifacts on clouds on fast camera movements
+- Add ability to set cloud layer linear speed relative to the planet's radius, or as angular speed instead of defaulting to linear speed at layer's altitude. Makes it easier to sync layers to each other and avoids them desyncing when rescaling the planet's radius (eg planet rescales that don't modify the cloud configs). Default to existing behaviour (linear at layer altitude) for compatibility
+- Fix singularities in cloud flowmaps causing visible discontinuities/artifacts on Jool
+- Improve Jool 2d (orbit view) flowmap
+- Fix puddles shifting/moving around in some cases
+- Improve ocean generation and scene switch times by generating ocean spectrum and variance on the GPU. Thanks to @Phantomical/steamroller for the tip and initial parallelized CPU version.
+- Small performance improvements in ocean FFT shader
+- Fix square artifacts on ocean surface on NVidia 50 series GPUs
+- Fix some case sensitive cloud texture paths for Linux. Thanks to @pipai for the tip
+
+
+## 30/09/25
 
 - Fix Scatterer causing parts in the VAB to become dark
 
@@ -8,11 +24,11 @@
 	- Check for NaNs when doing lighting and SSR to attempt to fix some issues with SSR becoming black
 
 
-******* 3.1.0 - 29/09/25 *******
+## 3.1.0 - 29/09/25
 
 - Fix serious issue causing kraken attack (ships going off-course or disintegrating) when switching to map view in some conditions
 
-******* 3.0.0 - 28/09/25 *******
+## 3.0.0 - 28/09/25
 
 - New features:
 
