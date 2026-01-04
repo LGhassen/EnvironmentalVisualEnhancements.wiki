@@ -34,7 +34,7 @@ To get started add an EVE_WET_SURFACES_CONFIG object or create one via the wet s
 
 * puddleTextureScale: The scale of the puddles texture.
 
-* rippleScale: Animated ripples are generated at runtime, this is the scale the entire ripples texture is applied at, not the size of individual meters.
+* rippleScale: Animated ripples are generated at runtime, this is the scale the entire ripples texture is applied at, not the size of individual ripples.
 
 * rippleSpeed: Ripple animation speed, default value of 1 feels natural but feel free to adjust.
 
