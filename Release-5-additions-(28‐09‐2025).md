@@ -1,4 +1,4 @@
-Summary of new wiki modifications introduced in released 5:
+This page contains the summary of new wiki modifications introduced in released 5, go [here](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Release-5-changelog-(28%E2%80%9009%E2%80%902025)) for the full changelog instead
 
 * Cloud configs:
   * [New noise settings for base noise](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Raymarched-cloud-configuration#noise)
