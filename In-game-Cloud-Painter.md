@@ -28,7 +28,7 @@ The game always compresses uncompressed textures when starting up, so if you use
 
 ## Live preview (release 5)
 
-Starting in release 5, the painter shows what the current brush will paint, before clicking and "committing" to it, which makes it easier to paint complex formations, this works for all painting modes. Previously only a cursor would be shown.
+Starting in release 5, the painter renders in realtime what the current brush will paint, before clicking and "committing" to it, which makes it easier to paint complex formations, this works for all painting modes. Previously only a cursor would be shown.
 
 ![alt](https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZzFkMzJ2NjBxdzFzbWY2N3J3c3c2amo2eHB4ZmI3dTVqemtjY3RwaCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/vjyJ5oCnxh1vEbLCJ0/giphy.gif)
 
