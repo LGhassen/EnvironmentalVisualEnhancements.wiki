@@ -1,3 +1,7 @@
+## 14/03/2026
+
+- Fixed pixelated puddles after a long time in-game
+
 ## 03/01/26
 
 - Improved cloud upscaling:
