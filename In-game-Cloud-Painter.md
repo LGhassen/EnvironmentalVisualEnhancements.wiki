@@ -56,4 +56,4 @@ Starting in release 5, the painter renders in realtime what the current brush wi
 ## Limitations
 * Will create the same resolution textures as the textures you start with
 * If a texture type isn't assigned to the layer before painting you will not be able to paint in that mode
-* When painting cloud coverage and types in-game, lightning and particles won't be able to "see" the new changes until the textures are saved to disk and reloaded (you can export the textures, unload the painter and asign new textures).
+* When painting cloud coverage and types in-game, lightning and particles won't be able to "see" the new changes until the textures are saved to disk and reloaded (you can export the textures, unload the painter and assign new textures).
