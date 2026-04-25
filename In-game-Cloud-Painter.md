@@ -20,7 +20,7 @@ Select a mode enter the brush values you want and start painting
 
 When done you can save textures (they will be saved to GameData/EVETextureExports) or you can reset them to how they originally were.
 
-You can also generated [Signed Distance Fields](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Signed-Distance-Fields-(Release-4)) from this screen.
+You can also generate [Signed Distance Fields](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Signed-Distance-Fields-(Release-4)) from this screen.
 
 Starting in release 5, a 2d cloud texture and a normalmap can be generated from the volumetric layer, this is used on Kerbin's stock configs.
 
