@@ -6,6 +6,8 @@ It can paint to cloud coverage, cloud type, cloud color, flowmaps and export tex
 
 When painting cloud coverage and types in-game, lightning and particles won't be able to "see" the new changes until the textures are saved to disk and reloaded in a game restart.
 
+The stock weather configs are also on a timer (see [time settings](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Time-settings)), if you try to paint them while they are inactive it will look like nothing is happening, this is a common mistake.
+
 ## Usage
 
 Open the UI with ctrl + alt + 0, then navigate to CloudPainterManager with the top right arrow.
