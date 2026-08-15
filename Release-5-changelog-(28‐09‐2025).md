@@ -1,3 +1,18 @@
+## 15/08/26
+
+- Make scaled space scattering shaders depth-buffer based to fix compatibility with Mirage and Parallax scaled
+- Fix cases of Scatterer TAA smearing on Parallax trees and Parallax/Mirage scaled planets
+- Fix EVE puddles shifting periodically when the craft is in movement
+- Fix scatterer ocean and stock ocean displaying on top of each other in some cases, causing a "marbled" ocean look
+- Small cloud and scattering performance improvements
+- Make clouds part in map view on mouse over or camera proximity to reveal terrain, to help navigation/landings
+- Add an interactive curve editor in EVE gui for editing the coverage and density float curves, curve edits apply to clouds in real time
+- Fix EVE GUI tanking performance when open
+- Add global EVE ambient/lighting sound volume controls and respect KSP volume settings
+- Add collapsible GUI lists and collapse cloud types, painter tiles, and masks by default.
+- Fix empty lists in EVE affecting GUI layout
+- Fix issue with legacy cloud particles appearing through terrain with deferred
+
 ## 14/03/26
 
 - Fixed pixelated puddles after a long time in-game
