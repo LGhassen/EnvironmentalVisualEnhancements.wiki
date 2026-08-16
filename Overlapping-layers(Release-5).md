@@ -6,7 +6,7 @@ This feature allow for more freedom and more complex cloud formations.
 
 Example of overlapping a base layer to create a realistic cumulonimbus cloud with flanking lines
 
-![alt](https://images2.imgbox.com/25/4e/98BTryTL_o.jpg)
+![alt](https://ik.imagekit.io/rybmbao5c/Volumetrics/wiki/68747470733a2f2f696d61676573322e696d67626f782e636f6d2f32352f34652f393842547279544c5f6f2e6a7067.jpg)
 
 The above formation is not possible to recreate in a single layer with the same "chaotic" look especially for where the overhangs are placed.
 
@@ -23,6 +23,6 @@ So the overlapRenderOrder values for these layers has to reflect this, they can 
 
 Example of the impact of rendering order: Left: Thinner layers first, leads to more visible occlusion issue on complex cases. Right: Denser layers first, better results.
 
-![alt](https://images2.imgbox.com/33/fb/2vJTjhlQ_o.png)
+![alt](https://ik.imagekit.io/rybmbao5c/Volumetrics/wiki/68747470733a2f2f696d61676573322e696d67626f782e636f6d2f33332f66622f32764a546a686c515f6f2e706e67.png)
 
 Overlapping layers has a small additional performance overhead compared to having layers of the same heights which don't overlap.
