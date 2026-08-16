@@ -1,3 +1,8 @@
+## 16/08/26
+
+- Make the map-view cloud parting effect less distracting: Change the localized cloud parting on mouse-over to a global cloud fade on camera proximity, this makes the intent behing cloud fading to provide visibility more clear and the visual effect less distracting
+- Add a "mapViewCloudFade" setting in the cloudsQualityManager GUI to disable the map view fading effect
+
 ## 15/08/26
 
 - Make scaled space scattering shaders depth-buffer based to fix compatibility with Mirage and Parallax scaled
