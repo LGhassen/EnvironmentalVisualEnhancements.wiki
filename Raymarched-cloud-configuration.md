@@ -44,21 +44,21 @@ Each node will have these settings:
 
 With lacunarity and persistence it is important not to push the "detail" too high so that the individual octaves do not separate too much, otherwise the cloud stops feeling like a cohesive whole and starts to feel like dissolving particles. If in doubt use the default settings from Kerbin's config.
 
-![alt](https://images2.imgbox.com/bc/84/1f20kVUT_o.png)
+![alt](https://ik.imagekit.io/rybmbao5c/Volumetrics/wiki/68747470733a2f2f696d61676573322e696d67626f782e636f6d2f62632f38342f316632306b5655545f6f2e706e67.png)
 Example with lacunarity 2.0, from left to right persistence 0.4, 0.6 and 0.7
 
-![alt](https://images2.imgbox.com/1e/c4/rwGL3S1C_o.png)
+![alt](https://ik.imagekit.io/rybmbao5c/Volumetrics/wiki/68747470733a2f2f696d61676573322e696d67626f782e636f6d2f31652f63342f7277474c335331435f6f2e706e67.png)
 Example with lacunarity 3.0, from left to right persistence 0.4, 0.5 and 0.6, note how higher persistence values "greeble" the cloud much faster with higher lacunarity
 
 * Erosion depth (Added in release 5): How far inside the cloud the noise-based erosion will apply. Imagine the cloud body as a gradient from outside to inside, this decides how far towards the inside of the cloud chunks will be carved out with noise. It is important to find a good balance here, not deep enough and the cloud looks blobby and not detailed, too deep and the cloud starts to dissolve and lose it's structure.
 
-![alt](https://images2.imgbox.com/c4/1f/DlMGUNWb_o.png)
+![alt](https://ik.imagekit.io/rybmbao5c/Volumetrics/wiki/68747470733a2f2f696d61676573322e696d67626f782e636f6d2f63342f31662f446c4d47554e57625f6f2e706e67.png)
 
 Examples from left to right, erosion depth 0.4, 0.65 and 0.9
 
 * Spherical (For worley noise only, added in release 5): Important setting that makes worley noise look billowy and puffy, you'll want this set to 1.0 for cumulus variations and convective clouds. Noise in previous versions would be the equivalent of this set 0.
 
-![alt](https://images2.imgbox.com/21/40/FIPUeHR6_o.png)
+![alt](https://ik.imagekit.io/rybmbao5c/Volumetrics/wiki/68747470733a2f2f696d61676573322e696d67626f782e636f6d2f32312f34302f46495055654852365f6f2e706e67.png)
 
 Examples from left to right spherical 0.0, 0.5 and 1.0
 
@@ -76,7 +76,7 @@ Separate noise settings can now be used for the detail noise, this is optional, 
 
 This is curl noise that can be used to warp the other noises sampled. This can help produce a wispier and more "flowy" look. This may not work correctly with flowMaps.
 
-![From left to right: No curl noise, increasing curl noise tiling and strength](https://i.imgur.com/cK12DFd.jpg)
+![From left to right: No curl noise, increasing curl noise tiling and strength](https://ik.imagekit.io/rybmbao5c/Volumetrics/wiki/68747470733a2f2f692e696d6775722e636f6d2f634b31324446642e6a7067.jpg)
 
 Settings:
 
@@ -88,7 +88,7 @@ Settings:
 
 * Smooth: When enabled it attempts to remove loops frm curl noise at high strengths, limited utility but can give a different look
 
-* Contrast: Added in release 5, can be used to give a softer look to the curl noise which wasn't possible in previous versions. Left: Contrast 0.25. Right: Contrast 1.0 ![alt](https://images2.imgbox.com/9a/37/sGZeWaBh_o.png)
+* Contrast: Added in release 5, can be used to give a softer look to the curl noise which wasn't possible in previous versions. Left: Contrast 0.25. Right: Contrast 1.0 ![alt](https://ik.imagekit.io/rybmbao5c/Volumetrics/wiki/68747470733a2f2f696d61676573322e696d67626f782e636f6d2f39612f33372f73475a65576142685f6f2e706e67.png)
 
 ## CoverageMap, CloudTypeMap, CloudColorMap and FlowMap
 
@@ -127,13 +127,13 @@ No matter which cloud type you're looking at, space will always be raymarched be
 In versions 1-4 altitudes of different volumetric layers that are active (see time settings) should not overlap or they will render incorrectly.
 Version 5 can handle overlapping layers, with some caveats, see [overlapping layers](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Overlapping-layers(Release-5)).
 
-* CoverageCurve:  A [float curve](https://forum.kerbalspaceprogram.com/index.php?/topic/84201-info-ksp-floatcurves-and-you-the-magic-of-tangents/) defining the shape of the cloud, this defines the coverage (y axis) over height (x axis where 0 is the base of the cloud and 1 is the top). Can be used to create any cloud shape. Different shapes of different cloud types will be interpolated between them if you paint intermediary values on the cloud type map. See the CoverageCurve in effect in this video: [youtube](https://www.youtube.com/watch?v=ejpxSUyc8p8) There is no visual editor in the game for now, and the values are difficult to edit by text, so you can use waterfall's editor in-game or you can use one of these: [example](https://forum.kerbalspaceprogram.com/index.php?/topic/112317-18-amazing-curve-editor-13/), [other example](https://forum.kerbalspaceprogram.com/index.php?/topic/75187-unity-floatcurve-editor-10/)
+* CoverageCurve:  A [float curve](https://forum.kerbalspaceprogram.com/index.php?/topic/84201-info-ksp-floatcurves-and-you-the-magic-of-tangents/) defining the shape of the cloud, this defines the coverage (y axis) over height (x axis where 0 is the base of the cloud and 1 is the top). Can be used to create any cloud shape. Different shapes of different cloud types will be interpolated between them if you paint intermediary values on the cloud type map. See the CoverageCurve in effect in this video: [youtube](https://www.youtube.com/watch?v=ejpxSUyc8p8) The 15/08/2026 update to v5 introduced an in-game curve editor usable directly from the UI ![alt](https://ik.imagekit.io/rybmbao5c/Volumetrics/wiki/image.webp) For previous versions there is no visual editor in the game, so you can use waterfall's editor in-game or you can use one of these: [example](https://forum.kerbalspaceprogram.com/index.php?/topic/112317-18-amazing-curve-editor-13/), [other example](https://forum.kerbalspaceprogram.com/index.php?/topic/75187-unity-floatcurve-editor-10/)
 If you're having trouble visualizing this mentally, put the curve sideways and you can see the shape of the cloud as seen on this image:
-![alt](https://images2.imgbox.com/0b/f9/mgcfII1f_o.png)
+![alt](https://ik.imagekit.io/rybmbao5c/Volumetrics/wiki/68747470733a2f2f696d61676573322e696d67626f782e636f6d2f30622f66392f6d676366494931665f6f2e706e67.png)
 
 * DensityCurve (added in release 5): Similar to the above float curve but controls the density/thickness over height. In real convective clouds the tops of the clouds often appear denser than the bottom, affecting the lighting. This curve allows that effect to be recreated, or custom distributions to be set. Keep in mind the lower density will affect performance as more shading and lighting steps need to be taken on thinner areas before the ray becomes opaque.
 The image below shows the density curve in action. Left: Constant density. Middle: Simple gradient. Right: Exaggerated gradient. Note this doesn't change the "shape" of the cloud only its density and transparency locally
-![alt](https://images2.imgbox.com/49/b9/G2Umo69G_o.png)
+![alt](https://ik.imagekit.io/rybmbao5c/Volumetrics/wiki/68747470733a2f2f696d61676573322e696d67626f782e636f6d2f30622f66392f6d676366494931665f6f2e706e67.png)
 
 * BaseNoiseTiling: The size at which the base noise will be tiled (see noise section above)
 
@@ -145,11 +145,11 @@ The image below shows the density curve in action. Left: Constant density. Middl
 
 * Edge hardness (added in release 5): Important setting that defines how sharp the cloud edges are. Higher values will make the cloud appear more detailed, but values too high will make it look like wax. Use low values for diffuse clouds and fog. Higher values also can introduce more noise or need smaller step sizes to resolve correctly.
 Examples: Left 0.5, Right 0.97
-![alt](https://images2.imgbox.com/83/e8/dwNS3BVp_o.png)
+![alt](https://ik.imagekit.io/rybmbao5c/Volumetrics/wiki/68747470733a2f2f696d61676573322e696d67626f782e636f6d2f30622f66392f6d676366494931665f6f2e706e67.png)
 
 * Curl noise strength (added in release 5): Allows the curl noise to be applied selectively on different cloud types.
 Example on cumulonimbus clouds: The edges and trailing part have curl noise to look wispy while the core/trunk doesn't have it to look billowy
-![alt](https://images2.imgbox.com/2c/7e/oxEmzmsy_o.png)
+![alt](https://ik.imagekit.io/rybmbao5c/Volumetrics/wiki/68747470733a2f2f696d61676573322e696d67626f782e636f6d2f32632f37652f6f78456d7a6d73795f6f2e706e67.png)
 
 * LightningFrequency (added in Release 2): Modulates the lightning spawn chance for this cloud type, see the related [config section](https://github.com/LGhassen/EnvironmentalVisualEnhancements/wiki/Lightning)
 
@@ -201,7 +201,7 @@ Two phase functions are provided for single scattering and two are provided for 
 Single scattering is very bright but doesn't penetrate deep inside the cloud and is very "harsh" looking, it is best to use it with high eccentricity for silver linings.
 
 Example: Left is multiple scattering only, right is single+multiple scattering
-![](https://i.imgur.com/s4LJwG2.png)
+![](https://ik.imagekit.io/rybmbao5c/Volumetrics/wiki/68747470733a2f2f692e696d6775722e636f6d2f73344c4a7747322e706e67.png)
 
 ### Multiple scattering
 
@@ -209,7 +209,7 @@ Multiple scattering is not as bright but it penetrates very deep inside the clou
 
 Example: Left is single scattering only (brightened), right is single+multiple scattering
 
-![](https://i.imgur.com/JspVfuI.jpg)
+![](https://ik.imagekit.io/rybmbao5c/Volumetrics/wiki/68747470733a2f2f692e696d6775722e636f6d2f4a7370566675492e6a7067.jpg)
 
 ### Settings
 
