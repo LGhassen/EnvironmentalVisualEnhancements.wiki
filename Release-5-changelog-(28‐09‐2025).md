@@ -1,3 +1,7 @@
+## 17/08/2026
+
+- Fix stock ocean sometimes appearing through clouds if a craft is loaded directly from a save game in a high orbit
+
 ## 16/08/26
 
 - Make the map-view cloud parting effect less distracting: Change the localized cloud parting on mouse-over to a global cloud fade on camera proximity, this makes the intent behing cloud fading to provide visibility more clear and the visual effect less distracting
