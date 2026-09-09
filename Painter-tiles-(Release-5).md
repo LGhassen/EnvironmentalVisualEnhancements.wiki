@@ -5,7 +5,7 @@ Realistic cloud formations are difficult to paint entirely by hand, as hand-pain
 Painter tiles have been added in Release 5 to allow the ability to paint an intermediate scale, the idea is to author tiles of more realistic and common formations and types and use them to build up an entire cloudscape.
 
 Examples of tiles included in the stock configs:
-<img width="3514" height="1782" alt="68747470733a2f2f696d61676573322e696d67626f782e636f6d2f35642f35332f4557324833684d6d5f6f2e6a706567" src="https://github.com/user-attachments/assets/a1f68f53-145b-43fa-9bb6-5405725e276b" />
+![alt](https://ik.imagekit.io/rybmbao5c/Volumetrics/wiki/68747470733a2f2f696d61676573322e696d67626f782e636f6d2f35642f35332f4557324833684d6d5f6f2e6a706567.jpg)
 
 Tiles can contain coverage or cloud type information and are used to paint those directly to your cloud maps like any other painter tool, they are not used at runtime to add detail to global maps.
 
