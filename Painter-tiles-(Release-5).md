@@ -5,7 +5,7 @@ Realistic cloud formations are difficult to paint entirely by hand, as hand-pain
 Painter tiles have been added in Release 5 to allow the ability to paint an intermediate scale, the idea is to author tiles of more realistic and common formations and types and use them to build up an entire cloudscape.
 
 Examples of tiles included in the stock configs:
-![alt](https://images2.imgbox.com/5d/53/EW2H3hMm_o.jpeg)
+<img width="3514" height="1782" alt="68747470733a2f2f696d61676573322e696d67626f782e636f6d2f35642f35332f4557324833684d6d5f6f2e6a706567" src="https://github.com/user-attachments/assets/a1f68f53-145b-43fa-9bb6-5405725e276b" />
 
 Tiles can contain coverage or cloud type information and are used to paint those directly to your cloud maps like any other painter tool, they are not used at runtime to add detail to global maps.
 
@@ -43,19 +43,19 @@ Samuel Krug has a [good video](https://www.youtube.com/watch?v=rMIGFGCxfSw&t=4m3
 
 I've had success taking tiles like these for stratocumulus
 
-![alt](https://images2.imgbox.com/e7/ce/hxdlKSMf_o.png)
+<img width="512" height="520" alt="68747470733a2f2f696d61676573322e696d67626f782e636f6d2f65372f63652f6878646c4b534d665f6f2e706e67" src="https://github.com/user-attachments/assets/1deb9e36-882e-4b24-af12-6371114589ab" />
 
 Then zooming onto specific/interesting details
 
-![alt](https://images2.imgbox.com/21/a3/uNkHlp86_o.jpg)
+<img width="1024" height="1024" alt="68747470733a2f2f696d61676573322e696d67626f782e636f6d2f32312f61332f754e6b486c7038365f6f2e6a7067" src="https://github.com/user-attachments/assets/79751a3d-966a-447a-b1cf-90ae1e72d23f" />
 
 Then using a levels adjustment to get a coverageMap that works well
 
-![alt](https://images2.imgbox.com/5b/ed/JhfyEBRf_o.jpg)
+<img width="1024" height="1024" alt="68747470733a2f2f696d61676573322e696d67626f782e636f6d2f35622f65642f4a686679454252665f6f2e6a7067" src="https://github.com/user-attachments/assets/d7ec649d-73dc-4eed-a086-6804ced2fd19" />
 
 And isolating the brightest regions (and adding a slight blur) to use as a type map. The goal being mapping a thin stratus type to the dark areas and cumulus-like clouds to the brighter areas
 
-![alt](https://images2.imgbox.com/b8/dd/gpcoKb5k_o.jpg)
+<img width="1024" height="1024" alt="68747470733a2f2f696d61676573322e696d67626f782e636f6d2f62382f64642f6770636f4b62356b5f6f2e6a7067" src="https://github.com/user-attachments/assets/010fb15e-f681-4a4a-aaea-8ffb0997b2bc" />
 
 These are just examples (not something I use), but you can look at the included tiles for something I use. You can also use other sources, feel free to experiment.
 
